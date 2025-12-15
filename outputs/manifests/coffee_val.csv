@@ -1,0 +1,35 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/val/coffee_berry_blotch_Bing_0003.jpg,data/raw/annotations/val/coffee_berry_blotch_Bing_0003.png,40,coffee berry blotch,Coffee,354
+data/raw/images/val/coffee_berry_blotch_Bing_0021.jpg,data/raw/annotations/val/coffee_berry_blotch_Bing_0021.png,40,coffee berry blotch,Coffee,355
+data/raw/images/val/coffee_berry_blotch_Bing_0022.jpg,data/raw/annotations/val/coffee_berry_blotch_Bing_0022.png,40,coffee berry blotch,Coffee,356
+data/raw/images/val/coffee_berry_blotch_Bing_0026.jpg,data/raw/annotations/val/coffee_berry_blotch_Bing_0026.png,40,coffee berry blotch,Coffee,357
+data/raw/images/val/coffee_berry_blotch_Bing_0032.jpg,data/raw/annotations/val/coffee_berry_blotch_Bing_0032.png,40,coffee berry blotch,Coffee,358
+data/raw/images/val/coffee_berry_blotch_Bing_0035.jpg,data/raw/annotations/val/coffee_berry_blotch_Bing_0035.png,40,coffee berry blotch,Coffee,359
+data/raw/images/val/coffee_berry_blotch_Bing_0041.jpg,data/raw/annotations/val/coffee_berry_blotch_Bing_0041.png,40,coffee berry blotch,Coffee,360
+data/raw/images/val/coffee_berry_blotch_Bing_0094.jpg,data/raw/annotations/val/coffee_berry_blotch_Bing_0094.png,40,coffee berry blotch,Coffee,361
+data/raw/images/val/coffee_berry_blotch_Bing_0107.jpg,data/raw/annotations/val/coffee_berry_blotch_Bing_0107.png,40,coffee berry blotch,Coffee,362
+data/raw/images/val/coffee_berry_blotch_Bing_0118.jpg,data/raw/annotations/val/coffee_berry_blotch_Bing_0118.png,40,coffee berry blotch,Coffee,363
+data/raw/images/val/coffee_berry_blotch_Bing_0127.jpg,data/raw/annotations/val/coffee_berry_blotch_Bing_0127.png,40,coffee berry blotch,Coffee,364
+data/raw/images/val/coffee_berry_blotch_Bing_0180.jpg,data/raw/annotations/val/coffee_berry_blotch_Bing_0180.png,40,coffee berry blotch,Coffee,365
+data/raw/images/val/coffee_berry_blotch_Google_0058.jpg,data/raw/annotations/val/coffee_berry_blotch_Google_0058.png,40,coffee berry blotch,Coffee,366
+data/raw/images/val/coffee_black_rot_Google_0015.jpg,data/raw/annotations/val/coffee_black_rot_Google_0015.png,41,coffee black rot,Coffee,367
+data/raw/images/val/coffee_brown_eye_spot_Bing_0003.jpg,data/raw/annotations/val/coffee_brown_eye_spot_Bing_0003.png,42,coffee brown eye spot,Coffee,368
+data/raw/images/val/coffee_brown_eye_spot_Bing_0008.jpg,data/raw/annotations/val/coffee_brown_eye_spot_Bing_0008.png,42,coffee brown eye spot,Coffee,369
+data/raw/images/val/coffee_brown_eye_spot_Bing_0210.jpg,data/raw/annotations/val/coffee_brown_eye_spot_Bing_0210.png,42,coffee brown eye spot,Coffee,370
+data/raw/images/val/coffee_leaf_rust_27.jpg,data/raw/annotations/val/coffee_leaf_rust_27.png,43,coffee leaf rust,Coffee,371
+data/raw/images/val/coffee_leaf_rust_9.jpg,data/raw/annotations/val/coffee_leaf_rust_9.png,43,coffee leaf rust,Coffee,372
+data/raw/images/val/coffee_leaf_rust_google_0001.jpg,data/raw/annotations/val/coffee_leaf_rust_google_0001.png,43,coffee leaf rust,Coffee,373
+data/raw/images/val/coffee_leaf_rust_google_0020.jpg,data/raw/annotations/val/coffee_leaf_rust_google_0020.png,43,coffee leaf rust,Coffee,374
+data/raw/images/val/coffee_leaf_rust_google_0023.jpg,data/raw/annotations/val/coffee_leaf_rust_google_0023.png,43,coffee leaf rust,Coffee,375
+data/raw/images/val/coffee_leaf_rust_google_0035.jpg,data/raw/annotations/val/coffee_leaf_rust_google_0035.png,43,coffee leaf rust,Coffee,376
+data/raw/images/val/coffee_leaf_rust_google_0051.jpg,data/raw/annotations/val/coffee_leaf_rust_google_0051.png,43,coffee leaf rust,Coffee,377
+data/raw/images/val/coffee_leaf_rust_google_0053.jpg,data/raw/annotations/val/coffee_leaf_rust_google_0053.png,43,coffee leaf rust,Coffee,378
+data/raw/images/val/coffee_leaf_rust_google_0073.jpg,data/raw/annotations/val/coffee_leaf_rust_google_0073.png,43,coffee leaf rust,Coffee,379
+data/raw/images/val/coffee_leaf_rust_google_0098.jpg,data/raw/annotations/val/coffee_leaf_rust_google_0098.png,43,coffee leaf rust,Coffee,380
+data/raw/images/val/coffee_leaf_rust_google_0117.jpg,data/raw/annotations/val/coffee_leaf_rust_google_0117.png,43,coffee leaf rust,Coffee,381
+data/raw/images/val/coffee_leaf_rust_google_0155.jpg,data/raw/annotations/val/coffee_leaf_rust_google_0155.png,43,coffee leaf rust,Coffee,382
+data/raw/images/val/coffee_leaf_rust_google_0173.jpg,data/raw/annotations/val/coffee_leaf_rust_google_0173.png,43,coffee leaf rust,Coffee,383
+data/raw/images/val/coffee_leaf_rust_google_0174.jpg,data/raw/annotations/val/coffee_leaf_rust_google_0174.png,43,coffee leaf rust,Coffee,384
+data/raw/images/val/coffee_leaf_rust_google_0178.jpg,data/raw/annotations/val/coffee_leaf_rust_google_0178.png,43,coffee leaf rust,Coffee,385
+data/raw/images/val/coffee_leaf_rust_google_0234.jpg,data/raw/annotations/val/coffee_leaf_rust_google_0234.png,43,coffee leaf rust,Coffee,386
+data/raw/images/val/coffee_leaf_rust_google_0286.jpg,data/raw/annotations/val/coffee_leaf_rust_google_0286.png,43,coffee leaf rust,Coffee,387

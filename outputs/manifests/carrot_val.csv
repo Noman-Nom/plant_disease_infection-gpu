@@ -1,0 +1,18 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/val/carrot_alternaria_leaf_blight_Bing_0000.jpg,data/raw/annotations/val/carrot_alternaria_leaf_blight_Bing_0000.png,29,carrot alternaria leaf blight,Carrot,249
+data/raw/images/val/carrot_alternaria_leaf_blight_Bing_0005.jpg,data/raw/annotations/val/carrot_alternaria_leaf_blight_Bing_0005.png,29,carrot alternaria leaf blight,Carrot,250
+data/raw/images/val/carrot_alternaria_leaf_blight_Bing_0015.jpg,data/raw/annotations/val/carrot_alternaria_leaf_blight_Bing_0015.png,29,carrot alternaria leaf blight,Carrot,251
+data/raw/images/val/carrot_alternaria_leaf_blight_Bing_0087.jpg,data/raw/annotations/val/carrot_alternaria_leaf_blight_Bing_0087.png,29,carrot alternaria leaf blight,Carrot,252
+data/raw/images/val/carrot_alternaria_leaf_blight_Bing_0146.jpg,data/raw/annotations/val/carrot_alternaria_leaf_blight_Bing_0146.png,29,carrot alternaria leaf blight,Carrot,253
+data/raw/images/val/carrot_alternaria_leaf_blight_Bing_0158.jpg,data/raw/annotations/val/carrot_alternaria_leaf_blight_Bing_0158.png,29,carrot alternaria leaf blight,Carrot,254
+data/raw/images/val/carrot_alternaria_leaf_blight_Google_0063.jpg,data/raw/annotations/val/carrot_alternaria_leaf_blight_Google_0063.png,29,carrot alternaria leaf blight,Carrot,255
+data/raw/images/val/carrot_cavity_spot_google_0027.jpg,data/raw/annotations/val/carrot_cavity_spot_google_0027.png,30,carrot cavity spot,Carrot,256
+data/raw/images/val/carrot_cavity_spot_google_0186.jpg,data/raw/annotations/val/carrot_cavity_spot_google_0186.png,30,carrot cavity spot,Carrot,257
+data/raw/images/val/carrot_cavity_spot_google_0190.jpg,data/raw/annotations/val/carrot_cavity_spot_google_0190.png,30,carrot cavity spot,Carrot,258
+data/raw/images/val/carrot_cavity_spot_google_0199.jpg,data/raw/annotations/val/carrot_cavity_spot_google_0199.png,30,carrot cavity spot,Carrot,259
+data/raw/images/val/carrot_cavity_spot_google_0247.jpg,data/raw/annotations/val/carrot_cavity_spot_google_0247.png,30,carrot cavity spot,Carrot,260
+data/raw/images/val/carrot_cavity_spot_google_0250.jpg,data/raw/annotations/val/carrot_cavity_spot_google_0250.png,30,carrot cavity spot,Carrot,261
+data/raw/images/val/carrot_cavity_spot_google_0269.jpg,data/raw/annotations/val/carrot_cavity_spot_google_0269.png,30,carrot cavity spot,Carrot,262
+data/raw/images/val/carrot_cavity_spot_google_0278.jpg,data/raw/annotations/val/carrot_cavity_spot_google_0278.png,30,carrot cavity spot,Carrot,263
+data/raw/images/val/carrot_cercospora_leaf_blight_Bing_0037.jpg,data/raw/annotations/val/carrot_cercospora_leaf_blight_Bing_0037.png,31,carrot cercospora leaf blight,Carrot,264
+data/raw/images/val/carrot_cercospora_leaf_blight_Bing_0059.jpg,data/raw/annotations/val/carrot_cercospora_leaf_blight_Bing_0059.png,31,carrot cercospora leaf blight,Carrot,265

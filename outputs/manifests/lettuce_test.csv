@@ -1,0 +1,26 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/test/lettuce_downy_mildew_13.jpg,data/raw/annotations/test/lettuce_downy_mildew_13.png,62,lettuce downy mildew,Lettuce,1129
+data/raw/images/test/lettuce_downy_mildew_18.jpg,data/raw/annotations/test/lettuce_downy_mildew_18.png,62,lettuce downy mildew,Lettuce,1130
+data/raw/images/test/lettuce_downy_mildew_23.jpg,data/raw/annotations/test/lettuce_downy_mildew_23.png,62,lettuce downy mildew,Lettuce,1131
+data/raw/images/test/lettuce_downy_mildew_40.jpg,data/raw/annotations/test/lettuce_downy_mildew_40.png,62,lettuce downy mildew,Lettuce,1132
+data/raw/images/test/lettuce_downy_mildew_47.jpg,data/raw/annotations/test/lettuce_downy_mildew_47.png,62,lettuce downy mildew,Lettuce,1133
+data/raw/images/test/lettuce_downy_mildew_5.jpg,data/raw/annotations/test/lettuce_downy_mildew_5.png,62,lettuce downy mildew,Lettuce,1134
+data/raw/images/test/lettuce_downy_mildew_52.jpg,data/raw/annotations/test/lettuce_downy_mildew_52.png,62,lettuce downy mildew,Lettuce,1135
+data/raw/images/test/lettuce_downy_mildew_53.jpg,data/raw/annotations/test/lettuce_downy_mildew_53.png,62,lettuce downy mildew,Lettuce,1136
+data/raw/images/test/lettuce_downy_mildew_63.jpg,data/raw/annotations/test/lettuce_downy_mildew_63.png,62,lettuce downy mildew,Lettuce,1137
+data/raw/images/test/lettuce_downy_mildew_64.jpg,data/raw/annotations/test/lettuce_downy_mildew_64.png,62,lettuce downy mildew,Lettuce,1138
+data/raw/images/test/lettuce_downy_mildew_76.jpg,data/raw/annotations/test/lettuce_downy_mildew_76.png,62,lettuce downy mildew,Lettuce,1139
+data/raw/images/test/lettuce_downy_mildew_google_0015.jpg,data/raw/annotations/test/lettuce_downy_mildew_google_0015.png,62,lettuce downy mildew,Lettuce,1140
+data/raw/images/test/lettuce_downy_mildew_google_0018.jpg,data/raw/annotations/test/lettuce_downy_mildew_google_0018.png,62,lettuce downy mildew,Lettuce,1141
+data/raw/images/test/lettuce_downy_mildew_google_0022.jpg,data/raw/annotations/test/lettuce_downy_mildew_google_0022.png,62,lettuce downy mildew,Lettuce,1142
+data/raw/images/test/lettuce_downy_mildew_google_0027.jpg,data/raw/annotations/test/lettuce_downy_mildew_google_0027.png,62,lettuce downy mildew,Lettuce,1143
+data/raw/images/test/lettuce_downy_mildew_google_0057.jpg,data/raw/annotations/test/lettuce_downy_mildew_google_0057.png,62,lettuce downy mildew,Lettuce,1144
+data/raw/images/test/lettuce_downy_mildew_google_0147.jpg,data/raw/annotations/test/lettuce_downy_mildew_google_0147.png,62,lettuce downy mildew,Lettuce,1145
+data/raw/images/test/lettuce_mosaic_virus_16.jpg,data/raw/annotations/test/lettuce_mosaic_virus_16.png,63,lettuce mosaic virus,Lettuce,1146
+data/raw/images/test/lettuce_mosaic_virus_24.jpg,data/raw/annotations/test/lettuce_mosaic_virus_24.png,63,lettuce mosaic virus,Lettuce,1147
+data/raw/images/test/lettuce_mosaic_virus_31.jpg,data/raw/annotations/test/lettuce_mosaic_virus_31.png,63,lettuce mosaic virus,Lettuce,1148
+data/raw/images/test/lettuce_mosaic_virus_8.jpg,data/raw/annotations/test/lettuce_mosaic_virus_8.png,63,lettuce mosaic virus,Lettuce,1149
+data/raw/images/test/lettuce_mosaic_virus_google_0049.jpg,data/raw/annotations/test/lettuce_mosaic_virus_google_0049.png,63,lettuce mosaic virus,Lettuce,1150
+data/raw/images/test/lettuce_mosaic_virus_google_0050.jpg,data/raw/annotations/test/lettuce_mosaic_virus_google_0050.png,63,lettuce mosaic virus,Lettuce,1151
+data/raw/images/test/lettuce_mosaic_virus_google_0070.jpg,data/raw/annotations/test/lettuce_mosaic_virus_google_0070.png,63,lettuce mosaic virus,Lettuce,1152
+data/raw/images/test/lettuce_mosaic_virus_google_0076.jpg,data/raw/annotations/test/lettuce_mosaic_virus_google_0076.png,63,lettuce mosaic virus,Lettuce,1153

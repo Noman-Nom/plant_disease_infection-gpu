@@ -1,0 +1,68 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/val/corn_gray_leaf_spot_12.jpg,data/raw/annotations/val/corn_gray_leaf_spot_12.png,44,corn gray leaf spot,Corn,388
+data/raw/images/val/corn_gray_leaf_spot_13.jpg,data/raw/annotations/val/corn_gray_leaf_spot_13.png,44,corn gray leaf spot,Corn,389
+data/raw/images/val/corn_gray_leaf_spot_6.jpg,data/raw/annotations/val/corn_gray_leaf_spot_6.png,44,corn gray leaf spot,Corn,390
+data/raw/images/val/corn_gray_leaf_spot_google_0008.jpg,data/raw/annotations/val/corn_gray_leaf_spot_google_0008.png,44,corn gray leaf spot,Corn,391
+data/raw/images/val/corn_gray_leaf_spot_google_0010.jpg,data/raw/annotations/val/corn_gray_leaf_spot_google_0010.png,44,corn gray leaf spot,Corn,392
+data/raw/images/val/corn_gray_leaf_spot_google_0021.jpg,data/raw/annotations/val/corn_gray_leaf_spot_google_0021.png,44,corn gray leaf spot,Corn,393
+data/raw/images/val/corn_gray_leaf_spot_google_0026.jpg,data/raw/annotations/val/corn_gray_leaf_spot_google_0026.png,44,corn gray leaf spot,Corn,394
+data/raw/images/val/corn_gray_leaf_spot_google_0041.jpg,data/raw/annotations/val/corn_gray_leaf_spot_google_0041.png,44,corn gray leaf spot,Corn,395
+data/raw/images/val/corn_gray_leaf_spot_google_0060.jpg,data/raw/annotations/val/corn_gray_leaf_spot_google_0060.png,44,corn gray leaf spot,Corn,396
+data/raw/images/val/corn_gray_leaf_spot_google_0064.jpg,data/raw/annotations/val/corn_gray_leaf_spot_google_0064.png,44,corn gray leaf spot,Corn,397
+data/raw/images/val/corn_gray_leaf_spot_google_0195.jpg,data/raw/annotations/val/corn_gray_leaf_spot_google_0195.png,44,corn gray leaf spot,Corn,398
+data/raw/images/val/corn_gray_leaf_spot_google_0209.jpg,data/raw/annotations/val/corn_gray_leaf_spot_google_0209.png,44,corn gray leaf spot,Corn,399
+data/raw/images/val/corn_northern_leaf_blight_17.jpg,data/raw/annotations/val/corn_northern_leaf_blight_17.png,45,corn northern leaf blight,Corn,400
+data/raw/images/val/corn_northern_leaf_blight_22.jpg,data/raw/annotations/val/corn_northern_leaf_blight_22.png,45,corn northern leaf blight,Corn,401
+data/raw/images/val/corn_northern_leaf_blight_78.jpg,data/raw/annotations/val/corn_northern_leaf_blight_78.png,45,corn northern leaf blight,Corn,402
+data/raw/images/val/corn_northern_leaf_blight_82.jpg,data/raw/annotations/val/corn_northern_leaf_blight_82.png,45,corn northern leaf blight,Corn,403
+data/raw/images/val/corn_northern_leaf_blight_google_0003.jpg,data/raw/annotations/val/corn_northern_leaf_blight_google_0003.png,45,corn northern leaf blight,Corn,404
+data/raw/images/val/corn_northern_leaf_blight_google_0015.jpg,data/raw/annotations/val/corn_northern_leaf_blight_google_0015.png,45,corn northern leaf blight,Corn,405
+data/raw/images/val/corn_northern_leaf_blight_google_0032.jpg,data/raw/annotations/val/corn_northern_leaf_blight_google_0032.png,45,corn northern leaf blight,Corn,406
+data/raw/images/val/corn_northern_leaf_blight_google_0060.jpg,data/raw/annotations/val/corn_northern_leaf_blight_google_0060.png,45,corn northern leaf blight,Corn,407
+data/raw/images/val/corn_northern_leaf_blight_google_0097.jpg,data/raw/annotations/val/corn_northern_leaf_blight_google_0097.png,45,corn northern leaf blight,Corn,408
+data/raw/images/val/corn_northern_leaf_blight_google_0098.jpg,data/raw/annotations/val/corn_northern_leaf_blight_google_0098.png,45,corn northern leaf blight,Corn,409
+data/raw/images/val/corn_northern_leaf_blight_google_0120.jpg,data/raw/annotations/val/corn_northern_leaf_blight_google_0120.png,45,corn northern leaf blight,Corn,410
+data/raw/images/val/corn_northern_leaf_blight_google_0127.jpg,data/raw/annotations/val/corn_northern_leaf_blight_google_0127.png,45,corn northern leaf blight,Corn,411
+data/raw/images/val/corn_northern_leaf_blight_google_0129.jpg,data/raw/annotations/val/corn_northern_leaf_blight_google_0129.png,45,corn northern leaf blight,Corn,412
+data/raw/images/val/corn_northern_leaf_blight_google_0143.jpg,data/raw/annotations/val/corn_northern_leaf_blight_google_0143.png,45,corn northern leaf blight,Corn,413
+data/raw/images/val/corn_rust_12.jpg,data/raw/annotations/val/corn_rust_12.png,46,corn rust,Corn,414
+data/raw/images/val/corn_rust_22.jpg,data/raw/annotations/val/corn_rust_22.png,46,corn rust,Corn,415
+data/raw/images/val/corn_rust_3.jpg,data/raw/annotations/val/corn_rust_3.png,46,corn rust,Corn,416
+data/raw/images/val/corn_rust_30.jpg,data/raw/annotations/val/corn_rust_30.png,46,corn rust,Corn,417
+data/raw/images/val/corn_rust_65.jpg,data/raw/annotations/val/corn_rust_65.png,46,corn rust,Corn,418
+data/raw/images/val/corn_rust_68.jpg,data/raw/annotations/val/corn_rust_68.png,46,corn rust,Corn,419
+data/raw/images/val/corn_rust_78.jpg,data/raw/annotations/val/corn_rust_78.png,46,corn rust,Corn,420
+data/raw/images/val/corn_rust_81.jpg,data/raw/annotations/val/corn_rust_81.png,46,corn rust,Corn,421
+data/raw/images/val/corn_rust_google_0007.jpg,data/raw/annotations/val/corn_rust_google_0007.png,46,corn rust,Corn,422
+data/raw/images/val/corn_rust_google_0009.jpg,data/raw/annotations/val/corn_rust_google_0009.png,46,corn rust,Corn,423
+data/raw/images/val/corn_rust_google_0017.jpg,data/raw/annotations/val/corn_rust_google_0017.png,46,corn rust,Corn,424
+data/raw/images/val/corn_rust_google_0019.jpg,data/raw/annotations/val/corn_rust_google_0019.png,46,corn rust,Corn,425
+data/raw/images/val/corn_rust_google_0048.jpg,data/raw/annotations/val/corn_rust_google_0048.png,46,corn rust,Corn,426
+data/raw/images/val/corn_rust_google_0050.jpg,data/raw/annotations/val/corn_rust_google_0050.png,46,corn rust,Corn,427
+data/raw/images/val/corn_rust_google_0063.jpg,data/raw/annotations/val/corn_rust_google_0063.png,46,corn rust,Corn,428
+data/raw/images/val/corn_rust_google_0074.jpg,data/raw/annotations/val/corn_rust_google_0074.png,46,corn rust,Corn,429
+data/raw/images/val/corn_rust_google_0081.jpg,data/raw/annotations/val/corn_rust_google_0081.png,46,corn rust,Corn,430
+data/raw/images/val/corn_rust_google_0224.jpg,data/raw/annotations/val/corn_rust_google_0224.png,46,corn rust,Corn,431
+data/raw/images/val/corn_rust_google_0227.jpg,data/raw/annotations/val/corn_rust_google_0227.png,46,corn rust,Corn,432
+data/raw/images/val/corn_smut_20.jpg,data/raw/annotations/val/corn_smut_20.png,47,corn smut,Corn,433
+data/raw/images/val/corn_smut_google_0000.jpg,data/raw/annotations/val/corn_smut_google_0000.png,47,corn smut,Corn,434
+data/raw/images/val/corn_smut_google_0006.jpg,data/raw/annotations/val/corn_smut_google_0006.png,47,corn smut,Corn,435
+data/raw/images/val/corn_smut_google_0019.jpg,data/raw/annotations/val/corn_smut_google_0019.png,47,corn smut,Corn,436
+data/raw/images/val/corn_smut_google_0027.jpg,data/raw/annotations/val/corn_smut_google_0027.png,47,corn smut,Corn,437
+data/raw/images/val/corn_smut_google_0029.jpg,data/raw/annotations/val/corn_smut_google_0029.png,47,corn smut,Corn,438
+data/raw/images/val/corn_smut_google_0033.jpg,data/raw/annotations/val/corn_smut_google_0033.png,47,corn smut,Corn,439
+data/raw/images/val/corn_smut_google_0042.jpg,data/raw/annotations/val/corn_smut_google_0042.png,47,corn smut,Corn,440
+data/raw/images/val/corn_smut_google_0044.jpg,data/raw/annotations/val/corn_smut_google_0044.png,47,corn smut,Corn,441
+data/raw/images/val/corn_smut_google_0060.jpg,data/raw/annotations/val/corn_smut_google_0060.png,47,corn smut,Corn,442
+data/raw/images/val/corn_smut_google_0066.jpg,data/raw/annotations/val/corn_smut_google_0066.png,47,corn smut,Corn,443
+data/raw/images/val/corn_smut_google_0075.jpg,data/raw/annotations/val/corn_smut_google_0075.png,47,corn smut,Corn,444
+data/raw/images/val/corn_smut_google_0088.jpg,data/raw/annotations/val/corn_smut_google_0088.png,47,corn smut,Corn,445
+data/raw/images/val/corn_smut_google_0130.jpg,data/raw/annotations/val/corn_smut_google_0130.png,47,corn smut,Corn,446
+data/raw/images/val/corn_smut_google_0140.jpg,data/raw/annotations/val/corn_smut_google_0140.png,47,corn smut,Corn,447
+data/raw/images/val/corn_smut_google_0165.jpg,data/raw/annotations/val/corn_smut_google_0165.png,47,corn smut,Corn,448
+data/raw/images/val/corn_smut_google_0172.jpg,data/raw/annotations/val/corn_smut_google_0172.png,47,corn smut,Corn,449
+data/raw/images/val/corn_smut_google_0207.jpg,data/raw/annotations/val/corn_smut_google_0207.png,47,corn smut,Corn,450
+data/raw/images/val/corn_smut_google_0211.jpg,data/raw/annotations/val/corn_smut_google_0211.png,47,corn smut,Corn,451
+data/raw/images/val/corn_smut_google_0217.jpg,data/raw/annotations/val/corn_smut_google_0217.png,47,corn smut,Corn,452
+data/raw/images/val/corn_smut_google_0335.jpg,data/raw/annotations/val/corn_smut_google_0335.png,47,corn smut,Corn,453
+data/raw/images/val/corn_smut_google_0339.jpg,data/raw/annotations/val/corn_smut_google_0339.png,47,corn smut,Corn,454

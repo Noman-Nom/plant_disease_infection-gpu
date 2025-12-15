@@ -1,0 +1,146 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/train/blueberry_anthracnose_Bing_0000.jpg,data/raw/annotations/train/blueberry_anthracnose_Bing_0000.png,18,blueberry anthracnose,Blueberry,1163
+data/raw/images/train/blueberry_anthracnose_Bing_0001.jpg,data/raw/annotations/train/blueberry_anthracnose_Bing_0001.png,18,blueberry anthracnose,Blueberry,1164
+data/raw/images/train/blueberry_anthracnose_Bing_0002.jpg,data/raw/annotations/train/blueberry_anthracnose_Bing_0002.png,18,blueberry anthracnose,Blueberry,1165
+data/raw/images/train/blueberry_anthracnose_Bing_0003.jpg,data/raw/annotations/train/blueberry_anthracnose_Bing_0003.png,18,blueberry anthracnose,Blueberry,1166
+data/raw/images/train/blueberry_anthracnose_Bing_0007.jpg,data/raw/annotations/train/blueberry_anthracnose_Bing_0007.png,18,blueberry anthracnose,Blueberry,1167
+data/raw/images/train/blueberry_anthracnose_Bing_0008.jpg,data/raw/annotations/train/blueberry_anthracnose_Bing_0008.png,18,blueberry anthracnose,Blueberry,1168
+data/raw/images/train/blueberry_anthracnose_Bing_0017.jpg,data/raw/annotations/train/blueberry_anthracnose_Bing_0017.png,18,blueberry anthracnose,Blueberry,1169
+data/raw/images/train/blueberry_anthracnose_Bing_0018.jpg,data/raw/annotations/train/blueberry_anthracnose_Bing_0018.png,18,blueberry anthracnose,Blueberry,1170
+data/raw/images/train/blueberry_anthracnose_Bing_0028.jpg,data/raw/annotations/train/blueberry_anthracnose_Bing_0028.png,18,blueberry anthracnose,Blueberry,1171
+data/raw/images/train/blueberry_anthracnose_Bing_0029.jpg,data/raw/annotations/train/blueberry_anthracnose_Bing_0029.png,18,blueberry anthracnose,Blueberry,1172
+data/raw/images/train/blueberry_anthracnose_Bing_0037.jpg,data/raw/annotations/train/blueberry_anthracnose_Bing_0037.png,18,blueberry anthracnose,Blueberry,1173
+data/raw/images/train/blueberry_anthracnose_Bing_0040.jpg,data/raw/annotations/train/blueberry_anthracnose_Bing_0040.png,18,blueberry anthracnose,Blueberry,1174
+data/raw/images/train/blueberry_anthracnose_Bing_0041.jpg,data/raw/annotations/train/blueberry_anthracnose_Bing_0041.png,18,blueberry anthracnose,Blueberry,1175
+data/raw/images/train/blueberry_anthracnose_Bing_0053.jpg,data/raw/annotations/train/blueberry_anthracnose_Bing_0053.png,18,blueberry anthracnose,Blueberry,1176
+data/raw/images/train/blueberry_anthracnose_Bing_0055.jpg,data/raw/annotations/train/blueberry_anthracnose_Bing_0055.png,18,blueberry anthracnose,Blueberry,1177
+data/raw/images/train/blueberry_anthracnose_Bing_0058.jpg,data/raw/annotations/train/blueberry_anthracnose_Bing_0058.png,18,blueberry anthracnose,Blueberry,1178
+data/raw/images/train/blueberry_anthracnose_Bing_0059.jpg,data/raw/annotations/train/blueberry_anthracnose_Bing_0059.png,18,blueberry anthracnose,Blueberry,1179
+data/raw/images/train/blueberry_anthracnose_Bing_0063.jpg,data/raw/annotations/train/blueberry_anthracnose_Bing_0063.png,18,blueberry anthracnose,Blueberry,1180
+data/raw/images/train/blueberry_anthracnose_Bing_0078.jpg,data/raw/annotations/train/blueberry_anthracnose_Bing_0078.png,18,blueberry anthracnose,Blueberry,1181
+data/raw/images/train/blueberry_anthracnose_Bing_0079.jpg,data/raw/annotations/train/blueberry_anthracnose_Bing_0079.png,18,blueberry anthracnose,Blueberry,1182
+data/raw/images/train/blueberry_anthracnose_Bing_0095.jpg,data/raw/annotations/train/blueberry_anthracnose_Bing_0095.png,18,blueberry anthracnose,Blueberry,1183
+data/raw/images/train/blueberry_anthracnose_Bing_0100.jpg,data/raw/annotations/train/blueberry_anthracnose_Bing_0100.png,18,blueberry anthracnose,Blueberry,1184
+data/raw/images/train/blueberry_anthracnose_Bing_0109.jpg,data/raw/annotations/train/blueberry_anthracnose_Bing_0109.png,18,blueberry anthracnose,Blueberry,1185
+data/raw/images/train/blueberry_anthracnose_Bing_0113.jpg,data/raw/annotations/train/blueberry_anthracnose_Bing_0113.png,18,blueberry anthracnose,Blueberry,1186
+data/raw/images/train/blueberry_anthracnose_Bing_0114.jpg,data/raw/annotations/train/blueberry_anthracnose_Bing_0114.png,18,blueberry anthracnose,Blueberry,1187
+data/raw/images/train/blueberry_anthracnose_Bing_0135.jpg,data/raw/annotations/train/blueberry_anthracnose_Bing_0135.png,18,blueberry anthracnose,Blueberry,1188
+data/raw/images/train/blueberry_anthracnose_Google_0003.jpg,data/raw/annotations/train/blueberry_anthracnose_Google_0003.png,18,blueberry anthracnose,Blueberry,1189
+data/raw/images/train/blueberry_anthracnose_Google_0011.jpg,data/raw/annotations/train/blueberry_anthracnose_Google_0011.png,18,blueberry anthracnose,Blueberry,1190
+data/raw/images/train/blueberry_anthracnose_Google_0169.jpg,data/raw/annotations/train/blueberry_anthracnose_Google_0169.png,18,blueberry anthracnose,Blueberry,1191
+data/raw/images/train/blueberry_botrytis_blight_Bing_0001.jpg,data/raw/annotations/train/blueberry_botrytis_blight_Bing_0001.png,19,blueberry botrytis blight,Blueberry,1192
+data/raw/images/train/blueberry_botrytis_blight_Bing_0002.jpg,data/raw/annotations/train/blueberry_botrytis_blight_Bing_0002.png,19,blueberry botrytis blight,Blueberry,1193
+data/raw/images/train/blueberry_botrytis_blight_Bing_0003.jpg,data/raw/annotations/train/blueberry_botrytis_blight_Bing_0003.png,19,blueberry botrytis blight,Blueberry,1194
+data/raw/images/train/blueberry_botrytis_blight_Bing_0011.jpg,data/raw/annotations/train/blueberry_botrytis_blight_Bing_0011.png,19,blueberry botrytis blight,Blueberry,1195
+data/raw/images/train/blueberry_botrytis_blight_Bing_0012.jpg,data/raw/annotations/train/blueberry_botrytis_blight_Bing_0012.png,19,blueberry botrytis blight,Blueberry,1196
+data/raw/images/train/blueberry_botrytis_blight_Bing_0017.jpg,data/raw/annotations/train/blueberry_botrytis_blight_Bing_0017.png,19,blueberry botrytis blight,Blueberry,1197
+data/raw/images/train/blueberry_botrytis_blight_Bing_0019.jpg,data/raw/annotations/train/blueberry_botrytis_blight_Bing_0019.png,19,blueberry botrytis blight,Blueberry,1198
+data/raw/images/train/blueberry_botrytis_blight_Bing_0020.jpg,data/raw/annotations/train/blueberry_botrytis_blight_Bing_0020.png,19,blueberry botrytis blight,Blueberry,1199
+data/raw/images/train/blueberry_botrytis_blight_Bing_0026.jpg,data/raw/annotations/train/blueberry_botrytis_blight_Bing_0026.png,19,blueberry botrytis blight,Blueberry,1200
+data/raw/images/train/blueberry_botrytis_blight_Bing_0028.jpg,data/raw/annotations/train/blueberry_botrytis_blight_Bing_0028.png,19,blueberry botrytis blight,Blueberry,1201
+data/raw/images/train/blueberry_botrytis_blight_Bing_0035.jpg,data/raw/annotations/train/blueberry_botrytis_blight_Bing_0035.png,19,blueberry botrytis blight,Blueberry,1202
+data/raw/images/train/blueberry_botrytis_blight_Bing_0036.jpg,data/raw/annotations/train/blueberry_botrytis_blight_Bing_0036.png,19,blueberry botrytis blight,Blueberry,1203
+data/raw/images/train/blueberry_botrytis_blight_Bing_0040.jpg,data/raw/annotations/train/blueberry_botrytis_blight_Bing_0040.png,19,blueberry botrytis blight,Blueberry,1204
+data/raw/images/train/blueberry_botrytis_blight_Bing_0041.jpg,data/raw/annotations/train/blueberry_botrytis_blight_Bing_0041.png,19,blueberry botrytis blight,Blueberry,1205
+data/raw/images/train/blueberry_botrytis_blight_Bing_0065.jpg,data/raw/annotations/train/blueberry_botrytis_blight_Bing_0065.png,19,blueberry botrytis blight,Blueberry,1206
+data/raw/images/train/blueberry_botrytis_blight_Bing_0137.jpg,data/raw/annotations/train/blueberry_botrytis_blight_Bing_0137.png,19,blueberry botrytis blight,Blueberry,1207
+data/raw/images/train/blueberry_botrytis_blight_Bing_0149.jpg,data/raw/annotations/train/blueberry_botrytis_blight_Bing_0149.png,19,blueberry botrytis blight,Blueberry,1208
+data/raw/images/train/blueberry_botrytis_blight_Bing_0167.jpg,data/raw/annotations/train/blueberry_botrytis_blight_Bing_0167.png,19,blueberry botrytis blight,Blueberry,1209
+data/raw/images/train/blueberry_botrytis_blight_Google_0039.jpg,data/raw/annotations/train/blueberry_botrytis_blight_Google_0039.png,19,blueberry botrytis blight,Blueberry,1210
+data/raw/images/train/blueberry_botrytis_blight_Google_0071.jpg,data/raw/annotations/train/blueberry_botrytis_blight_Google_0071.png,19,blueberry botrytis blight,Blueberry,1211
+data/raw/images/train/blueberry_botrytis_blight_Google_0087.jpg,data/raw/annotations/train/blueberry_botrytis_blight_Google_0087.png,19,blueberry botrytis blight,Blueberry,1212
+data/raw/images/train/blueberry_botrytis_blight_Google_0098.jpg,data/raw/annotations/train/blueberry_botrytis_blight_Google_0098.png,19,blueberry botrytis blight,Blueberry,1213
+data/raw/images/train/blueberry_botrytis_blight_Google_0135.jpg,data/raw/annotations/train/blueberry_botrytis_blight_Google_0135.png,19,blueberry botrytis blight,Blueberry,1214
+data/raw/images/train/blueberry_botrytis_blight_Google_0180.jpg,data/raw/annotations/train/blueberry_botrytis_blight_Google_0180.png,19,blueberry botrytis blight,Blueberry,1215
+data/raw/images/train/blueberry_botrytis_blight_Google_0345.jpg,data/raw/annotations/train/blueberry_botrytis_blight_Google_0345.png,19,blueberry botrytis blight,Blueberry,1216
+data/raw/images/train/blueberry_mummy_berry_Bing_0001.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0001.png,20,blueberry mummy berry,Blueberry,1217
+data/raw/images/train/blueberry_mummy_berry_Bing_0002.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0002.png,20,blueberry mummy berry,Blueberry,1218
+data/raw/images/train/blueberry_mummy_berry_Bing_0008.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0008.png,20,blueberry mummy berry,Blueberry,1219
+data/raw/images/train/blueberry_mummy_berry_Bing_0009.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0009.png,20,blueberry mummy berry,Blueberry,1220
+data/raw/images/train/blueberry_mummy_berry_Bing_0027.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0027.png,20,blueberry mummy berry,Blueberry,1221
+data/raw/images/train/blueberry_mummy_berry_Bing_0054.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0054.png,20,blueberry mummy berry,Blueberry,1222
+data/raw/images/train/blueberry_mummy_berry_Bing_0058.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0058.png,21,blueberry mummy berry,Blueberry,1223
+data/raw/images/train/blueberry_mummy_berry_Bing_0062.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0062.png,20,blueberry mummy berry,Blueberry,1224
+data/raw/images/train/blueberry_mummy_berry_Bing_0067.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0067.png,20,blueberry mummy berry,Blueberry,1225
+data/raw/images/train/blueberry_mummy_berry_Bing_0073.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0073.png,20,blueberry mummy berry,Blueberry,1226
+data/raw/images/train/blueberry_mummy_berry_Bing_0087.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0087.png,20,blueberry mummy berry,Blueberry,1227
+data/raw/images/train/blueberry_mummy_berry_Bing_0089.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0089.png,20,blueberry mummy berry,Blueberry,1228
+data/raw/images/train/blueberry_mummy_berry_Bing_0090.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0090.png,20,blueberry mummy berry,Blueberry,1229
+data/raw/images/train/blueberry_mummy_berry_Bing_0101.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0101.png,20,blueberry mummy berry,Blueberry,1230
+data/raw/images/train/blueberry_mummy_berry_Bing_0131.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0131.png,20,blueberry mummy berry,Blueberry,1231
+data/raw/images/train/blueberry_mummy_berry_Bing_0136.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0136.png,20,blueberry mummy berry,Blueberry,1232
+data/raw/images/train/blueberry_mummy_berry_Bing_0146.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0146.png,20,blueberry mummy berry,Blueberry,1233
+data/raw/images/train/blueberry_mummy_berry_Bing_0159.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0159.png,20,blueberry mummy berry,Blueberry,1234
+data/raw/images/train/blueberry_mummy_berry_Bing_0161.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0161.png,20,blueberry mummy berry,Blueberry,1235
+data/raw/images/train/blueberry_mummy_berry_Bing_0176.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0176.png,20,blueberry mummy berry,Blueberry,1236
+data/raw/images/train/blueberry_mummy_berry_Bing_0184.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0184.png,20,blueberry mummy berry,Blueberry,1237
+data/raw/images/train/blueberry_mummy_berry_Bing_0199.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0199.png,20,blueberry mummy berry,Blueberry,1238
+data/raw/images/train/blueberry_mummy_berry_Bing_0240.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0240.png,20,blueberry mummy berry,Blueberry,1239
+data/raw/images/train/blueberry_mummy_berry_Bing_0269.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0269.png,20,blueberry mummy berry,Blueberry,1240
+data/raw/images/train/blueberry_mummy_berry_Bing_0282.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0282.png,20,blueberry mummy berry,Blueberry,1241
+data/raw/images/train/blueberry_mummy_berry_Bing_0283.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0283.png,20,blueberry mummy berry,Blueberry,1242
+data/raw/images/train/blueberry_mummy_berry_Bing_0305.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0305.png,20,blueberry mummy berry,Blueberry,1243
+data/raw/images/train/blueberry_mummy_berry_Bing_0306.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0306.png,20,blueberry mummy berry,Blueberry,1244
+data/raw/images/train/blueberry_mummy_berry_Bing_0325.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0325.png,20,blueberry mummy berry,Blueberry,1245
+data/raw/images/train/blueberry_mummy_berry_Bing_0330.jpg,data/raw/annotations/train/blueberry_mummy_berry_Bing_0330.png,20,blueberry mummy berry,Blueberry,1246
+data/raw/images/train/blueberry_mummy_berry_Google_0020.jpg,data/raw/annotations/train/blueberry_mummy_berry_Google_0020.png,20,blueberry mummy berry,Blueberry,1247
+data/raw/images/train/blueberry_mummy_berry_Google_0055.jpg,data/raw/annotations/train/blueberry_mummy_berry_Google_0055.png,20,blueberry mummy berry,Blueberry,1248
+data/raw/images/train/blueberry_mummy_berry_Google_0095.jpg,data/raw/annotations/train/blueberry_mummy_berry_Google_0095.png,20,blueberry mummy berry,Blueberry,1249
+data/raw/images/train/blueberry_rust_11.jpg,data/raw/annotations/train/blueberry_rust_11.png,21,blueberry rust,Blueberry,1250
+data/raw/images/train/blueberry_rust_4.jpg,data/raw/annotations/train/blueberry_rust_4.png,21,blueberry rust,Blueberry,1251
+data/raw/images/train/blueberry_rust_8.jpg,data/raw/annotations/train/blueberry_rust_8.png,21,blueberry rust,Blueberry,1252
+data/raw/images/train/blueberry_rust_google_0000.jpg,data/raw/annotations/train/blueberry_rust_google_0000.png,21,blueberry rust,Blueberry,1253
+data/raw/images/train/blueberry_rust_google_0002.jpg,data/raw/annotations/train/blueberry_rust_google_0002.png,21,blueberry rust,Blueberry,1254
+data/raw/images/train/blueberry_rust_google_0003.jpg,data/raw/annotations/train/blueberry_rust_google_0003.png,21,blueberry rust,Blueberry,1255
+data/raw/images/train/blueberry_rust_google_0007.jpg,data/raw/annotations/train/blueberry_rust_google_0007.png,21,blueberry rust,Blueberry,1256
+data/raw/images/train/blueberry_rust_google_0008.jpg,data/raw/annotations/train/blueberry_rust_google_0008.png,21,blueberry rust,Blueberry,1257
+data/raw/images/train/blueberry_rust_google_0009.jpg,data/raw/annotations/train/blueberry_rust_google_0009.png,21,blueberry rust,Blueberry,1258
+data/raw/images/train/blueberry_rust_google_0014.jpg,data/raw/annotations/train/blueberry_rust_google_0014.png,21,blueberry rust,Blueberry,1259
+data/raw/images/train/blueberry_rust_google_0017.jpg,data/raw/annotations/train/blueberry_rust_google_0017.png,21,blueberry rust,Blueberry,1260
+data/raw/images/train/blueberry_rust_google_0019.jpg,data/raw/annotations/train/blueberry_rust_google_0019.png,21,blueberry rust,Blueberry,1261
+data/raw/images/train/blueberry_rust_google_0020.jpg,data/raw/annotations/train/blueberry_rust_google_0020.png,21,blueberry rust,Blueberry,1262
+data/raw/images/train/blueberry_rust_google_0021.jpg,data/raw/annotations/train/blueberry_rust_google_0021.png,21,blueberry rust,Blueberry,1263
+data/raw/images/train/blueberry_rust_google_0023.jpg,data/raw/annotations/train/blueberry_rust_google_0023.png,21,blueberry rust,Blueberry,1264
+data/raw/images/train/blueberry_rust_google_0026.jpg,data/raw/annotations/train/blueberry_rust_google_0026.png,21,blueberry rust,Blueberry,1265
+data/raw/images/train/blueberry_rust_google_0030.jpg,data/raw/annotations/train/blueberry_rust_google_0030.png,21,blueberry rust,Blueberry,1266
+data/raw/images/train/blueberry_rust_google_0034.jpg,data/raw/annotations/train/blueberry_rust_google_0034.png,21,blueberry rust,Blueberry,1267
+data/raw/images/train/blueberry_rust_google_0037.jpg,data/raw/annotations/train/blueberry_rust_google_0037.png,21,blueberry rust,Blueberry,1268
+data/raw/images/train/blueberry_rust_google_0043.jpg,data/raw/annotations/train/blueberry_rust_google_0043.png,21,blueberry rust,Blueberry,1269
+data/raw/images/train/blueberry_rust_google_0045.jpg,data/raw/annotations/train/blueberry_rust_google_0045.png,21,blueberry rust,Blueberry,1270
+data/raw/images/train/blueberry_rust_google_0056.jpg,data/raw/annotations/train/blueberry_rust_google_0056.png,21,blueberry rust,Blueberry,1271
+data/raw/images/train/blueberry_rust_google_0074.jpg,data/raw/annotations/train/blueberry_rust_google_0074.png,21,blueberry rust,Blueberry,1272
+data/raw/images/train/blueberry_rust_google_0077.jpg,data/raw/annotations/train/blueberry_rust_google_0077.png,21,blueberry rust,Blueberry,1273
+data/raw/images/train/blueberry_rust_google_0085.jpg,data/raw/annotations/train/blueberry_rust_google_0085.png,21,blueberry rust,Blueberry,1274
+data/raw/images/train/blueberry_rust_google_0092.jpg,data/raw/annotations/train/blueberry_rust_google_0092.png,21,blueberry rust,Blueberry,1275
+data/raw/images/train/blueberry_rust_google_0103.jpg,data/raw/annotations/train/blueberry_rust_google_0103.png,21,blueberry rust,Blueberry,1276
+data/raw/images/train/blueberry_rust_google_0119.jpg,data/raw/annotations/train/blueberry_rust_google_0119.png,21,blueberry rust,Blueberry,1277
+data/raw/images/train/blueberry_rust_google_0127.jpg,data/raw/annotations/train/blueberry_rust_google_0127.png,21,blueberry rust,Blueberry,1278
+data/raw/images/train/blueberry_scorch_Bing_0000.jpg,data/raw/annotations/train/blueberry_scorch_Bing_0000.png,22,blueberry scorch,Blueberry,1279
+data/raw/images/train/blueberry_scorch_Bing_0002.jpg,data/raw/annotations/train/blueberry_scorch_Bing_0002.png,22,blueberry scorch,Blueberry,1280
+data/raw/images/train/blueberry_scorch_Bing_0003.jpg,data/raw/annotations/train/blueberry_scorch_Bing_0003.png,22,blueberry scorch,Blueberry,1281
+data/raw/images/train/blueberry_scorch_Bing_0005.jpg,data/raw/annotations/train/blueberry_scorch_Bing_0005.png,22,blueberry scorch,Blueberry,1282
+data/raw/images/train/blueberry_scorch_Bing_0006.jpg,data/raw/annotations/train/blueberry_scorch_Bing_0006.png,22,blueberry scorch,Blueberry,1283
+data/raw/images/train/blueberry_scorch_Bing_0007.jpg,data/raw/annotations/train/blueberry_scorch_Bing_0007.png,22,blueberry scorch,Blueberry,1284
+data/raw/images/train/blueberry_scorch_Bing_0014.jpg,data/raw/annotations/train/blueberry_scorch_Bing_0014.png,22,blueberry scorch,Blueberry,1285
+data/raw/images/train/blueberry_scorch_Bing_0020.jpg,data/raw/annotations/train/blueberry_scorch_Bing_0020.png,22,blueberry scorch,Blueberry,1286
+data/raw/images/train/blueberry_scorch_Bing_0025.jpg,data/raw/annotations/train/blueberry_scorch_Bing_0025.png,22,blueberry scorch,Blueberry,1287
+data/raw/images/train/blueberry_scorch_Bing_0027.jpg,data/raw/annotations/train/blueberry_scorch_Bing_0027.png,22,blueberry scorch,Blueberry,1288
+data/raw/images/train/blueberry_scorch_Bing_0029.jpg,data/raw/annotations/train/blueberry_scorch_Bing_0029.png,22,blueberry scorch,Blueberry,1289
+data/raw/images/train/blueberry_scorch_Bing_0035.jpg,data/raw/annotations/train/blueberry_scorch_Bing_0035.png,22,blueberry scorch,Blueberry,1290
+data/raw/images/train/blueberry_scorch_Bing_0037.jpg,data/raw/annotations/train/blueberry_scorch_Bing_0037.png,22,blueberry scorch,Blueberry,1291
+data/raw/images/train/blueberry_scorch_Bing_0042.jpg,data/raw/annotations/train/blueberry_scorch_Bing_0042.png,22,blueberry scorch,Blueberry,1292
+data/raw/images/train/blueberry_scorch_Bing_0043.jpg,data/raw/annotations/train/blueberry_scorch_Bing_0043.png,22,blueberry scorch,Blueberry,1293
+data/raw/images/train/blueberry_scorch_Bing_0053.jpg,data/raw/annotations/train/blueberry_scorch_Bing_0053.png,22,blueberry scorch,Blueberry,1294
+data/raw/images/train/blueberry_scorch_Bing_0085.jpg,data/raw/annotations/train/blueberry_scorch_Bing_0085.png,22,blueberry scorch,Blueberry,1295
+data/raw/images/train/blueberry_scorch_Bing_0106.jpg,data/raw/annotations/train/blueberry_scorch_Bing_0106.png,22,blueberry scorch,Blueberry,1296
+data/raw/images/train/blueberry_scorch_Bing_0107.jpg,data/raw/annotations/train/blueberry_scorch_Bing_0107.png,22,blueberry scorch,Blueberry,1297
+data/raw/images/train/blueberry_scorch_Bing_0235.jpg,data/raw/annotations/train/blueberry_scorch_Bing_0235.png,22,blueberry scorch,Blueberry,1298
+data/raw/images/train/blueberry_scorch_Bing_0291.jpg,data/raw/annotations/train/blueberry_scorch_Bing_0291.png,22,blueberry scorch,Blueberry,1299
+data/raw/images/train/blueberry_scorch_Google_0009.jpg,data/raw/annotations/train/blueberry_scorch_Google_0009.png,22,blueberry scorch,Blueberry,1300
+data/raw/images/train/blueberry_scorch_Google_0034.jpg,data/raw/annotations/train/blueberry_scorch_Google_0034.png,22,blueberry scorch,Blueberry,1301
+data/raw/images/train/blueberry_scorch_Google_0035.jpg,data/raw/annotations/train/blueberry_scorch_Google_0035.png,22,blueberry scorch,Blueberry,1302
+data/raw/images/train/blueberry_scorch_Google_0058.jpg,data/raw/annotations/train/blueberry_scorch_Google_0058.png,22,blueberry scorch,Blueberry,1303
+data/raw/images/train/blueberry_scorch_Google_0081.jpg,data/raw/annotations/train/blueberry_scorch_Google_0081.png,22,blueberry scorch,Blueberry,1304
+data/raw/images/train/blueberry_scorch_Google_0084.jpg,data/raw/annotations/train/blueberry_scorch_Google_0084.png,22,blueberry scorch,Blueberry,1305
+data/raw/images/train/blueberry_scorch_Google_0134.jpg,data/raw/annotations/train/blueberry_scorch_Google_0134.png,22,blueberry scorch,Blueberry,1306
+data/raw/images/train/blueberry_scorch_Google_0248.jpg,data/raw/annotations/train/blueberry_scorch_Google_0248.png,22,blueberry scorch,Blueberry,1307

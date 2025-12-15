@@ -1,0 +1,87 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/test/zucchini_bacterial_wilt_Bing_0003.jpg,data/raw/annotations/test/zucchini_bacterial_wilt_Bing_0003.png,111,zucchini bacterial wilt,Zucchini,2210
+data/raw/images/test/zucchini_bacterial_wilt_Bing_0010.jpg,data/raw/annotations/test/zucchini_bacterial_wilt_Bing_0010.png,111,zucchini bacterial wilt,Zucchini,2211
+data/raw/images/test/zucchini_bacterial_wilt_Bing_0012.jpg,data/raw/annotations/test/zucchini_bacterial_wilt_Bing_0012.png,111,zucchini bacterial wilt,Zucchini,2212
+data/raw/images/test/zucchini_bacterial_wilt_Bing_0015.jpg,data/raw/annotations/test/zucchini_bacterial_wilt_Bing_0015.png,111,zucchini bacterial wilt,Zucchini,2213
+data/raw/images/test/zucchini_bacterial_wilt_Bing_0019.jpg,data/raw/annotations/test/zucchini_bacterial_wilt_Bing_0019.png,111,zucchini bacterial wilt,Zucchini,2214
+data/raw/images/test/zucchini_bacterial_wilt_Bing_0026.jpg,data/raw/annotations/test/zucchini_bacterial_wilt_Bing_0026.png,111,zucchini bacterial wilt,Zucchini,2215
+data/raw/images/test/zucchini_bacterial_wilt_Bing_0105.jpg,data/raw/annotations/test/zucchini_bacterial_wilt_Bing_0105.png,111,zucchini bacterial wilt,Zucchini,2216
+data/raw/images/test/zucchini_bacterial_wilt_Bing_0140.jpg,data/raw/annotations/test/zucchini_bacterial_wilt_Bing_0140.png,111,zucchini bacterial wilt,Zucchini,2217
+data/raw/images/test/zucchini_bacterial_wilt_Bing_0170.jpg,data/raw/annotations/test/zucchini_bacterial_wilt_Bing_0170.png,111,zucchini bacterial wilt,Zucchini,2218
+data/raw/images/test/zucchini_bacterial_wilt_Bing_0188.jpg,data/raw/annotations/test/zucchini_bacterial_wilt_Bing_0188.png,111,zucchini bacterial wilt,Zucchini,2219
+data/raw/images/test/zucchini_bacterial_wilt_Bing_0260.jpg,data/raw/annotations/test/zucchini_bacterial_wilt_Bing_0260.png,111,zucchini bacterial wilt,Zucchini,2220
+data/raw/images/test/zucchini_bacterial_wilt_Google_0024.jpg,data/raw/annotations/test/zucchini_bacterial_wilt_Google_0024.png,111,zucchini bacterial wilt,Zucchini,2221
+data/raw/images/test/zucchini_bacterial_wilt_Google_0057.jpg,data/raw/annotations/test/zucchini_bacterial_wilt_Google_0057.png,111,zucchini bacterial wilt,Zucchini,2222
+data/raw/images/test/zucchini_bacterial_wilt_Google_0060.jpg,data/raw/annotations/test/zucchini_bacterial_wilt_Google_0060.png,111,zucchini bacterial wilt,Zucchini,2223
+data/raw/images/test/zucchini_bacterial_wilt_Google_0277.jpg,data/raw/annotations/test/zucchini_bacterial_wilt_Google_0277.png,111,zucchini bacterial wilt,Zucchini,2224
+data/raw/images/test/zucchini_downy_mildew_Bing_0025.jpg,data/raw/annotations/test/zucchini_downy_mildew_Bing_0025.png,112,zucchini downy mildew,Zucchini,2225
+data/raw/images/test/zucchini_downy_mildew_Bing_0035.jpg,data/raw/annotations/test/zucchini_downy_mildew_Bing_0035.png,112,zucchini downy mildew,Zucchini,2226
+data/raw/images/test/zucchini_downy_mildew_Bing_0047.jpg,data/raw/annotations/test/zucchini_downy_mildew_Bing_0047.png,112,zucchini downy mildew,Zucchini,2227
+data/raw/images/test/zucchini_downy_mildew_Bing_0084.jpg,data/raw/annotations/test/zucchini_downy_mildew_Bing_0084.png,112,zucchini downy mildew,Zucchini,2228
+data/raw/images/test/zucchini_downy_mildew_Bing_0159.jpg,data/raw/annotations/test/zucchini_downy_mildew_Bing_0159.png,112,zucchini downy mildew,Zucchini,2229
+data/raw/images/test/zucchini_downy_mildew_Bing_0169.jpg,data/raw/annotations/test/zucchini_downy_mildew_Bing_0169.png,112,zucchini downy mildew,Zucchini,2230
+data/raw/images/test/zucchini_downy_mildew_Bing_0214.jpg,data/raw/annotations/test/zucchini_downy_mildew_Bing_0214.png,112,zucchini downy mildew,Zucchini,2231
+data/raw/images/test/zucchini_downy_mildew_Bing_0234.jpg,data/raw/annotations/test/zucchini_downy_mildew_Bing_0234.png,112,zucchini downy mildew,Zucchini,2232
+data/raw/images/test/zucchini_downy_mildew_Bing_0259.jpg,data/raw/annotations/test/zucchini_downy_mildew_Bing_0259.png,112,zucchini downy mildew,Zucchini,2233
+data/raw/images/test/zucchini_powdery_mildew_Bing_0002.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0002.png,113,zucchini powdery mildew,Zucchini,2234
+data/raw/images/test/zucchini_powdery_mildew_Bing_0003.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0003.png,113,zucchini powdery mildew,Zucchini,2235
+data/raw/images/test/zucchini_powdery_mildew_Bing_0004.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0004.png,113,zucchini powdery mildew,Zucchini,2236
+data/raw/images/test/zucchini_powdery_mildew_Bing_0009.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0009.png,113,zucchini powdery mildew,Zucchini,2237
+data/raw/images/test/zucchini_powdery_mildew_Bing_0010.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0010.png,113,zucchini powdery mildew,Zucchini,2238
+data/raw/images/test/zucchini_powdery_mildew_Bing_0020.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0020.png,113,zucchini powdery mildew,Zucchini,2239
+data/raw/images/test/zucchini_powdery_mildew_Bing_0029.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0029.png,113,zucchini powdery mildew,Zucchini,2240
+data/raw/images/test/zucchini_powdery_mildew_Bing_0046.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0046.png,113,zucchini powdery mildew,Zucchini,2241
+data/raw/images/test/zucchini_powdery_mildew_Bing_0047.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0047.png,113,zucchini powdery mildew,Zucchini,2242
+data/raw/images/test/zucchini_powdery_mildew_Bing_0052.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0052.png,113,zucchini powdery mildew,Zucchini,2243
+data/raw/images/test/zucchini_powdery_mildew_Bing_0054.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0054.png,113,zucchini powdery mildew,Zucchini,2244
+data/raw/images/test/zucchini_powdery_mildew_Bing_0068.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0068.png,113,zucchini powdery mildew,Zucchini,2245
+data/raw/images/test/zucchini_powdery_mildew_Bing_0100.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0100.png,113,zucchini powdery mildew,Zucchini,2246
+data/raw/images/test/zucchini_powdery_mildew_Bing_0109.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0109.png,113,zucchini powdery mildew,Zucchini,2247
+data/raw/images/test/zucchini_powdery_mildew_Bing_0110.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0110.png,113,zucchini powdery mildew,Zucchini,2248
+data/raw/images/test/zucchini_powdery_mildew_Bing_0124.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0124.png,113,zucchini powdery mildew,Zucchini,2249
+data/raw/images/test/zucchini_powdery_mildew_Bing_0155.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0155.png,113,zucchini powdery mildew,Zucchini,2250
+data/raw/images/test/zucchini_powdery_mildew_Bing_0170.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0170.png,113,zucchini powdery mildew,Zucchini,2251
+data/raw/images/test/zucchini_powdery_mildew_Bing_0194.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0194.png,113,zucchini powdery mildew,Zucchini,2252
+data/raw/images/test/zucchini_powdery_mildew_Bing_0195.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0195.png,113,zucchini powdery mildew,Zucchini,2253
+data/raw/images/test/zucchini_powdery_mildew_Bing_0218.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0218.png,113,zucchini powdery mildew,Zucchini,2254
+data/raw/images/test/zucchini_powdery_mildew_Bing_0224.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0224.png,113,zucchini powdery mildew,Zucchini,2255
+data/raw/images/test/zucchini_powdery_mildew_Bing_0233.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0233.png,113,zucchini powdery mildew,Zucchini,2256
+data/raw/images/test/zucchini_powdery_mildew_Bing_0239.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0239.png,113,zucchini powdery mildew,Zucchini,2257
+data/raw/images/test/zucchini_powdery_mildew_Bing_0248.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0248.png,113,zucchini powdery mildew,Zucchini,2258
+data/raw/images/test/zucchini_powdery_mildew_Bing_0251.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0251.png,113,zucchini powdery mildew,Zucchini,2259
+data/raw/images/test/zucchini_powdery_mildew_Bing_0267.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0267.png,113,zucchini powdery mildew,Zucchini,2260
+data/raw/images/test/zucchini_powdery_mildew_Bing_0289.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0289.png,113,zucchini powdery mildew,Zucchini,2261
+data/raw/images/test/zucchini_powdery_mildew_Bing_0308.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0308.png,113,zucchini powdery mildew,Zucchini,2262
+data/raw/images/test/zucchini_powdery_mildew_Bing_0312.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0312.png,113,zucchini powdery mildew,Zucchini,2263
+data/raw/images/test/zucchini_powdery_mildew_Bing_0336.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0336.png,113,zucchini powdery mildew,Zucchini,2264
+data/raw/images/test/zucchini_powdery_mildew_Bing_0337.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0337.png,113,zucchini powdery mildew,Zucchini,2265
+data/raw/images/test/zucchini_powdery_mildew_Bing_0347.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Bing_0347.png,113,zucchini powdery mildew,Zucchini,2266
+data/raw/images/test/zucchini_powdery_mildew_Google_0045.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Google_0045.png,113,zucchini powdery mildew,Zucchini,2267
+data/raw/images/test/zucchini_powdery_mildew_Google_0118.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Google_0118.png,113,zucchini powdery mildew,Zucchini,2268
+data/raw/images/test/zucchini_powdery_mildew_Google_0157.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Google_0157.png,113,zucchini powdery mildew,Zucchini,2269
+data/raw/images/test/zucchini_powdery_mildew_Google_0186.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Google_0186.png,113,zucchini powdery mildew,Zucchini,2270
+data/raw/images/test/zucchini_powdery_mildew_Google_0281.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Google_0281.png,113,zucchini powdery mildew,Zucchini,2271
+data/raw/images/test/zucchini_powdery_mildew_Google_0282.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Google_0282.png,113,zucchini powdery mildew,Zucchini,2272
+data/raw/images/test/zucchini_powdery_mildew_Google_0314.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Google_0314.png,113,zucchini powdery mildew,Zucchini,2273
+data/raw/images/test/zucchini_powdery_mildew_Google_0327.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Google_0327.png,113,zucchini powdery mildew,Zucchini,2274
+data/raw/images/test/zucchini_powdery_mildew_Google_0389.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Google_0389.png,113,zucchini powdery mildew,Zucchini,2275
+data/raw/images/test/zucchini_powdery_mildew_Google_0394.jpg,data/raw/annotations/test/zucchini_powdery_mildew_Google_0394.png,113,zucchini powdery mildew,Zucchini,2276
+data/raw/images/test/zucchini_yellow_mosaic_virus_11.jpg,data/raw/annotations/test/zucchini_yellow_mosaic_virus_11.png,114,zucchini yellow mosaic virus,Zucchini,2277
+data/raw/images/test/zucchini_yellow_mosaic_virus_164.jpg,data/raw/annotations/test/zucchini_yellow_mosaic_virus_164.png,114,zucchini yellow mosaic virus,Zucchini,2278
+data/raw/images/test/zucchini_yellow_mosaic_virus_179.jpg,data/raw/annotations/test/zucchini_yellow_mosaic_virus_179.png,114,zucchini yellow mosaic virus,Zucchini,2279
+data/raw/images/test/zucchini_yellow_mosaic_virus_236.jpg,data/raw/annotations/test/zucchini_yellow_mosaic_virus_236.png,114,zucchini yellow mosaic virus,Zucchini,2280
+data/raw/images/test/zucchini_yellow_mosaic_virus_66.jpg,data/raw/annotations/test/zucchini_yellow_mosaic_virus_66.png,114,zucchini yellow mosaic virus,Zucchini,2281
+data/raw/images/test/zucchini_yellow_mosaic_virus_67.jpg,data/raw/annotations/test/zucchini_yellow_mosaic_virus_67.png,114,zucchini yellow mosaic virus,Zucchini,2282
+data/raw/images/test/zucchini_yellow_mosaic_virus_9.jpg,data/raw/annotations/test/zucchini_yellow_mosaic_virus_9.png,114,zucchini yellow mosaic virus,Zucchini,2283
+data/raw/images/test/zucchini_yellow_mosaic_virus_google_0028.jpg,data/raw/annotations/test/zucchini_yellow_mosaic_virus_google_0028.png,114,zucchini yellow mosaic virus,Zucchini,2284
+data/raw/images/test/zucchini_yellow_mosaic_virus_google_0033.jpg,data/raw/annotations/test/zucchini_yellow_mosaic_virus_google_0033.png,114,zucchini yellow mosaic virus,Zucchini,2285
+data/raw/images/test/zucchini_yellow_mosaic_virus_google_0038.jpg,data/raw/annotations/test/zucchini_yellow_mosaic_virus_google_0038.png,114,zucchini yellow mosaic virus,Zucchini,2286
+data/raw/images/test/zucchini_yellow_mosaic_virus_google_0042.jpg,data/raw/annotations/test/zucchini_yellow_mosaic_virus_google_0042.png,114,zucchini yellow mosaic virus,Zucchini,2287
+data/raw/images/test/zucchini_yellow_mosaic_virus_google_0053.jpg,data/raw/annotations/test/zucchini_yellow_mosaic_virus_google_0053.png,114,zucchini yellow mosaic virus,Zucchini,2288
+data/raw/images/test/zucchini_yellow_mosaic_virus_google_0067.jpg,data/raw/annotations/test/zucchini_yellow_mosaic_virus_google_0067.png,114,zucchini yellow mosaic virus,Zucchini,2289
+data/raw/images/test/zucchini_yellow_mosaic_virus_google_0088.jpg,data/raw/annotations/test/zucchini_yellow_mosaic_virus_google_0088.png,114,zucchini yellow mosaic virus,Zucchini,2290
+data/raw/images/test/zucchini_yellow_mosaic_virus_google_0123.jpg,data/raw/annotations/test/zucchini_yellow_mosaic_virus_google_0123.png,114,zucchini yellow mosaic virus,Zucchini,2291
+data/raw/images/test/zucchini_yellow_mosaic_virus_google_0147.jpg,data/raw/annotations/test/zucchini_yellow_mosaic_virus_google_0147.png,114,zucchini yellow mosaic virus,Zucchini,2292
+data/raw/images/test/zucchini_yellow_mosaic_virus_google_0200.jpg,data/raw/annotations/test/zucchini_yellow_mosaic_virus_google_0200.png,114,zucchini yellow mosaic virus,Zucchini,2293
+data/raw/images/test/zucchini_yellow_mosaic_virus_google_0235.jpg,data/raw/annotations/test/zucchini_yellow_mosaic_virus_google_0235.png,114,zucchini yellow mosaic virus,Zucchini,2294
+data/raw/images/test/zucchini_yellow_mosaic_virus_google_0239.jpg,data/raw/annotations/test/zucchini_yellow_mosaic_virus_google_0239.png,114,zucchini yellow mosaic virus,Zucchini,2295

@@ -1,0 +1,14 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/test/celery_anthracnose_google_0003.jpg,data/raw/annotations/test/celery_anthracnose_google_0003.png,34,celery anthracnose,Celery,506
+data/raw/images/test/celery_anthracnose_google_0005.jpg,data/raw/annotations/test/celery_anthracnose_google_0005.png,34,celery anthracnose,Celery,507
+data/raw/images/test/celery_anthracnose_google_0007.jpg,data/raw/annotations/test/celery_anthracnose_google_0007.png,34,celery anthracnose,Celery,508
+data/raw/images/test/celery_anthracnose_google_0035.jpg,data/raw/annotations/test/celery_anthracnose_google_0035.png,34,celery anthracnose,Celery,509
+data/raw/images/test/celery_anthracnose_google_0087.jpg,data/raw/annotations/test/celery_anthracnose_google_0087.png,34,celery anthracnose,Celery,510
+data/raw/images/test/celery_anthracnose_google_0090.jpg,data/raw/annotations/test/celery_anthracnose_google_0090.png,34,celery anthracnose,Celery,511
+data/raw/images/test/celery_early_blight_2.jpg,data/raw/annotations/test/celery_early_blight_2.png,35,celery early blight,Celery,512
+data/raw/images/test/celery_early_blight_52.jpg,data/raw/annotations/test/celery_early_blight_52.png,35,celery early blight,Celery,513
+data/raw/images/test/celery_early_blight_58.jpg,data/raw/annotations/test/celery_early_blight_58.png,35,celery early blight,Celery,514
+data/raw/images/test/celery_early_blight_9.jpg,data/raw/annotations/test/celery_early_blight_9.png,35,celery early blight,Celery,515
+data/raw/images/test/celery_early_blight_google_0001.jpg,data/raw/annotations/test/celery_early_blight_google_0001.png,35,celery early blight,Celery,516
+data/raw/images/test/celery_early_blight_google_0009.jpg,data/raw/annotations/test/celery_early_blight_google_0009.png,35,celery early blight,Celery,517
+data/raw/images/test/celery_early_blight_google_0163.jpg,data/raw/annotations/test/celery_early_blight_google_0163.png,35,celery early blight,Celery,518

@@ -1,0 +1,15 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/test/grapevine_leafroll_disease_20.jpg,data/raw/annotations/test/grapevine_leafroll_disease_20.png,61,grapevine leafroll disease,Grapevine,1115
+data/raw/images/test/grapevine_leafroll_disease_google_0001.jpg,data/raw/annotations/test/grapevine_leafroll_disease_google_0001.png,61,grapevine leafroll disease,Grapevine,1116
+data/raw/images/test/grapevine_leafroll_disease_google_0015.jpg,data/raw/annotations/test/grapevine_leafroll_disease_google_0015.png,61,grapevine leafroll disease,Grapevine,1117
+data/raw/images/test/grapevine_leafroll_disease_google_0018.jpg,data/raw/annotations/test/grapevine_leafroll_disease_google_0018.png,61,grapevine leafroll disease,Grapevine,1118
+data/raw/images/test/grapevine_leafroll_disease_google_0023.jpg,data/raw/annotations/test/grapevine_leafroll_disease_google_0023.png,61,grapevine leafroll disease,Grapevine,1119
+data/raw/images/test/grapevine_leafroll_disease_google_0030.jpg,data/raw/annotations/test/grapevine_leafroll_disease_google_0030.png,61,grapevine leafroll disease,Grapevine,1120
+data/raw/images/test/grapevine_leafroll_disease_google_0036.jpg,data/raw/annotations/test/grapevine_leafroll_disease_google_0036.png,61,grapevine leafroll disease,Grapevine,1121
+data/raw/images/test/grapevine_leafroll_disease_google_0045.jpg,data/raw/annotations/test/grapevine_leafroll_disease_google_0045.png,61,grapevine leafroll disease,Grapevine,1122
+data/raw/images/test/grapevine_leafroll_disease_google_0050.jpg,data/raw/annotations/test/grapevine_leafroll_disease_google_0050.png,61,grapevine leafroll disease,Grapevine,1123
+data/raw/images/test/grapevine_leafroll_disease_google_0057.jpg,data/raw/annotations/test/grapevine_leafroll_disease_google_0057.png,61,grapevine leafroll disease,Grapevine,1124
+data/raw/images/test/grapevine_leafroll_disease_google_0093.jpg,data/raw/annotations/test/grapevine_leafroll_disease_google_0093.png,61,grapevine leafroll disease,Grapevine,1125
+data/raw/images/test/grapevine_leafroll_disease_google_0116.jpg,data/raw/annotations/test/grapevine_leafroll_disease_google_0116.png,61,grapevine leafroll disease,Grapevine,1126
+data/raw/images/test/grapevine_leafroll_disease_google_0154.jpg,data/raw/annotations/test/grapevine_leafroll_disease_google_0154.png,61,grapevine leafroll disease,Grapevine,1127
+data/raw/images/test/grapevine_leafroll_disease_google_0181.jpg,data/raw/annotations/test/grapevine_leafroll_disease_google_0181.png,61,grapevine leafroll disease,Grapevine,1128

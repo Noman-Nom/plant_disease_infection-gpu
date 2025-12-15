@@ -1,0 +1,26 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/val/plum_bacterial_spot_Bing_0037.jpg,data/raw/annotations/val/plum_bacterial_spot_Bing_0037.png,70,plum bacterial spot,Plum,692
+data/raw/images/val/plum_bacterial_spot_Bing_0043.jpg,data/raw/annotations/val/plum_bacterial_spot_Bing_0043.png,70,plum bacterial spot,Plum,693
+data/raw/images/val/plum_brown_rot_Bing_0004.jpg,data/raw/annotations/val/plum_brown_rot_Bing_0004.png,71,plum brown rot,Plum,694
+data/raw/images/val/plum_brown_rot_Bing_0010.jpg,data/raw/annotations/val/plum_brown_rot_Bing_0010.png,71,plum brown rot,Plum,695
+data/raw/images/val/plum_brown_rot_Bing_0033.jpg,data/raw/annotations/val/plum_brown_rot_Bing_0033.png,71,plum brown rot,Plum,696
+data/raw/images/val/plum_brown_rot_Bing_0041.jpg,data/raw/annotations/val/plum_brown_rot_Bing_0041.png,71,plum brown rot,Plum,697
+data/raw/images/val/plum_brown_rot_Bing_0044.jpg,data/raw/annotations/val/plum_brown_rot_Bing_0044.png,71,plum brown rot,Plum,698
+data/raw/images/val/plum_brown_rot_Bing_0048.jpg,data/raw/annotations/val/plum_brown_rot_Bing_0048.png,71,plum brown rot,Plum,699
+data/raw/images/val/plum_brown_rot_Bing_0067.jpg,data/raw/annotations/val/plum_brown_rot_Bing_0067.png,71,plum brown rot,Plum,700
+data/raw/images/val/plum_brown_rot_Bing_0204.jpg,data/raw/annotations/val/plum_brown_rot_Bing_0204.png,71,plum brown rot,Plum,701
+data/raw/images/val/plum_brown_rot_Google_0201.jpg,data/raw/annotations/val/plum_brown_rot_Google_0201.png,71,plum brown rot,Plum,702
+data/raw/images/val/plum_pocket_disease_19.jpg,data/raw/annotations/val/plum_pocket_disease_19.png,72,plum pocket disease,Plum,703
+data/raw/images/val/plum_pocket_disease_8.jpg,data/raw/annotations/val/plum_pocket_disease_8.png,72,plum pocket disease,Plum,704
+data/raw/images/val/plum_pocket_disease_google_0013.jpg,data/raw/annotations/val/plum_pocket_disease_google_0013.png,72,plum pocket disease,Plum,705
+data/raw/images/val/plum_pocket_disease_google_0041.jpg,data/raw/annotations/val/plum_pocket_disease_google_0041.png,72,plum pocket disease,Plum,706
+data/raw/images/val/plum_pocket_disease_google_0065.jpg,data/raw/annotations/val/plum_pocket_disease_google_0065.png,72,plum pocket disease,Plum,707
+data/raw/images/val/plum_pocket_disease_google_0105.jpg,data/raw/annotations/val/plum_pocket_disease_google_0105.png,72,plum pocket disease,Plum,708
+data/raw/images/val/plum_pox_virus_Bing_0004.jpg,data/raw/annotations/val/plum_pox_virus_Bing_0004.png,73,plum pox virus,Plum,709
+data/raw/images/val/plum_pox_virus_Bing_0099.jpg,data/raw/annotations/val/plum_pox_virus_Bing_0099.png,73,plum pox virus,Plum,710
+data/raw/images/val/plum_pox_virus_Bing_0111.jpg,data/raw/annotations/val/plum_pox_virus_Bing_0111.png,73,plum pox virus,Plum,711
+data/raw/images/val/plum_pox_virus_Bing_0142.jpg,data/raw/annotations/val/plum_pox_virus_Bing_0142.png,73,plum pox virus,Plum,712
+data/raw/images/val/plum_rust_Bing_0004.jpg,data/raw/annotations/val/plum_rust_Bing_0004.png,74,plum rust,Plum,713
+data/raw/images/val/plum_rust_Bing_0005.jpg,data/raw/annotations/val/plum_rust_Bing_0005.png,74,plum rust,Plum,714
+data/raw/images/val/plum_rust_Bing_0010.jpg,data/raw/annotations/val/plum_rust_Bing_0010.png,74,plum rust,Plum,715
+data/raw/images/val/plum_rust_Bing_0012.jpg,data/raw/annotations/val/plum_rust_Bing_0012.png,74,plum rust,Plum,716

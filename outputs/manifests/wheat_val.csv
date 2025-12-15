@@ -1,0 +1,193 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/val/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0172.jpg,data/raw/annotations/val/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0172.png,103,wheat bacterial leaf streak (black chaff),Wheat,1010
+data/raw/images/val/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0210.jpg,data/raw/annotations/val/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0210.png,103,wheat bacterial leaf streak (black chaff),Wheat,1011
+data/raw/images/val/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0214.jpg,data/raw/annotations/val/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0214.png,103,wheat bacterial leaf streak (black chaff),Wheat,1012
+data/raw/images/val/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0002.jpg,data/raw/annotations/val/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0002.png,103,wheat bacterial leaf streak (black chaff),Wheat,1013
+data/raw/images/val/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0015.jpg,data/raw/annotations/val/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0015.png,103,wheat bacterial leaf streak (black chaff),Wheat,1014
+data/raw/images/val/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0016.jpg,data/raw/annotations/val/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0016.png,103,wheat bacterial leaf streak (black chaff),Wheat,1015
+data/raw/images/val/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0021.jpg,data/raw/annotations/val/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0021.png,103,wheat bacterial leaf streak (black chaff),Wheat,1016
+data/raw/images/val/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0024.jpg,data/raw/annotations/val/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0024.png,103,wheat bacterial leaf streak (black chaff),Wheat,1017
+data/raw/images/val/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (12).jpg,data/raw/annotations/val/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (12).png,103,wheat bacterial leaf streak (black chaff),Wheat,1018
+data/raw/images/val/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (27).jpg,data/raw/annotations/val/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (27).png,103,wheat bacterial leaf streak (black chaff),Wheat,1019
+data/raw/images/val/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (10).jpg,data/raw/annotations/val/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (10).png,103,wheat bacterial leaf streak (black chaff),Wheat,1020
+data/raw/images/val/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (14).jpg,data/raw/annotations/val/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (14).png,103,wheat bacterial leaf streak (black chaff),Wheat,1021
+data/raw/images/val/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (6).jpg,data/raw/annotations/val/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (6).png,103,wheat bacterial leaf streak (black chaff),Wheat,1022
+data/raw/images/val/wheat_head_scab_Baidu_0001.jpg,data/raw/annotations/val/wheat_head_scab_Baidu_0001.png,104,wheat head scab,Wheat,1023
+data/raw/images/val/wheat_head_scab_Baidu_0028.jpg,data/raw/annotations/val/wheat_head_scab_Baidu_0028.png,104,wheat head scab,Wheat,1024
+data/raw/images/val/wheat_head_scab_Baidu_0044.jpg,data/raw/annotations/val/wheat_head_scab_Baidu_0044.png,104,wheat head scab,Wheat,1025
+data/raw/images/val/wheat_head_scab_Baidu_0049.jpg,data/raw/annotations/val/wheat_head_scab_Baidu_0049.png,104,wheat head scab,Wheat,1026
+data/raw/images/val/wheat_head_scab_Baidu_0050.jpg,data/raw/annotations/val/wheat_head_scab_Baidu_0050.png,104,wheat head scab,Wheat,1027
+data/raw/images/val/wheat_head_scab_Baidu_0057.jpg,data/raw/annotations/val/wheat_head_scab_Baidu_0057.png,104,wheat head scab,Wheat,1028
+data/raw/images/val/wheat_head_scab_Baidu_0100.jpg,data/raw/annotations/val/wheat_head_scab_Baidu_0100.png,104,wheat head scab,Wheat,1029
+data/raw/images/val/wheat_head_scab_Baidu_0231.jpg,data/raw/annotations/val/wheat_head_scab_Baidu_0231.png,104,wheat head scab,Wheat,1030
+data/raw/images/val/wheat_head_scab_Baidu_0245.jpg,data/raw/annotations/val/wheat_head_scab_Baidu_0245.png,104,wheat head scab,Wheat,1031
+data/raw/images/val/wheat_head_scab_Baidu_0258.jpg,data/raw/annotations/val/wheat_head_scab_Baidu_0258.png,104,wheat head scab,Wheat,1032
+data/raw/images/val/wheat_head_scab_Baidu_0267.jpg,data/raw/annotations/val/wheat_head_scab_Baidu_0267.png,104,wheat head scab,Wheat,1033
+data/raw/images/val/wheat_head_scab_Baidu_0282.jpg,data/raw/annotations/val/wheat_head_scab_Baidu_0282.png,104,wheat head scab,Wheat,1034
+data/raw/images/val/wheat_head_scab_Baidu_0298.jpg,data/raw/annotations/val/wheat_head_scab_Baidu_0298.png,104,wheat head scab,Wheat,1035
+data/raw/images/val/wheat_head_scab_Baidu_0369.jpg,data/raw/annotations/val/wheat_head_scab_Baidu_0369.png,104,wheat head scab,Wheat,1036
+data/raw/images/val/wheat_head_scab_Baidu_0394.jpg,data/raw/annotations/val/wheat_head_scab_Baidu_0394.png,104,wheat head scab,Wheat,1037
+data/raw/images/val/wheat_head_scab_Baidu_0406.jpg,data/raw/annotations/val/wheat_head_scab_Baidu_0406.png,104,wheat head scab,Wheat,1038
+data/raw/images/val/wheat_head_scab_Bing_0004.jpg,data/raw/annotations/val/wheat_head_scab_Bing_0004.png,104,wheat head scab,Wheat,1039
+data/raw/images/val/wheat_head_scab_Bing_0006.jpg,data/raw/annotations/val/wheat_head_scab_Bing_0006.png,104,wheat head scab,Wheat,1040
+data/raw/images/val/wheat_head_scab_Bing_0016.jpg,data/raw/annotations/val/wheat_head_scab_Bing_0016.png,104,wheat head scab,Wheat,1041
+data/raw/images/val/wheat_head_scab_Bing_0095.jpg,data/raw/annotations/val/wheat_head_scab_Bing_0095.png,104,wheat head scab,Wheat,1042
+data/raw/images/val/wheat_head_scab_Bing_0098.jpg,data/raw/annotations/val/wheat_head_scab_Bing_0098.png,104,wheat head scab,Wheat,1043
+data/raw/images/val/wheat_head_scab_Bing_0124.jpg,data/raw/annotations/val/wheat_head_scab_Bing_0124.png,104,wheat head scab,Wheat,1044
+data/raw/images/val/wheat_head_scab_Bing_0135.jpg,data/raw/annotations/val/wheat_head_scab_Bing_0135.png,104,wheat head scab,Wheat,1045
+data/raw/images/val/wheat_head_scab_Bing_0145.jpg,data/raw/annotations/val/wheat_head_scab_Bing_0145.png,104,wheat head scab,Wheat,1046
+data/raw/images/val/wheat_head_scab_Bing_0194.jpg,data/raw/annotations/val/wheat_head_scab_Bing_0194.png,104,wheat head scab,Wheat,1047
+data/raw/images/val/wheat_head_scab_Bing_0300.jpg,data/raw/annotations/val/wheat_head_scab_Bing_0300.png,104,wheat head scab,Wheat,1048
+data/raw/images/val/wheat_head_scab_Google_0061.jpg,data/raw/annotations/val/wheat_head_scab_Google_0061.png,104,wheat head scab,Wheat,1049
+data/raw/images/val/wheat_head_scab_Google_0092.jpg,data/raw/annotations/val/wheat_head_scab_Google_0092.png,104,wheat head scab,Wheat,1050
+data/raw/images/val/wheat_head_scab_Google_0259.jpg,data/raw/annotations/val/wheat_head_scab_Google_0259.png,104,wheat head scab,Wheat,1051
+data/raw/images/val/wheat_head_scab_Google_0266.jpg,data/raw/annotations/val/wheat_head_scab_Google_0266.png,104,wheat head scab,Wheat,1052
+data/raw/images/val/wheat_head_scab_Google_0295.jpg,data/raw/annotations/val/wheat_head_scab_Google_0295.png,104,wheat head scab,Wheat,1053
+data/raw/images/val/wheat_head_scab_Google_0327.jpg,data/raw/annotations/val/wheat_head_scab_Google_0327.png,104,wheat head scab,Wheat,1054
+data/raw/images/val/wheat_head_scab_Google_0357.jpg,data/raw/annotations/val/wheat_head_scab_Google_0357.png,104,wheat head scab,Wheat,1055
+data/raw/images/val/wheat_head_scab_Google_0371.jpg,data/raw/annotations/val/wheat_head_scab_Google_0371.png,104,wheat head scab,Wheat,1056
+data/raw/images/val/wheat_leaf_rust_Baidu_0007.jpg,data/raw/annotations/val/wheat_leaf_rust_Baidu_0007.png,105,wheat leaf rust,Wheat,1057
+data/raw/images/val/wheat_leaf_rust_Baidu_0046.jpg,data/raw/annotations/val/wheat_leaf_rust_Baidu_0046.png,105,wheat leaf rust,Wheat,1058
+data/raw/images/val/wheat_leaf_rust_Baidu_0122.jpg,data/raw/annotations/val/wheat_leaf_rust_Baidu_0122.png,105,wheat leaf rust,Wheat,1059
+data/raw/images/val/wheat_leaf_rust_Baidu_0345.jpg,data/raw/annotations/val/wheat_leaf_rust_Baidu_0345.png,105,wheat leaf rust,Wheat,1060
+data/raw/images/val/wheat_leaf_rust_Bing_0025.jpg,data/raw/annotations/val/wheat_leaf_rust_Bing_0025.png,105,wheat leaf rust,Wheat,1061
+data/raw/images/val/wheat_leaf_rust_Bing_0037.jpg,data/raw/annotations/val/wheat_leaf_rust_Bing_0037.png,105,wheat leaf rust,Wheat,1062
+data/raw/images/val/wheat_leaf_rust_Bing_0046.jpg,data/raw/annotations/val/wheat_leaf_rust_Bing_0046.png,105,wheat leaf rust,Wheat,1063
+data/raw/images/val/wheat_leaf_rust_Bing_0068.jpg,data/raw/annotations/val/wheat_leaf_rust_Bing_0068.png,105,wheat leaf rust,Wheat,1064
+data/raw/images/val/wheat_leaf_rust_Google_0000.jpg,data/raw/annotations/val/wheat_leaf_rust_Google_0000.png,105,wheat leaf rust,Wheat,1065
+data/raw/images/val/wheat_leaf_rust_Google_0052.jpg,data/raw/annotations/val/wheat_leaf_rust_Google_0052.png,105,wheat leaf rust,Wheat,1066
+data/raw/images/val/wheat_leaf_rust_Google_0128.jpg,data/raw/annotations/val/wheat_leaf_rust_Google_0128.png,105,wheat leaf rust,Wheat,1067
+data/raw/images/val/wheat_leaf_rust_Google_0221.jpg,data/raw/annotations/val/wheat_leaf_rust_Google_0221.png,105,wheat leaf rust,Wheat,1068
+data/raw/images/val/wheat_leaf_rust_Google_0251.jpg,data/raw/annotations/val/wheat_leaf_rust_Google_0251.png,105,wheat leaf rust,Wheat,1069
+data/raw/images/val/wheat_leaf_rust_Google_0278.jpg,data/raw/annotations/val/wheat_leaf_rust_Google_0278.png,105,wheat leaf rust,Wheat,1070
+data/raw/images/val/wheat_loose_smut_Baidu_0007.jpg,data/raw/annotations/val/wheat_loose_smut_Baidu_0007.png,106,wheat loose smut,Wheat,1071
+data/raw/images/val/wheat_loose_smut_Baidu_0010.jpg,data/raw/annotations/val/wheat_loose_smut_Baidu_0010.png,106,wheat loose smut,Wheat,1072
+data/raw/images/val/wheat_loose_smut_Baidu_0013.jpg,data/raw/annotations/val/wheat_loose_smut_Baidu_0013.png,106,wheat loose smut,Wheat,1073
+data/raw/images/val/wheat_loose_smut_Baidu_0015.jpg,data/raw/annotations/val/wheat_loose_smut_Baidu_0015.png,106,wheat loose smut,Wheat,1074
+data/raw/images/val/wheat_loose_smut_Baidu_0021.jpg,data/raw/annotations/val/wheat_loose_smut_Baidu_0021.png,106,wheat loose smut,Wheat,1075
+data/raw/images/val/wheat_loose_smut_Bing_0000.jpg,data/raw/annotations/val/wheat_loose_smut_Bing_0000.png,106,wheat loose smut,Wheat,1076
+data/raw/images/val/wheat_loose_smut_Bing_0011.jpg,data/raw/annotations/val/wheat_loose_smut_Bing_0011.png,106,wheat loose smut,Wheat,1077
+data/raw/images/val/wheat_loose_smut_Bing_0014.jpg,data/raw/annotations/val/wheat_loose_smut_Bing_0014.png,106,wheat loose smut,Wheat,1078
+data/raw/images/val/wheat_loose_smut_Bing_0018.jpg,data/raw/annotations/val/wheat_loose_smut_Bing_0018.png,106,wheat loose smut,Wheat,1079
+data/raw/images/val/wheat_loose_smut_Bing_0028.jpg,data/raw/annotations/val/wheat_loose_smut_Bing_0028.png,106,wheat loose smut,Wheat,1080
+data/raw/images/val/wheat_loose_smut_Bing_0043.jpg,data/raw/annotations/val/wheat_loose_smut_Bing_0043.png,106,wheat loose smut,Wheat,1081
+data/raw/images/val/wheat_loose_smut_Bing_0062.jpg,data/raw/annotations/val/wheat_loose_smut_Bing_0062.png,106,wheat loose smut,Wheat,1082
+data/raw/images/val/wheat_loose_smut_Bing_0071.jpg,data/raw/annotations/val/wheat_loose_smut_Bing_0071.png,106,wheat loose smut,Wheat,1083
+data/raw/images/val/wheat_loose_smut_Bing_0073.jpg,data/raw/annotations/val/wheat_loose_smut_Bing_0073.png,106,wheat loose smut,Wheat,1084
+data/raw/images/val/wheat_loose_smut_Bing_0117.jpg,data/raw/annotations/val/wheat_loose_smut_Bing_0117.png,106,wheat loose smut,Wheat,1085
+data/raw/images/val/wheat_loose_smut_Bing_0187.jpg,data/raw/annotations/val/wheat_loose_smut_Bing_0187.png,106,wheat loose smut,Wheat,1086
+data/raw/images/val/wheat_loose_smut_Bing_0302.jpg,data/raw/annotations/val/wheat_loose_smut_Bing_0302.png,106,wheat loose smut,Wheat,1087
+data/raw/images/val/wheat_loose_smut_Bing_0337.jpg,data/raw/annotations/val/wheat_loose_smut_Bing_0337.png,106,wheat loose smut,Wheat,1088
+data/raw/images/val/wheat_loose_smut_Google_0002.jpg,data/raw/annotations/val/wheat_loose_smut_Google_0002.png,106,wheat loose smut,Wheat,1089
+data/raw/images/val/wheat_loose_smut_Google_0010.jpg,data/raw/annotations/val/wheat_loose_smut_Google_0010.png,106,wheat loose smut,Wheat,1090
+data/raw/images/val/wheat_loose_smut_Google_0013.jpg,data/raw/annotations/val/wheat_loose_smut_Google_0013.png,106,wheat loose smut,Wheat,1091
+data/raw/images/val/wheat_loose_smut_Google_0061.jpg,data/raw/annotations/val/wheat_loose_smut_Google_0061.png,106,wheat loose smut,Wheat,1092
+data/raw/images/val/wheat_loose_smut_Google_0285.jpg,data/raw/annotations/val/wheat_loose_smut_Google_0285.png,106,wheat loose smut,Wheat,1093
+data/raw/images/val/wheat_powdery_mildew_Baidu_0000.jpg,data/raw/annotations/val/wheat_powdery_mildew_Baidu_0000.png,107,wheat powdery mildew,Wheat,1094
+data/raw/images/val/wheat_powdery_mildew_Baidu_0017.jpg,data/raw/annotations/val/wheat_powdery_mildew_Baidu_0017.png,107,wheat powdery mildew,Wheat,1095
+data/raw/images/val/wheat_powdery_mildew_Baidu_0022.jpg,data/raw/annotations/val/wheat_powdery_mildew_Baidu_0022.png,107,wheat powdery mildew,Wheat,1096
+data/raw/images/val/wheat_powdery_mildew_Baidu_0031.jpg,data/raw/annotations/val/wheat_powdery_mildew_Baidu_0031.png,107,wheat powdery mildew,Wheat,1097
+data/raw/images/val/wheat_powdery_mildew_Baidu_0042.jpg,data/raw/annotations/val/wheat_powdery_mildew_Baidu_0042.png,107,wheat powdery mildew,Wheat,1098
+data/raw/images/val/wheat_powdery_mildew_Baidu_0043.jpg,data/raw/annotations/val/wheat_powdery_mildew_Baidu_0043.png,107,wheat powdery mildew,Wheat,1099
+data/raw/images/val/wheat_powdery_mildew_Baidu_0066.jpg,data/raw/annotations/val/wheat_powdery_mildew_Baidu_0066.png,107,wheat powdery mildew,Wheat,1100
+data/raw/images/val/wheat_powdery_mildew_Baidu_0179.jpg,data/raw/annotations/val/wheat_powdery_mildew_Baidu_0179.png,107,wheat powdery mildew,Wheat,1101
+data/raw/images/val/wheat_powdery_mildew_Baidu_0188.jpg,data/raw/annotations/val/wheat_powdery_mildew_Baidu_0188.png,107,wheat powdery mildew,Wheat,1102
+data/raw/images/val/wheat_powdery_mildew_Baidu_0189.jpg,data/raw/annotations/val/wheat_powdery_mildew_Baidu_0189.png,107,wheat powdery mildew,Wheat,1103
+data/raw/images/val/wheat_powdery_mildew_Baidu_0296.jpg,data/raw/annotations/val/wheat_powdery_mildew_Baidu_0296.png,107,wheat powdery mildew,Wheat,1104
+data/raw/images/val/wheat_powdery_mildew_Baidu_0309.jpg,data/raw/annotations/val/wheat_powdery_mildew_Baidu_0309.png,107,wheat powdery mildew,Wheat,1105
+data/raw/images/val/wheat_powdery_mildew_Baidu_0316.jpg,data/raw/annotations/val/wheat_powdery_mildew_Baidu_0316.png,107,wheat powdery mildew,Wheat,1106
+data/raw/images/val/wheat_powdery_mildew_Bing_0004.jpg,data/raw/annotations/val/wheat_powdery_mildew_Bing_0004.png,107,wheat powdery mildew,Wheat,1107
+data/raw/images/val/wheat_powdery_mildew_Bing_0019.jpg,data/raw/annotations/val/wheat_powdery_mildew_Bing_0019.png,107,wheat powdery mildew,Wheat,1108
+data/raw/images/val/wheat_powdery_mildew_Bing_0057.jpg,data/raw/annotations/val/wheat_powdery_mildew_Bing_0057.png,107,wheat powdery mildew,Wheat,1109
+data/raw/images/val/wheat_powdery_mildew_Bing_0096.jpg,data/raw/annotations/val/wheat_powdery_mildew_Bing_0096.png,107,wheat powdery mildew,Wheat,1110
+data/raw/images/val/wheat_powdery_mildew_Bing_0108.jpg,data/raw/annotations/val/wheat_powdery_mildew_Bing_0108.png,107,wheat powdery mildew,Wheat,1111
+data/raw/images/val/wheat_powdery_mildew_Bing_0122.jpg,data/raw/annotations/val/wheat_powdery_mildew_Bing_0122.png,107,wheat powdery mildew,Wheat,1112
+data/raw/images/val/wheat_powdery_mildew_Bing_0172.jpg,data/raw/annotations/val/wheat_powdery_mildew_Bing_0172.png,107,wheat powdery mildew,Wheat,1113
+data/raw/images/val/wheat_powdery_mildew_Bing_0173.jpg,data/raw/annotations/val/wheat_powdery_mildew_Bing_0173.png,107,wheat powdery mildew,Wheat,1114
+data/raw/images/val/wheat_powdery_mildew_Bing_0193.jpg,data/raw/annotations/val/wheat_powdery_mildew_Bing_0193.png,107,wheat powdery mildew,Wheat,1115
+data/raw/images/val/wheat_powdery_mildew_Bing_0258.jpg,data/raw/annotations/val/wheat_powdery_mildew_Bing_0258.png,107,wheat powdery mildew,Wheat,1116
+data/raw/images/val/wheat_powdery_mildew_Google_0073.jpg,data/raw/annotations/val/wheat_powdery_mildew_Google_0073.png,107,wheat powdery mildew,Wheat,1117
+data/raw/images/val/wheat_powdery_mildew_Google_0090.jpg,data/raw/annotations/val/wheat_powdery_mildew_Google_0090.png,107,wheat powdery mildew,Wheat,1118
+data/raw/images/val/wheat_powdery_mildew_Google_0137.jpg,data/raw/annotations/val/wheat_powdery_mildew_Google_0137.png,107,wheat powdery mildew,Wheat,1119
+data/raw/images/val/wheat_powdery_mildew_Google_0280.jpg,data/raw/annotations/val/wheat_powdery_mildew_Google_0280.png,107,wheat powdery mildew,Wheat,1120
+data/raw/images/val/wheat_powdery_mildew_Google_0298.jpg,data/raw/annotations/val/wheat_powdery_mildew_Google_0298.png,107,wheat powdery mildew,Wheat,1121
+data/raw/images/val/wheat_powdery_mildew_Google_0331.jpg,data/raw/annotations/val/wheat_powdery_mildew_Google_0331.png,107,wheat powdery mildew,Wheat,1122
+data/raw/images/val/wheat_septoria_blotch_Baidu_0010.jpg,data/raw/annotations/val/wheat_septoria_blotch_Baidu_0010.png,108,wheat septoria blotch,Wheat,1123
+data/raw/images/val/wheat_septoria_blotch_Baidu_0124.jpg,data/raw/annotations/val/wheat_septoria_blotch_Baidu_0124.png,108,wheat septoria blotch,Wheat,1124
+data/raw/images/val/wheat_septoria_blotch_Google_0002.jpg,data/raw/annotations/val/wheat_septoria_blotch_Google_0002.png,108,wheat septoria blotch,Wheat,1125
+data/raw/images/val/wheat_septoria_blotch_Google_0165.jpg,data/raw/annotations/val/wheat_septoria_blotch_Google_0165.png,108,wheat septoria blotch,Wheat,1126
+data/raw/images/val/wheat_septoria_blotch_Google_0212.jpg,data/raw/annotations/val/wheat_septoria_blotch_Google_0212.png,108,wheat septoria blotch,Wheat,1127
+data/raw/images/val/wheat_septoria_blotch_Google_0287.jpg,data/raw/annotations/val/wheat_septoria_blotch_Google_0287.png,108,wheat septoria blotch,Wheat,1128
+data/raw/images/val/wheat_septoria_blotch_blotch (104).jpg,data/raw/annotations/val/wheat_septoria_blotch_blotch (104).png,108,wheat septoria blotch,Wheat,1129
+data/raw/images/val/wheat_septoria_blotch_blotch (105).jpg,data/raw/annotations/val/wheat_septoria_blotch_blotch (105).png,108,wheat septoria blotch,Wheat,1130
+data/raw/images/val/wheat_septoria_blotch_blotch (123).jpg,data/raw/annotations/val/wheat_septoria_blotch_blotch (123).png,108,wheat septoria blotch,Wheat,1131
+data/raw/images/val/wheat_septoria_blotch_blotch (124).jpg,data/raw/annotations/val/wheat_septoria_blotch_blotch (124).png,108,wheat septoria blotch,Wheat,1132
+data/raw/images/val/wheat_septoria_blotch_blotch (125).jpg,data/raw/annotations/val/wheat_septoria_blotch_blotch (125).png,108,wheat septoria blotch,Wheat,1133
+data/raw/images/val/wheat_septoria_blotch_blotch (131).jpg,data/raw/annotations/val/wheat_septoria_blotch_blotch (131).png,108,wheat septoria blotch,Wheat,1134
+data/raw/images/val/wheat_septoria_blotch_blotch (132).jpg,data/raw/annotations/val/wheat_septoria_blotch_blotch (132).png,108,wheat septoria blotch,Wheat,1135
+data/raw/images/val/wheat_septoria_blotch_blotch (16).jpg,data/raw/annotations/val/wheat_septoria_blotch_blotch (16).png,108,wheat septoria blotch,Wheat,1136
+data/raw/images/val/wheat_septoria_blotch_blotch (18).jpg,data/raw/annotations/val/wheat_septoria_blotch_blotch (18).png,108,wheat septoria blotch,Wheat,1137
+data/raw/images/val/wheat_septoria_blotch_blotch (20).jpg,data/raw/annotations/val/wheat_septoria_blotch_blotch (20).png,108,wheat septoria blotch,Wheat,1138
+data/raw/images/val/wheat_septoria_blotch_blotch (37).jpg,data/raw/annotations/val/wheat_septoria_blotch_blotch (37).png,108,wheat septoria blotch,Wheat,1139
+data/raw/images/val/wheat_septoria_blotch_blotch (55).jpg,data/raw/annotations/val/wheat_septoria_blotch_blotch (55).png,108,wheat septoria blotch,Wheat,1140
+data/raw/images/val/wheat_septoria_blotch_blotch (58).jpg,data/raw/annotations/val/wheat_septoria_blotch_blotch (58).png,108,wheat septoria blotch,Wheat,1141
+data/raw/images/val/wheat_septoria_blotch_blotch (59).jpg,data/raw/annotations/val/wheat_septoria_blotch_blotch (59).png,108,wheat septoria blotch,Wheat,1142
+data/raw/images/val/wheat_septoria_blotch_blotch (60).jpg,data/raw/annotations/val/wheat_septoria_blotch_blotch (60).png,108,wheat septoria blotch,Wheat,1143
+data/raw/images/val/wheat_septoria_blotch_blotch (74).jpg,data/raw/annotations/val/wheat_septoria_blotch_blotch (74).png,108,wheat septoria blotch,Wheat,1144
+data/raw/images/val/wheat_septoria_blotch_blotch (91).jpg,data/raw/annotations/val/wheat_septoria_blotch_blotch (91).png,108,wheat septoria blotch,Wheat,1145
+data/raw/images/val/wheat_septoria_blotch_google_septoria (25).jpg,data/raw/annotations/val/wheat_septoria_blotch_google_septoria (25).png,108,wheat septoria blotch,Wheat,1146
+data/raw/images/val/wheat_septoria_blotch_google_septoria (5).jpg,data/raw/annotations/val/wheat_septoria_blotch_google_septoria (5).png,108,wheat septoria blotch,Wheat,1147
+data/raw/images/val/wheat_stem_rust_Bing_0007.jpg,data/raw/annotations/val/wheat_stem_rust_Bing_0007.png,109,wheat stem rust,Wheat,1148
+data/raw/images/val/wheat_stem_rust_Bing_0048.jpg,data/raw/annotations/val/wheat_stem_rust_Bing_0048.png,109,wheat stem rust,Wheat,1149
+data/raw/images/val/wheat_stem_rust_Bing_0049.jpg,data/raw/annotations/val/wheat_stem_rust_Bing_0049.png,109,wheat stem rust,Wheat,1150
+data/raw/images/val/wheat_stem_rust_Bing_0076.jpg,data/raw/annotations/val/wheat_stem_rust_Bing_0076.png,109,wheat stem rust,Wheat,1151
+data/raw/images/val/wheat_stem_rust_Bing_0086.jpg,data/raw/annotations/val/wheat_stem_rust_Bing_0086.png,109,wheat stem rust,Wheat,1152
+data/raw/images/val/wheat_stem_rust_Bing_0112.jpg,data/raw/annotations/val/wheat_stem_rust_Bing_0112.png,109,wheat stem rust,Wheat,1153
+data/raw/images/val/wheat_stem_rust_Bing_0124.jpg,data/raw/annotations/val/wheat_stem_rust_Bing_0124.png,109,wheat stem rust,Wheat,1154
+data/raw/images/val/wheat_stem_rust_Bing_0138.jpg,data/raw/annotations/val/wheat_stem_rust_Bing_0138.png,109,wheat stem rust,Wheat,1155
+data/raw/images/val/wheat_stem_rust_Bing_0150.jpg,data/raw/annotations/val/wheat_stem_rust_Bing_0150.png,109,wheat stem rust,Wheat,1156
+data/raw/images/val/wheat_stem_rust_Bing_0196.jpg,data/raw/annotations/val/wheat_stem_rust_Bing_0196.png,109,wheat stem rust,Wheat,1157
+data/raw/images/val/wheat_stem_rust_Bing_0213.jpg,data/raw/annotations/val/wheat_stem_rust_Bing_0213.png,109,wheat stem rust,Wheat,1158
+data/raw/images/val/wheat_stem_rust_Bing_0268.jpg,data/raw/annotations/val/wheat_stem_rust_Bing_0268.png,109,wheat stem rust,Wheat,1159
+data/raw/images/val/wheat_stem_rust_Bing_0289.jpg,data/raw/annotations/val/wheat_stem_rust_Bing_0289.png,109,wheat stem rust,Wheat,1160
+data/raw/images/val/wheat_stem_rust_Google_0005.jpg,data/raw/annotations/val/wheat_stem_rust_Google_0005.png,109,wheat stem rust,Wheat,1161
+data/raw/images/val/wheat_stem_rust_Google_0151.jpg,data/raw/annotations/val/wheat_stem_rust_Google_0151.png,109,wheat stem rust,Wheat,1162
+data/raw/images/val/wheat_stem_rust_Google_0157.jpg,data/raw/annotations/val/wheat_stem_rust_Google_0157.png,109,wheat stem rust,Wheat,1163
+data/raw/images/val/wheat_stripe_rust_Baidu_0005.jpg,data/raw/annotations/val/wheat_stripe_rust_Baidu_0005.png,110,wheat stripe rust,Wheat,1164
+data/raw/images/val/wheat_stripe_rust_Baidu_0024.jpg,data/raw/annotations/val/wheat_stripe_rust_Baidu_0024.png,110,wheat stripe rust,Wheat,1165
+data/raw/images/val/wheat_stripe_rust_Baidu_0044.jpg,data/raw/annotations/val/wheat_stripe_rust_Baidu_0044.png,110,wheat stripe rust,Wheat,1166
+data/raw/images/val/wheat_stripe_rust_Baidu_0113.jpg,data/raw/annotations/val/wheat_stripe_rust_Baidu_0113.png,110,wheat stripe rust,Wheat,1167
+data/raw/images/val/wheat_stripe_rust_Baidu_0168.jpg,data/raw/annotations/val/wheat_stripe_rust_Baidu_0168.png,110,wheat stripe rust,Wheat,1168
+data/raw/images/val/wheat_stripe_rust_Baidu_0192.jpg,data/raw/annotations/val/wheat_stripe_rust_Baidu_0192.png,110,wheat stripe rust,Wheat,1169
+data/raw/images/val/wheat_stripe_rust_Baidu_0204.jpg,data/raw/annotations/val/wheat_stripe_rust_Baidu_0204.png,110,wheat stripe rust,Wheat,1170
+data/raw/images/val/wheat_stripe_rust_Baidu_0223.jpg,data/raw/annotations/val/wheat_stripe_rust_Baidu_0223.png,110,wheat stripe rust,Wheat,1171
+data/raw/images/val/wheat_stripe_rust_Baidu_0240.jpg,data/raw/annotations/val/wheat_stripe_rust_Baidu_0240.png,110,wheat stripe rust,Wheat,1172
+data/raw/images/val/wheat_stripe_rust_Baidu_0299.jpg,data/raw/annotations/val/wheat_stripe_rust_Baidu_0299.png,110,wheat stripe rust,Wheat,1173
+data/raw/images/val/wheat_stripe_rust_Baidu_0341.jpg,data/raw/annotations/val/wheat_stripe_rust_Baidu_0341.png,110,wheat stripe rust,Wheat,1174
+data/raw/images/val/wheat_stripe_rust_Baidu_0396.jpg,data/raw/annotations/val/wheat_stripe_rust_Baidu_0396.png,110,wheat stripe rust,Wheat,1175
+data/raw/images/val/wheat_stripe_rust_Baidu_0430.jpg,data/raw/annotations/val/wheat_stripe_rust_Baidu_0430.png,110,wheat stripe rust,Wheat,1176
+data/raw/images/val/wheat_stripe_rust_Baidu_0438.jpg,data/raw/annotations/val/wheat_stripe_rust_Baidu_0438.png,110,wheat stripe rust,Wheat,1177
+data/raw/images/val/wheat_stripe_rust_Bing_0004.jpg,data/raw/annotations/val/wheat_stripe_rust_Bing_0004.png,110,wheat stripe rust,Wheat,1178
+data/raw/images/val/wheat_stripe_rust_Bing_0008.jpg,data/raw/annotations/val/wheat_stripe_rust_Bing_0008.png,110,wheat stripe rust,Wheat,1179
+data/raw/images/val/wheat_stripe_rust_Bing_0021.jpg,data/raw/annotations/val/wheat_stripe_rust_Bing_0021.png,110,wheat stripe rust,Wheat,1180
+data/raw/images/val/wheat_stripe_rust_Bing_0026.jpg,data/raw/annotations/val/wheat_stripe_rust_Bing_0026.png,110,wheat stripe rust,Wheat,1181
+data/raw/images/val/wheat_stripe_rust_Bing_0037.jpg,data/raw/annotations/val/wheat_stripe_rust_Bing_0037.png,110,wheat stripe rust,Wheat,1182
+data/raw/images/val/wheat_stripe_rust_Bing_0042.jpg,data/raw/annotations/val/wheat_stripe_rust_Bing_0042.png,110,wheat stripe rust,Wheat,1183
+data/raw/images/val/wheat_stripe_rust_Bing_0047.jpg,data/raw/annotations/val/wheat_stripe_rust_Bing_0047.png,110,wheat stripe rust,Wheat,1184
+data/raw/images/val/wheat_stripe_rust_Bing_0054.jpg,data/raw/annotations/val/wheat_stripe_rust_Bing_0054.png,110,wheat stripe rust,Wheat,1185
+data/raw/images/val/wheat_stripe_rust_Bing_0063.jpg,data/raw/annotations/val/wheat_stripe_rust_Bing_0063.png,110,wheat stripe rust,Wheat,1186
+data/raw/images/val/wheat_stripe_rust_Bing_0064.jpg,data/raw/annotations/val/wheat_stripe_rust_Bing_0064.png,110,wheat stripe rust,Wheat,1187
+data/raw/images/val/wheat_stripe_rust_Bing_0070.jpg,data/raw/annotations/val/wheat_stripe_rust_Bing_0070.png,110,wheat stripe rust,Wheat,1188
+data/raw/images/val/wheat_stripe_rust_Bing_0071.jpg,data/raw/annotations/val/wheat_stripe_rust_Bing_0071.png,110,wheat stripe rust,Wheat,1189
+data/raw/images/val/wheat_stripe_rust_Bing_0082.jpg,data/raw/annotations/val/wheat_stripe_rust_Bing_0082.png,110,wheat stripe rust,Wheat,1190
+data/raw/images/val/wheat_stripe_rust_Bing_0094.jpg,data/raw/annotations/val/wheat_stripe_rust_Bing_0094.png,110,wheat stripe rust,Wheat,1191
+data/raw/images/val/wheat_stripe_rust_Bing_0164.jpg,data/raw/annotations/val/wheat_stripe_rust_Bing_0164.png,110,wheat stripe rust,Wheat,1192
+data/raw/images/val/wheat_stripe_rust_Bing_0186.jpg,data/raw/annotations/val/wheat_stripe_rust_Bing_0186.png,110,wheat stripe rust,Wheat,1193
+data/raw/images/val/wheat_stripe_rust_Bing_0195.jpg,data/raw/annotations/val/wheat_stripe_rust_Bing_0195.png,110,wheat stripe rust,Wheat,1194
+data/raw/images/val/wheat_stripe_rust_Bing_0197.jpg,data/raw/annotations/val/wheat_stripe_rust_Bing_0197.png,110,wheat stripe rust,Wheat,1195
+data/raw/images/val/wheat_stripe_rust_Bing_0247.jpg,data/raw/annotations/val/wheat_stripe_rust_Bing_0247.png,110,wheat stripe rust,Wheat,1196
+data/raw/images/val/wheat_stripe_rust_Bing_0268.jpg,data/raw/annotations/val/wheat_stripe_rust_Bing_0268.png,110,wheat stripe rust,Wheat,1197
+data/raw/images/val/wheat_stripe_rust_Bing_0290.jpg,data/raw/annotations/val/wheat_stripe_rust_Bing_0290.png,110,wheat stripe rust,Wheat,1198
+data/raw/images/val/wheat_stripe_rust_Bing_0300.jpg,data/raw/annotations/val/wheat_stripe_rust_Bing_0300.png,110,wheat stripe rust,Wheat,1199
+data/raw/images/val/wheat_stripe_rust_Google_0019.jpg,data/raw/annotations/val/wheat_stripe_rust_Google_0019.png,110,wheat stripe rust,Wheat,1200
+data/raw/images/val/wheat_stripe_rust_Google_0097.jpg,data/raw/annotations/val/wheat_stripe_rust_Google_0097.png,110,wheat stripe rust,Wheat,1201

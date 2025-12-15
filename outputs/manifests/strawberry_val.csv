@@ -1,0 +1,12 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/val/strawberry_anthracnose_google_0024.jpg,data/raw/annotations/val/strawberry_anthracnose_google_0024.png,90,strawberry anthracnose,Strawberry,880
+data/raw/images/val/strawberry_anthracnose_google_0025.jpg,data/raw/annotations/val/strawberry_anthracnose_google_0025.png,90,strawberry anthracnose,Strawberry,881
+data/raw/images/val/strawberry_anthracnose_google_0026.jpg,data/raw/annotations/val/strawberry_anthracnose_google_0026.png,90,strawberry anthracnose,Strawberry,882
+data/raw/images/val/strawberry_anthracnose_google_0041.jpg,data/raw/annotations/val/strawberry_anthracnose_google_0041.png,90,strawberry anthracnose,Strawberry,883
+data/raw/images/val/strawberry_anthracnose_google_0054.jpg,data/raw/annotations/val/strawberry_anthracnose_google_0054.png,90,strawberry anthracnose,Strawberry,884
+data/raw/images/val/strawberry_anthracnose_google_0074.jpg,data/raw/annotations/val/strawberry_anthracnose_google_0074.png,90,strawberry anthracnose,Strawberry,885
+data/raw/images/val/strawberry_leaf_scorch_google_0007.jpg,data/raw/annotations/val/strawberry_leaf_scorch_google_0007.png,91,strawberry leaf scorch,Strawberry,886
+data/raw/images/val/strawberry_leaf_scorch_google_0010.jpg,data/raw/annotations/val/strawberry_leaf_scorch_google_0010.png,91,strawberry leaf scorch,Strawberry,887
+data/raw/images/val/strawberry_leaf_scorch_google_0015.jpg,data/raw/annotations/val/strawberry_leaf_scorch_google_0015.png,91,strawberry leaf scorch,Strawberry,888
+data/raw/images/val/strawberry_leaf_scorch_google_0045.jpg,data/raw/annotations/val/strawberry_leaf_scorch_google_0045.png,91,strawberry leaf scorch,Strawberry,889
+data/raw/images/val/strawberry_leaf_scorch_google_0109.jpg,data/raw/annotations/val/strawberry_leaf_scorch_google_0109.png,91,strawberry leaf scorch,Strawberry,890

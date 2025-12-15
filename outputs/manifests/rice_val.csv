@@ -1,0 +1,18 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/val/rice_blast_148.jpg,data/raw/annotations/val/rice_blast_148.png,81,rice blast,Rice,759
+data/raw/images/val/rice_blast_24.jpg,data/raw/annotations/val/rice_blast_24.png,81,rice blast,Rice,760
+data/raw/images/val/rice_blast_54.jpg,data/raw/annotations/val/rice_blast_54.png,81,rice blast,Rice,761
+data/raw/images/val/rice_blast_69.jpg,data/raw/annotations/val/rice_blast_69.png,81,rice blast,Rice,762
+data/raw/images/val/rice_blast_85.jpg,data/raw/annotations/val/rice_blast_85.png,81,rice blast,Rice,763
+data/raw/images/val/rice_blast_google_0002.jpg,data/raw/annotations/val/rice_blast_google_0002.png,81,rice blast,Rice,764
+data/raw/images/val/rice_blast_google_0059.jpg,data/raw/annotations/val/rice_blast_google_0059.png,81,rice blast,Rice,765
+data/raw/images/val/rice_blast_google_0076.jpg,data/raw/annotations/val/rice_blast_google_0076.png,81,rice blast,Rice,766
+data/raw/images/val/rice_blast_google_0094.jpg,data/raw/annotations/val/rice_blast_google_0094.png,81,rice blast,Rice,767
+data/raw/images/val/rice_sheath_blight_130.jpg,data/raw/annotations/val/rice_sheath_blight_130.png,82,rice sheath blight,Rice,768
+data/raw/images/val/rice_sheath_blight_14.jpg,data/raw/annotations/val/rice_sheath_blight_14.png,82,rice sheath blight,Rice,769
+data/raw/images/val/rice_sheath_blight_34.jpg,data/raw/annotations/val/rice_sheath_blight_34.png,82,rice sheath blight,Rice,770
+data/raw/images/val/rice_sheath_blight_38.jpg,data/raw/annotations/val/rice_sheath_blight_38.png,82,rice sheath blight,Rice,771
+data/raw/images/val/rice_sheath_blight_68.jpg,data/raw/annotations/val/rice_sheath_blight_68.png,82,rice sheath blight,Rice,772
+data/raw/images/val/rice_sheath_blight_google_0047.jpg,data/raw/annotations/val/rice_sheath_blight_google_0047.png,82,rice sheath blight,Rice,773
+data/raw/images/val/rice_sheath_blight_google_0059.jpg,data/raw/annotations/val/rice_sheath_blight_google_0059.png,82,rice sheath blight,Rice,774
+data/raw/images/val/rice_sheath_blight_google_0105.jpg,data/raw/annotations/val/rice_sheath_blight_google_0105.png,82,rice sheath blight,Rice,775

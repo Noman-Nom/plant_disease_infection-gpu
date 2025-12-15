@@ -1,0 +1,111 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/train/rice_blast_10.jpg,data/raw/annotations/train/rice_blast_10.png,81,rice blast,Rice,4780
+data/raw/images/train/rice_blast_112.jpg,data/raw/annotations/train/rice_blast_112.png,81,rice blast,Rice,4781
+data/raw/images/train/rice_blast_13.jpg,data/raw/annotations/train/rice_blast_13.png,81,rice blast,Rice,4782
+data/raw/images/train/rice_blast_14.jpg,data/raw/annotations/train/rice_blast_14.png,81,rice blast,Rice,4783
+data/raw/images/train/rice_blast_145.jpg,data/raw/annotations/train/rice_blast_145.png,81,rice blast,Rice,4784
+data/raw/images/train/rice_blast_146.jpg,data/raw/annotations/train/rice_blast_146.png,81,rice blast,Rice,4785
+data/raw/images/train/rice_blast_150.jpg,data/raw/annotations/train/rice_blast_150.png,81,rice blast,Rice,4786
+data/raw/images/train/rice_blast_161.jpg,data/raw/annotations/train/rice_blast_161.png,81,rice blast,Rice,4787
+data/raw/images/train/rice_blast_163.jpg,data/raw/annotations/train/rice_blast_163.png,81,rice blast,Rice,4788
+data/raw/images/train/rice_blast_17.jpg,data/raw/annotations/train/rice_blast_17.png,81,rice blast,Rice,4789
+data/raw/images/train/rice_blast_2.jpg,data/raw/annotations/train/rice_blast_2.png,81,rice blast,Rice,4790
+data/raw/images/train/rice_blast_21.jpg,data/raw/annotations/train/rice_blast_21.png,81,rice blast,Rice,4791
+data/raw/images/train/rice_blast_22.jpg,data/raw/annotations/train/rice_blast_22.png,81,rice blast,Rice,4792
+data/raw/images/train/rice_blast_48.jpg,data/raw/annotations/train/rice_blast_48.png,81,rice blast,Rice,4793
+data/raw/images/train/rice_blast_5.jpg,data/raw/annotations/train/rice_blast_5.png,81,rice blast,Rice,4794
+data/raw/images/train/rice_blast_50.jpg,data/raw/annotations/train/rice_blast_50.png,81,rice blast,Rice,4795
+data/raw/images/train/rice_blast_51.jpg,data/raw/annotations/train/rice_blast_51.png,81,rice blast,Rice,4796
+data/raw/images/train/rice_blast_52.jpg,data/raw/annotations/train/rice_blast_52.png,81,rice blast,Rice,4797
+data/raw/images/train/rice_blast_56.jpg,data/raw/annotations/train/rice_blast_56.png,81,rice blast,Rice,4798
+data/raw/images/train/rice_blast_67.jpg,data/raw/annotations/train/rice_blast_67.png,81,rice blast,Rice,4799
+data/raw/images/train/rice_blast_68.jpg,data/raw/annotations/train/rice_blast_68.png,81,rice blast,Rice,4800
+data/raw/images/train/rice_blast_7.jpg,data/raw/annotations/train/rice_blast_7.png,81,rice blast,Rice,4801
+data/raw/images/train/rice_blast_73.jpg,data/raw/annotations/train/rice_blast_73.png,81,rice blast,Rice,4802
+data/raw/images/train/rice_blast_84.jpg,data/raw/annotations/train/rice_blast_84.png,81,rice blast,Rice,4803
+data/raw/images/train/rice_blast_86.jpg,data/raw/annotations/train/rice_blast_86.png,81,rice blast,Rice,4804
+data/raw/images/train/rice_blast_88.jpg,data/raw/annotations/train/rice_blast_88.png,81,rice blast,Rice,4805
+data/raw/images/train/rice_blast_9.jpg,data/raw/annotations/train/rice_blast_9.png,81,rice blast,Rice,4806
+data/raw/images/train/rice_blast_94.jpg,data/raw/annotations/train/rice_blast_94.png,81,rice blast,Rice,4807
+data/raw/images/train/rice_blast_google_0003.jpg,data/raw/annotations/train/rice_blast_google_0003.png,81,rice blast,Rice,4808
+data/raw/images/train/rice_blast_google_0005.jpg,data/raw/annotations/train/rice_blast_google_0005.png,81,rice blast,Rice,4809
+data/raw/images/train/rice_blast_google_0012.jpg,data/raw/annotations/train/rice_blast_google_0012.png,81,rice blast,Rice,4810
+data/raw/images/train/rice_blast_google_0013.jpg,data/raw/annotations/train/rice_blast_google_0013.png,81,rice blast,Rice,4811
+data/raw/images/train/rice_blast_google_0016.jpg,data/raw/annotations/train/rice_blast_google_0016.png,81,rice blast,Rice,4812
+data/raw/images/train/rice_blast_google_0019.jpg,data/raw/annotations/train/rice_blast_google_0019.png,81,rice blast,Rice,4813
+data/raw/images/train/rice_blast_google_0021.jpg,data/raw/annotations/train/rice_blast_google_0021.png,81,rice blast,Rice,4814
+data/raw/images/train/rice_blast_google_0024.jpg,data/raw/annotations/train/rice_blast_google_0024.png,81,rice blast,Rice,4815
+data/raw/images/train/rice_blast_google_0035.jpg,data/raw/annotations/train/rice_blast_google_0035.png,81,rice blast,Rice,4816
+data/raw/images/train/rice_blast_google_0037.jpg,data/raw/annotations/train/rice_blast_google_0037.png,81,rice blast,Rice,4817
+data/raw/images/train/rice_blast_google_0038.jpg,data/raw/annotations/train/rice_blast_google_0038.png,81,rice blast,Rice,4818
+data/raw/images/train/rice_blast_google_0045.jpg,data/raw/annotations/train/rice_blast_google_0045.png,81,rice blast,Rice,4819
+data/raw/images/train/rice_blast_google_0047.jpg,data/raw/annotations/train/rice_blast_google_0047.png,81,rice blast,Rice,4820
+data/raw/images/train/rice_blast_google_0057.jpg,data/raw/annotations/train/rice_blast_google_0057.png,81,rice blast,Rice,4821
+data/raw/images/train/rice_blast_google_0061.jpg,data/raw/annotations/train/rice_blast_google_0061.png,81,rice blast,Rice,4822
+data/raw/images/train/rice_blast_google_0063.jpg,data/raw/annotations/train/rice_blast_google_0063.png,81,rice blast,Rice,4823
+data/raw/images/train/rice_blast_google_0065.jpg,data/raw/annotations/train/rice_blast_google_0065.png,81,rice blast,Rice,4824
+data/raw/images/train/rice_blast_google_0070.jpg,data/raw/annotations/train/rice_blast_google_0070.png,81,rice blast,Rice,4825
+data/raw/images/train/rice_blast_google_0074.jpg,data/raw/annotations/train/rice_blast_google_0074.png,81,rice blast,Rice,4826
+data/raw/images/train/rice_blast_google_0080.jpg,data/raw/annotations/train/rice_blast_google_0080.png,81,rice blast,Rice,4827
+data/raw/images/train/rice_blast_google_0082.jpg,data/raw/annotations/train/rice_blast_google_0082.png,81,rice blast,Rice,4828
+data/raw/images/train/rice_blast_google_0084.jpg,data/raw/annotations/train/rice_blast_google_0084.png,81,rice blast,Rice,4829
+data/raw/images/train/rice_blast_google_0090.jpg,data/raw/annotations/train/rice_blast_google_0090.png,81,rice blast,Rice,4830
+data/raw/images/train/rice_blast_google_0106.jpg,data/raw/annotations/train/rice_blast_google_0106.png,81,rice blast,Rice,4831
+data/raw/images/train/rice_blast_google_0109.jpg,data/raw/annotations/train/rice_blast_google_0109.png,81,rice blast,Rice,4832
+data/raw/images/train/rice_blast_google_0121.jpg,data/raw/annotations/train/rice_blast_google_0121.png,81,rice blast,Rice,4833
+data/raw/images/train/rice_blast_google_0137.jpg,data/raw/annotations/train/rice_blast_google_0137.png,81,rice blast,Rice,4834
+data/raw/images/train/rice_blast_google_0138.jpg,data/raw/annotations/train/rice_blast_google_0138.png,81,rice blast,Rice,4835
+data/raw/images/train/rice_blast_google_0153.jpg,data/raw/annotations/train/rice_blast_google_0153.png,81,rice blast,Rice,4836
+data/raw/images/train/rice_sheath_blight_10.jpg,data/raw/annotations/train/rice_sheath_blight_10.png,82,rice sheath blight,Rice,4837
+data/raw/images/train/rice_sheath_blight_12.jpg,data/raw/annotations/train/rice_sheath_blight_12.png,82,rice sheath blight,Rice,4838
+data/raw/images/train/rice_sheath_blight_127.jpg,data/raw/annotations/train/rice_sheath_blight_127.png,82,rice sheath blight,Rice,4839
+data/raw/images/train/rice_sheath_blight_129.jpg,data/raw/annotations/train/rice_sheath_blight_129.png,82,rice sheath blight,Rice,4840
+data/raw/images/train/rice_sheath_blight_134.jpg,data/raw/annotations/train/rice_sheath_blight_134.png,82,rice sheath blight,Rice,4841
+data/raw/images/train/rice_sheath_blight_137.jpg,data/raw/annotations/train/rice_sheath_blight_137.png,82,rice sheath blight,Rice,4842
+data/raw/images/train/rice_sheath_blight_138.jpg,data/raw/annotations/train/rice_sheath_blight_138.png,82,rice sheath blight,Rice,4843
+data/raw/images/train/rice_sheath_blight_139.jpg,data/raw/annotations/train/rice_sheath_blight_139.png,82,rice sheath blight,Rice,4844
+data/raw/images/train/rice_sheath_blight_141.jpg,data/raw/annotations/train/rice_sheath_blight_141.png,82,rice sheath blight,Rice,4845
+data/raw/images/train/rice_sheath_blight_142.jpg,data/raw/annotations/train/rice_sheath_blight_142.png,82,rice sheath blight,Rice,4846
+data/raw/images/train/rice_sheath_blight_143.jpg,data/raw/annotations/train/rice_sheath_blight_143.png,82,rice sheath blight,Rice,4847
+data/raw/images/train/rice_sheath_blight_144.jpg,data/raw/annotations/train/rice_sheath_blight_144.png,82,rice sheath blight,Rice,4848
+data/raw/images/train/rice_sheath_blight_17.jpg,data/raw/annotations/train/rice_sheath_blight_17.png,82,rice sheath blight,Rice,4849
+data/raw/images/train/rice_sheath_blight_175.jpg,data/raw/annotations/train/rice_sheath_blight_175.png,82,rice sheath blight,Rice,4850
+data/raw/images/train/rice_sheath_blight_18.jpg,data/raw/annotations/train/rice_sheath_blight_18.png,82,rice sheath blight,Rice,4851
+data/raw/images/train/rice_sheath_blight_186.jpg,data/raw/annotations/train/rice_sheath_blight_186.png,82,rice sheath blight,Rice,4852
+data/raw/images/train/rice_sheath_blight_2.jpg,data/raw/annotations/train/rice_sheath_blight_2.png,82,rice sheath blight,Rice,4853
+data/raw/images/train/rice_sheath_blight_20.jpg,data/raw/annotations/train/rice_sheath_blight_20.png,82,rice sheath blight,Rice,4854
+data/raw/images/train/rice_sheath_blight_202.jpg,data/raw/annotations/train/rice_sheath_blight_202.png,82,rice sheath blight,Rice,4855
+data/raw/images/train/rice_sheath_blight_225.jpg,data/raw/annotations/train/rice_sheath_blight_225.png,82,rice sheath blight,Rice,4856
+data/raw/images/train/rice_sheath_blight_3.jpg,data/raw/annotations/train/rice_sheath_blight_3.png,82,rice sheath blight,Rice,4857
+data/raw/images/train/rice_sheath_blight_32.jpg,data/raw/annotations/train/rice_sheath_blight_32.png,82,rice sheath blight,Rice,4858
+data/raw/images/train/rice_sheath_blight_36.jpg,data/raw/annotations/train/rice_sheath_blight_36.png,82,rice sheath blight,Rice,4859
+data/raw/images/train/rice_sheath_blight_37.jpg,data/raw/annotations/train/rice_sheath_blight_37.png,82,rice sheath blight,Rice,4860
+data/raw/images/train/rice_sheath_blight_42.jpg,data/raw/annotations/train/rice_sheath_blight_42.png,82,rice sheath blight,Rice,4861
+data/raw/images/train/rice_sheath_blight_44.jpg,data/raw/annotations/train/rice_sheath_blight_44.png,82,rice sheath blight,Rice,4862
+data/raw/images/train/rice_sheath_blight_48.jpg,data/raw/annotations/train/rice_sheath_blight_48.png,82,rice sheath blight,Rice,4863
+data/raw/images/train/rice_sheath_blight_49.jpg,data/raw/annotations/train/rice_sheath_blight_49.png,82,rice sheath blight,Rice,4864
+data/raw/images/train/rice_sheath_blight_51.jpg,data/raw/annotations/train/rice_sheath_blight_51.png,82,rice sheath blight,Rice,4865
+data/raw/images/train/rice_sheath_blight_6.jpg,data/raw/annotations/train/rice_sheath_blight_6.png,82,rice sheath blight,Rice,4866
+data/raw/images/train/rice_sheath_blight_78.jpg,data/raw/annotations/train/rice_sheath_blight_78.png,82,rice sheath blight,Rice,4867
+data/raw/images/train/rice_sheath_blight_87.jpg,data/raw/annotations/train/rice_sheath_blight_87.png,82,rice sheath blight,Rice,4868
+data/raw/images/train/rice_sheath_blight_89.jpg,data/raw/annotations/train/rice_sheath_blight_89.png,82,rice sheath blight,Rice,4869
+data/raw/images/train/rice_sheath_blight_9.jpg,data/raw/annotations/train/rice_sheath_blight_9.png,82,rice sheath blight,Rice,4870
+data/raw/images/train/rice_sheath_blight_94.jpg,data/raw/annotations/train/rice_sheath_blight_94.png,82,rice sheath blight,Rice,4871
+data/raw/images/train/rice_sheath_blight_96.jpg,data/raw/annotations/train/rice_sheath_blight_96.png,82,rice sheath blight,Rice,4872
+data/raw/images/train/rice_sheath_blight_google_0002.jpg,data/raw/annotations/train/rice_sheath_blight_google_0002.png,82,rice sheath blight,Rice,4873
+data/raw/images/train/rice_sheath_blight_google_0003.jpg,data/raw/annotations/train/rice_sheath_blight_google_0003.png,82,rice sheath blight,Rice,4874
+data/raw/images/train/rice_sheath_blight_google_0005.jpg,data/raw/annotations/train/rice_sheath_blight_google_0005.png,82,rice sheath blight,Rice,4875
+data/raw/images/train/rice_sheath_blight_google_0006.jpg,data/raw/annotations/train/rice_sheath_blight_google_0006.png,82,rice sheath blight,Rice,4876
+data/raw/images/train/rice_sheath_blight_google_0007.jpg,data/raw/annotations/train/rice_sheath_blight_google_0007.png,82,rice sheath blight,Rice,4877
+data/raw/images/train/rice_sheath_blight_google_0009.jpg,data/raw/annotations/train/rice_sheath_blight_google_0009.png,82,rice sheath blight,Rice,4878
+data/raw/images/train/rice_sheath_blight_google_0019.jpg,data/raw/annotations/train/rice_sheath_blight_google_0019.png,82,rice sheath blight,Rice,4879
+data/raw/images/train/rice_sheath_blight_google_0020.jpg,data/raw/annotations/train/rice_sheath_blight_google_0020.png,82,rice sheath blight,Rice,4880
+data/raw/images/train/rice_sheath_blight_google_0028.jpg,data/raw/annotations/train/rice_sheath_blight_google_0028.png,82,rice sheath blight,Rice,4881
+data/raw/images/train/rice_sheath_blight_google_0044.jpg,data/raw/annotations/train/rice_sheath_blight_google_0044.png,82,rice sheath blight,Rice,4882
+data/raw/images/train/rice_sheath_blight_google_0077.jpg,data/raw/annotations/train/rice_sheath_blight_google_0077.png,82,rice sheath blight,Rice,4883
+data/raw/images/train/rice_sheath_blight_google_0089.jpg,data/raw/annotations/train/rice_sheath_blight_google_0089.png,82,rice sheath blight,Rice,4884
+data/raw/images/train/rice_sheath_blight_google_0091.jpg,data/raw/annotations/train/rice_sheath_blight_google_0091.png,82,rice sheath blight,Rice,4885
+data/raw/images/train/rice_sheath_blight_google_0096.jpg,data/raw/annotations/train/rice_sheath_blight_google_0096.png,82,rice sheath blight,Rice,4886
+data/raw/images/train/rice_sheath_blight_google_0103.jpg,data/raw/annotations/train/rice_sheath_blight_google_0103.png,82,rice sheath blight,Rice,4887
+data/raw/images/train/rice_sheath_blight_google_0118.jpg,data/raw/annotations/train/rice_sheath_blight_google_0118.png,82,rice sheath blight,Rice,4888
+data/raw/images/train/rice_sheath_blight_google_0128.jpg,data/raw/annotations/train/rice_sheath_blight_google_0128.png,82,rice sheath blight,Rice,4889

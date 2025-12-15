@@ -1,0 +1,33 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/test/rice_blast_151.jpg,data/raw/annotations/test/rice_blast_151.png,81,rice blast,Rice,1386
+data/raw/images/test/rice_blast_23.jpg,data/raw/annotations/test/rice_blast_23.png,81,rice blast,Rice,1387
+data/raw/images/test/rice_blast_38.jpg,data/raw/annotations/test/rice_blast_38.png,81,rice blast,Rice,1388
+data/raw/images/test/rice_blast_42.jpg,data/raw/annotations/test/rice_blast_42.png,81,rice blast,Rice,1389
+data/raw/images/test/rice_blast_62.jpg,data/raw/annotations/test/rice_blast_62.png,81,rice blast,Rice,1390
+data/raw/images/test/rice_blast_87.jpg,data/raw/annotations/test/rice_blast_87.png,81,rice blast,Rice,1391
+data/raw/images/test/rice_blast_google_0004.jpg,data/raw/annotations/test/rice_blast_google_0004.png,81,rice blast,Rice,1392
+data/raw/images/test/rice_blast_google_0007.jpg,data/raw/annotations/test/rice_blast_google_0007.png,81,rice blast,Rice,1393
+data/raw/images/test/rice_blast_google_0008.jpg,data/raw/annotations/test/rice_blast_google_0008.png,81,rice blast,Rice,1394
+data/raw/images/test/rice_blast_google_0009.jpg,data/raw/annotations/test/rice_blast_google_0009.png,81,rice blast,Rice,1395
+data/raw/images/test/rice_blast_google_0018.jpg,data/raw/annotations/test/rice_blast_google_0018.png,81,rice blast,Rice,1396
+data/raw/images/test/rice_blast_google_0027.jpg,data/raw/annotations/test/rice_blast_google_0027.png,81,rice blast,Rice,1397
+data/raw/images/test/rice_blast_google_0050.jpg,data/raw/annotations/test/rice_blast_google_0050.png,81,rice blast,Rice,1398
+data/raw/images/test/rice_blast_google_0052.jpg,data/raw/annotations/test/rice_blast_google_0052.png,81,rice blast,Rice,1399
+data/raw/images/test/rice_blast_google_0062.jpg,data/raw/annotations/test/rice_blast_google_0062.png,81,rice blast,Rice,1400
+data/raw/images/test/rice_blast_google_0111.jpg,data/raw/annotations/test/rice_blast_google_0111.png,81,rice blast,Rice,1401
+data/raw/images/test/rice_blast_google_0152.jpg,data/raw/annotations/test/rice_blast_google_0152.png,81,rice blast,Rice,1402
+data/raw/images/test/rice_sheath_blight_133.jpg,data/raw/annotations/test/rice_sheath_blight_133.png,82,rice sheath blight,Rice,1403
+data/raw/images/test/rice_sheath_blight_148.jpg,data/raw/annotations/test/rice_sheath_blight_148.png,82,rice sheath blight,Rice,1404
+data/raw/images/test/rice_sheath_blight_198.jpg,data/raw/annotations/test/rice_sheath_blight_198.png,82,rice sheath blight,Rice,1405
+data/raw/images/test/rice_sheath_blight_21.jpg,data/raw/annotations/test/rice_sheath_blight_21.png,82,rice sheath blight,Rice,1406
+data/raw/images/test/rice_sheath_blight_41.jpg,data/raw/annotations/test/rice_sheath_blight_41.png,82,rice sheath blight,Rice,1407
+data/raw/images/test/rice_sheath_blight_43.jpg,data/raw/annotations/test/rice_sheath_blight_43.png,82,rice sheath blight,Rice,1408
+data/raw/images/test/rice_sheath_blight_52.jpg,data/raw/annotations/test/rice_sheath_blight_52.png,82,rice sheath blight,Rice,1409
+data/raw/images/test/rice_sheath_blight_57.jpg,data/raw/annotations/test/rice_sheath_blight_57.png,82,rice sheath blight,Rice,1410
+data/raw/images/test/rice_sheath_blight_58.jpg,data/raw/annotations/test/rice_sheath_blight_58.png,82,rice sheath blight,Rice,1411
+data/raw/images/test/rice_sheath_blight_61.jpg,data/raw/annotations/test/rice_sheath_blight_61.png,82,rice sheath blight,Rice,1412
+data/raw/images/test/rice_sheath_blight_8.jpg,data/raw/annotations/test/rice_sheath_blight_8.png,82,rice sheath blight,Rice,1413
+data/raw/images/test/rice_sheath_blight_google_0000.jpg,data/raw/annotations/test/rice_sheath_blight_google_0000.png,82,rice sheath blight,Rice,1414
+data/raw/images/test/rice_sheath_blight_google_0027.jpg,data/raw/annotations/test/rice_sheath_blight_google_0027.png,82,rice sheath blight,Rice,1415
+data/raw/images/test/rice_sheath_blight_google_0036.jpg,data/raw/annotations/test/rice_sheath_blight_google_0036.png,82,rice sheath blight,Rice,1416
+data/raw/images/test/rice_sheath_blight_google_0043.jpg,data/raw/annotations/test/rice_sheath_blight_google_0043.png,82,rice sheath blight,Rice,1417

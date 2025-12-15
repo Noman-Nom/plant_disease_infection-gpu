@@ -1,0 +1,12 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/val/ginger_leaf_spot_google_0014.jpg,data/raw/annotations/val/ginger_leaf_spot_google_0014.png,56,ginger leaf spot,Ginger,545
+data/raw/images/val/ginger_leaf_spot_google_0045.jpg,data/raw/annotations/val/ginger_leaf_spot_google_0045.png,56,ginger leaf spot,Ginger,546
+data/raw/images/val/ginger_leaf_spot_google_0137.jpg,data/raw/annotations/val/ginger_leaf_spot_google_0137.png,56,ginger leaf spot,Ginger,547
+data/raw/images/val/ginger_sheath_blight_176.jpg,data/raw/annotations/val/ginger_sheath_blight_176.png,57,ginger sheath blight,Ginger,548
+data/raw/images/val/ginger_sheath_blight_28.jpg,data/raw/annotations/val/ginger_sheath_blight_28.png,57,ginger sheath blight,Ginger,549
+data/raw/images/val/ginger_sheath_blight_3.jpg,data/raw/annotations/val/ginger_sheath_blight_3.png,57,ginger sheath blight,Ginger,550
+data/raw/images/val/ginger_sheath_blight_38.jpg,data/raw/annotations/val/ginger_sheath_blight_38.png,57,ginger sheath blight,Ginger,551
+data/raw/images/val/ginger_sheath_blight_60.jpg,data/raw/annotations/val/ginger_sheath_blight_60.png,57,ginger sheath blight,Ginger,552
+data/raw/images/val/ginger_sheath_blight_79.jpg,data/raw/annotations/val/ginger_sheath_blight_79.png,57,ginger sheath blight,Ginger,553
+data/raw/images/val/ginger_sheath_blight_91.jpg,data/raw/annotations/val/ginger_sheath_blight_91.png,57,ginger sheath blight,Ginger,554
+data/raw/images/val/ginger_sheath_blight_google_0046.jpg,data/raw/annotations/val/ginger_sheath_blight_google_0046.png,57,ginger sheath blight,Ginger,555

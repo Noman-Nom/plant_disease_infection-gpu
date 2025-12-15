@@ -1,0 +1,40 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/test/tobacco_blue_mold_Bing_0016.jpg,data/raw/annotations/test/tobacco_blue_mold_Bing_0016.png,92,tobacco blue mold,Tobacco,1632
+data/raw/images/test/tobacco_blue_mold_Bing_0024.jpg,data/raw/annotations/test/tobacco_blue_mold_Bing_0024.png,92,tobacco blue mold,Tobacco,1633
+data/raw/images/test/tobacco_blue_mold_Bing_0028.jpg,data/raw/annotations/test/tobacco_blue_mold_Bing_0028.png,92,tobacco blue mold,Tobacco,1634
+data/raw/images/test/tobacco_blue_mold_Bing_0042.jpg,data/raw/annotations/test/tobacco_blue_mold_Bing_0042.png,92,tobacco blue mold,Tobacco,1635
+data/raw/images/test/tobacco_blue_mold_Bing_0079.jpg,data/raw/annotations/test/tobacco_blue_mold_Bing_0079.png,92,tobacco blue mold,Tobacco,1636
+data/raw/images/test/tobacco_blue_mold_Bing_0083.jpg,data/raw/annotations/test/tobacco_blue_mold_Bing_0083.png,92,tobacco blue mold,Tobacco,1637
+data/raw/images/test/tobacco_blue_mold_Bing_0094.jpg,data/raw/annotations/test/tobacco_blue_mold_Bing_0094.png,92,tobacco blue mold,Tobacco,1638
+data/raw/images/test/tobacco_blue_mold_Bing_0096.jpg,data/raw/annotations/test/tobacco_blue_mold_Bing_0096.png,92,tobacco blue mold,Tobacco,1639
+data/raw/images/test/tobacco_blue_mold_Bing_0107.jpg,data/raw/annotations/test/tobacco_blue_mold_Bing_0107.png,92,tobacco blue mold,Tobacco,1640
+data/raw/images/test/tobacco_blue_mold_Bing_0121.jpg,data/raw/annotations/test/tobacco_blue_mold_Bing_0121.png,92,tobacco blue mold,Tobacco,1641
+data/raw/images/test/tobacco_blue_mold_Bing_0127.jpg,data/raw/annotations/test/tobacco_blue_mold_Bing_0127.png,92,tobacco blue mold,Tobacco,1642
+data/raw/images/test/tobacco_blue_mold_Google_0008.jpg,data/raw/annotations/test/tobacco_blue_mold_Google_0008.png,92,tobacco blue mold,Tobacco,1643
+data/raw/images/test/tobacco_brown_spot_Bing_0001.jpg,data/raw/annotations/test/tobacco_brown_spot_Bing_0001.png,93,tobacco brown spot,Tobacco,1644
+data/raw/images/test/tobacco_brown_spot_Bing_0003.jpg,data/raw/annotations/test/tobacco_brown_spot_Bing_0003.png,93,tobacco brown spot,Tobacco,1645
+data/raw/images/test/tobacco_brown_spot_Bing_0004.jpg,data/raw/annotations/test/tobacco_brown_spot_Bing_0004.png,93,tobacco brown spot,Tobacco,1646
+data/raw/images/test/tobacco_brown_spot_Bing_0020.jpg,data/raw/annotations/test/tobacco_brown_spot_Bing_0020.png,93,tobacco brown spot,Tobacco,1647
+data/raw/images/test/tobacco_brown_spot_Bing_0041.jpg,data/raw/annotations/test/tobacco_brown_spot_Bing_0041.png,93,tobacco brown spot,Tobacco,1648
+data/raw/images/test/tobacco_brown_spot_Bing_0044.jpg,data/raw/annotations/test/tobacco_brown_spot_Bing_0044.png,93,tobacco brown spot,Tobacco,1649
+data/raw/images/test/tobacco_brown_spot_Bing_0045.jpg,data/raw/annotations/test/tobacco_brown_spot_Bing_0045.png,93,tobacco brown spot,Tobacco,1650
+data/raw/images/test/tobacco_brown_spot_Bing_0047.jpg,data/raw/annotations/test/tobacco_brown_spot_Bing_0047.png,93,tobacco brown spot,Tobacco,1651
+data/raw/images/test/tobacco_brown_spot_Bing_0055.jpg,data/raw/annotations/test/tobacco_brown_spot_Bing_0055.png,93,tobacco brown spot,Tobacco,1652
+data/raw/images/test/tobacco_brown_spot_Bing_0122.jpg,data/raw/annotations/test/tobacco_brown_spot_Bing_0122.png,93,tobacco brown spot,Tobacco,1653
+data/raw/images/test/tobacco_brown_spot_Bing_0144.jpg,data/raw/annotations/test/tobacco_brown_spot_Bing_0144.png,93,tobacco brown spot,Tobacco,1654
+data/raw/images/test/tobacco_brown_spot_Bing_0159.jpg,data/raw/annotations/test/tobacco_brown_spot_Bing_0159.png,93,tobacco brown spot,Tobacco,1655
+data/raw/images/test/tobacco_brown_spot_Google_0029.jpg,data/raw/annotations/test/tobacco_brown_spot_Google_0029.png,93,tobacco brown spot,Tobacco,1656
+data/raw/images/test/tobacco_frogeye_leaf_spot_Bing_0000.jpg,data/raw/annotations/test/tobacco_frogeye_leaf_spot_Bing_0000.png,94,tobacco frogeye leaf spot,Tobacco,1657
+data/raw/images/test/tobacco_frogeye_leaf_spot_Bing_0002.jpg,data/raw/annotations/test/tobacco_frogeye_leaf_spot_Bing_0002.png,94,tobacco frogeye leaf spot,Tobacco,1658
+data/raw/images/test/tobacco_frogeye_leaf_spot_Bing_0007.jpg,data/raw/annotations/test/tobacco_frogeye_leaf_spot_Bing_0007.png,94,tobacco frogeye leaf spot,Tobacco,1659
+data/raw/images/test/tobacco_frogeye_leaf_spot_Bing_0039.jpg,data/raw/annotations/test/tobacco_frogeye_leaf_spot_Bing_0039.png,94,tobacco frogeye leaf spot,Tobacco,1660
+data/raw/images/test/tobacco_frogeye_leaf_spot_Google_0052.jpg,data/raw/annotations/test/tobacco_frogeye_leaf_spot_Google_0052.png,94,tobacco frogeye leaf spot,Tobacco,1661
+data/raw/images/test/tobacco_frogeye_leaf_spot_Google_0149.jpg,data/raw/annotations/test/tobacco_frogeye_leaf_spot_Google_0149.png,94,tobacco frogeye leaf spot,Tobacco,1662
+data/raw/images/test/tobacco_mosaic_virus_115.jpg,data/raw/annotations/test/tobacco_mosaic_virus_115.png,95,tobacco mosaic virus,Tobacco,1663
+data/raw/images/test/tobacco_mosaic_virus_117.jpg,data/raw/annotations/test/tobacco_mosaic_virus_117.png,95,tobacco mosaic virus,Tobacco,1664
+data/raw/images/test/tobacco_mosaic_virus_127.jpg,data/raw/annotations/test/tobacco_mosaic_virus_127.png,95,tobacco mosaic virus,Tobacco,1665
+data/raw/images/test/tobacco_mosaic_virus_161.jpg,data/raw/annotations/test/tobacco_mosaic_virus_161.png,95,tobacco mosaic virus,Tobacco,1666
+data/raw/images/test/tobacco_mosaic_virus_36.jpg,data/raw/annotations/test/tobacco_mosaic_virus_36.png,95,tobacco mosaic virus,Tobacco,1667
+data/raw/images/test/tobacco_mosaic_virus_4.jpg,data/raw/annotations/test/tobacco_mosaic_virus_4.png,95,tobacco mosaic virus,Tobacco,1668
+data/raw/images/test/tobacco_mosaic_virus_47.jpg,data/raw/annotations/test/tobacco_mosaic_virus_47.png,95,tobacco mosaic virus,Tobacco,1669
+data/raw/images/test/tobacco_mosaic_virus_51.jpg,data/raw/annotations/test/tobacco_mosaic_virus_51.png,95,tobacco mosaic virus,Tobacco,1670

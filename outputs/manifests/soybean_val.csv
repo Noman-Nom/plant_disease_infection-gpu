@@ -1,0 +1,86 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/val/soybean_bacterial_blight_Bing_0017.jpg,data/raw/annotations/val/soybean_bacterial_blight_Bing_0017.png,83,soybean bacterial blight,Soybean,776
+data/raw/images/val/soybean_bacterial_blight_Bing_0047.jpg,data/raw/annotations/val/soybean_bacterial_blight_Bing_0047.png,83,soybean bacterial blight,Soybean,777
+data/raw/images/val/soybean_bacterial_blight_Bing_0053.jpg,data/raw/annotations/val/soybean_bacterial_blight_Bing_0053.png,83,soybean bacterial blight,Soybean,778
+data/raw/images/val/soybean_bacterial_blight_Bing_0059.jpg,data/raw/annotations/val/soybean_bacterial_blight_Bing_0059.png,83,soybean bacterial blight,Soybean,779
+data/raw/images/val/soybean_bacterial_blight_Bing_0062.jpg,data/raw/annotations/val/soybean_bacterial_blight_Bing_0062.png,83,soybean bacterial blight,Soybean,780
+data/raw/images/val/soybean_bacterial_blight_Bing_0106.jpg,data/raw/annotations/val/soybean_bacterial_blight_Bing_0106.png,83,soybean bacterial blight,Soybean,781
+data/raw/images/val/soybean_bacterial_blight_Bing_0119.jpg,data/raw/annotations/val/soybean_bacterial_blight_Bing_0119.png,83,soybean bacterial blight,Soybean,782
+data/raw/images/val/soybean_bacterial_blight_Bing_0127.jpg,data/raw/annotations/val/soybean_bacterial_blight_Bing_0127.png,83,soybean bacterial blight,Soybean,783
+data/raw/images/val/soybean_bacterial_blight_Bing_0144.jpg,data/raw/annotations/val/soybean_bacterial_blight_Bing_0144.png,83,soybean bacterial blight,Soybean,784
+data/raw/images/val/soybean_bacterial_blight_Bing_0155.jpg,data/raw/annotations/val/soybean_bacterial_blight_Bing_0155.png,83,soybean bacterial blight,Soybean,785
+data/raw/images/val/soybean_brown_spot_Baidu_0267.jpg,data/raw/annotations/val/soybean_brown_spot_Baidu_0267.png,84,soybean brown spot,Soybean,786
+data/raw/images/val/soybean_brown_spot_Bing_0021.jpg,data/raw/annotations/val/soybean_brown_spot_Bing_0021.png,84,soybean brown spot,Soybean,787
+data/raw/images/val/soybean_brown_spot_Bing_0042.jpg,data/raw/annotations/val/soybean_brown_spot_Bing_0042.png,84,soybean brown spot,Soybean,788
+data/raw/images/val/soybean_brown_spot_Bing_0085.jpg,data/raw/annotations/val/soybean_brown_spot_Bing_0085.png,84,soybean brown spot,Soybean,789
+data/raw/images/val/soybean_brown_spot_Bing_0156.jpg,data/raw/annotations/val/soybean_brown_spot_Bing_0156.png,84,soybean brown spot,Soybean,790
+data/raw/images/val/soybean_brown_spot_Bing_0167.jpg,data/raw/annotations/val/soybean_brown_spot_Bing_0167.png,84,soybean brown spot,Soybean,791
+data/raw/images/val/soybean_brown_spot_Bing_0199.jpg,data/raw/annotations/val/soybean_brown_spot_Bing_0199.png,84,soybean brown spot,Soybean,792
+data/raw/images/val/soybean_brown_spot_Bing_0253.jpg,data/raw/annotations/val/soybean_brown_spot_Bing_0253.png,84,soybean brown spot,Soybean,793
+data/raw/images/val/soybean_downy_mildew_Bing_0015.jpg,data/raw/annotations/val/soybean_downy_mildew_Bing_0015.png,85,soybean downy mildew,Soybean,794
+data/raw/images/val/soybean_downy_mildew_Bing_0041.jpg,data/raw/annotations/val/soybean_downy_mildew_Bing_0041.png,85,soybean downy mildew,Soybean,795
+data/raw/images/val/soybean_downy_mildew_Bing_0050.jpg,data/raw/annotations/val/soybean_downy_mildew_Bing_0050.png,85,soybean downy mildew,Soybean,796
+data/raw/images/val/soybean_downy_mildew_Bing_0055.jpg,data/raw/annotations/val/soybean_downy_mildew_Bing_0055.png,85,soybean downy mildew,Soybean,797
+data/raw/images/val/soybean_downy_mildew_Bing_0074.jpg,data/raw/annotations/val/soybean_downy_mildew_Bing_0074.png,85,soybean downy mildew,Soybean,798
+data/raw/images/val/soybean_downy_mildew_Bing_0088.jpg,data/raw/annotations/val/soybean_downy_mildew_Bing_0088.png,85,soybean downy mildew,Soybean,799
+data/raw/images/val/soybean_downy_mildew_Bing_0109.jpg,data/raw/annotations/val/soybean_downy_mildew_Bing_0109.png,85,soybean downy mildew,Soybean,800
+data/raw/images/val/soybean_downy_mildew_Bing_0150.jpg,data/raw/annotations/val/soybean_downy_mildew_Bing_0150.png,85,soybean downy mildew,Soybean,801
+data/raw/images/val/soybean_downy_mildew_Bing_0153.jpg,data/raw/annotations/val/soybean_downy_mildew_Bing_0153.png,85,soybean downy mildew,Soybean,802
+data/raw/images/val/soybean_downy_mildew_Bing_0157.jpg,data/raw/annotations/val/soybean_downy_mildew_Bing_0157.png,85,soybean downy mildew,Soybean,803
+data/raw/images/val/soybean_downy_mildew_Bing_0169.jpg,data/raw/annotations/val/soybean_downy_mildew_Bing_0169.png,85,soybean downy mildew,Soybean,804
+data/raw/images/val/soybean_downy_mildew_Bing_0175.jpg,data/raw/annotations/val/soybean_downy_mildew_Bing_0175.png,85,soybean downy mildew,Soybean,805
+data/raw/images/val/soybean_downy_mildew_Google_0019.jpg,data/raw/annotations/val/soybean_downy_mildew_Google_0019.png,85,soybean downy mildew,Soybean,806
+data/raw/images/val/soybean_downy_mildew_Google_0044.jpg,data/raw/annotations/val/soybean_downy_mildew_Google_0044.png,85,soybean downy mildew,Soybean,807
+data/raw/images/val/soybean_downy_mildew_Google_0127.jpg,data/raw/annotations/val/soybean_downy_mildew_Google_0127.png,85,soybean downy mildew,Soybean,808
+data/raw/images/val/soybean_downy_mildew_Google_0193.jpg,data/raw/annotations/val/soybean_downy_mildew_Google_0193.png,85,soybean downy mildew,Soybean,809
+data/raw/images/val/soybean_frog_eye_leaf_spot_Baidu_0004.jpg,data/raw/annotations/val/soybean_frog_eye_leaf_spot_Baidu_0004.png,86,soybean frog eye leaf spot,Soybean,810
+data/raw/images/val/soybean_frog_eye_leaf_spot_Baidu_0105.jpg,data/raw/annotations/val/soybean_frog_eye_leaf_spot_Baidu_0105.png,86,soybean frog eye leaf spot,Soybean,811
+data/raw/images/val/soybean_frog_eye_leaf_spot_Bing_0010.jpg,data/raw/annotations/val/soybean_frog_eye_leaf_spot_Bing_0010.png,86,soybean frog eye leaf spot,Soybean,812
+data/raw/images/val/soybean_frog_eye_leaf_spot_Bing_0031.jpg,data/raw/annotations/val/soybean_frog_eye_leaf_spot_Bing_0031.png,86,soybean frog eye leaf spot,Soybean,813
+data/raw/images/val/soybean_frog_eye_leaf_spot_Bing_0040.jpg,data/raw/annotations/val/soybean_frog_eye_leaf_spot_Bing_0040.png,86,soybean frog eye leaf spot,Soybean,814
+data/raw/images/val/soybean_frog_eye_leaf_spot_Bing_0055.jpg,data/raw/annotations/val/soybean_frog_eye_leaf_spot_Bing_0055.png,86,soybean frog eye leaf spot,Soybean,815
+data/raw/images/val/soybean_frog_eye_leaf_spot_Bing_0059.jpg,data/raw/annotations/val/soybean_frog_eye_leaf_spot_Bing_0059.png,86,soybean frog eye leaf spot,Soybean,816
+data/raw/images/val/soybean_frog_eye_leaf_spot_Bing_0064.jpg,data/raw/annotations/val/soybean_frog_eye_leaf_spot_Bing_0064.png,86,soybean frog eye leaf spot,Soybean,817
+data/raw/images/val/soybean_frog_eye_leaf_spot_Bing_0120.jpg,data/raw/annotations/val/soybean_frog_eye_leaf_spot_Bing_0120.png,86,soybean frog eye leaf spot,Soybean,818
+data/raw/images/val/soybean_frog_eye_leaf_spot_Bing_0158.jpg,data/raw/annotations/val/soybean_frog_eye_leaf_spot_Bing_0158.png,86,soybean frog eye leaf spot,Soybean,819
+data/raw/images/val/soybean_frog_eye_leaf_spot_Bing_0180.jpg,data/raw/annotations/val/soybean_frog_eye_leaf_spot_Bing_0180.png,86,soybean frog eye leaf spot,Soybean,820
+data/raw/images/val/soybean_frog_eye_leaf_spot_Bing_0187.jpg,data/raw/annotations/val/soybean_frog_eye_leaf_spot_Bing_0187.png,86,soybean frog eye leaf spot,Soybean,821
+data/raw/images/val/soybean_frog_eye_leaf_spot_Bing_0196.jpg,data/raw/annotations/val/soybean_frog_eye_leaf_spot_Bing_0196.png,86,soybean frog eye leaf spot,Soybean,822
+data/raw/images/val/soybean_frog_eye_leaf_spot_Bing_0226.jpg,data/raw/annotations/val/soybean_frog_eye_leaf_spot_Bing_0226.png,86,soybean frog eye leaf spot,Soybean,823
+data/raw/images/val/soybean_frog_eye_leaf_spot_Bing_0266.jpg,data/raw/annotations/val/soybean_frog_eye_leaf_spot_Bing_0266.png,86,soybean frog eye leaf spot,Soybean,824
+data/raw/images/val/soybean_frog_eye_leaf_spot_Google_0004.jpg,data/raw/annotations/val/soybean_frog_eye_leaf_spot_Google_0004.png,86,soybean frog eye leaf spot,Soybean,825
+data/raw/images/val/soybean_frog_eye_leaf_spot_Google_0045.jpg,data/raw/annotations/val/soybean_frog_eye_leaf_spot_Google_0045.png,86,soybean frog eye leaf spot,Soybean,826
+data/raw/images/val/soybean_frog_eye_leaf_spot_Google_0051.jpg,data/raw/annotations/val/soybean_frog_eye_leaf_spot_Google_0051.png,86,soybean frog eye leaf spot,Soybean,827
+data/raw/images/val/soybean_frog_eye_leaf_spot_Google_0054.jpg,data/raw/annotations/val/soybean_frog_eye_leaf_spot_Google_0054.png,86,soybean frog eye leaf spot,Soybean,828
+data/raw/images/val/soybean_frog_eye_leaf_spot_Google_0135.jpg,data/raw/annotations/val/soybean_frog_eye_leaf_spot_Google_0135.png,86,soybean frog eye leaf spot,Soybean,829
+data/raw/images/val/soybean_frog_eye_leaf_spot_Google_0170.jpg,data/raw/annotations/val/soybean_frog_eye_leaf_spot_Google_0170.png,86,soybean frog eye leaf spot,Soybean,830
+data/raw/images/val/soybean_frog_eye_leaf_spot_Google_0187.jpg,data/raw/annotations/val/soybean_frog_eye_leaf_spot_Google_0187.png,86,soybean frog eye leaf spot,Soybean,831
+data/raw/images/val/soybean_frog_eye_leaf_spot_Google_0258.jpg,data/raw/annotations/val/soybean_frog_eye_leaf_spot_Google_0258.png,86,soybean frog eye leaf spot,Soybean,832
+data/raw/images/val/soybean_frog_eye_leaf_spot_Google_0272.jpg,data/raw/annotations/val/soybean_frog_eye_leaf_spot_Google_0272.png,86,soybean frog eye leaf spot,Soybean,833
+data/raw/images/val/soybean_frog_eye_leaf_spot_Google_0331.jpg,data/raw/annotations/val/soybean_frog_eye_leaf_spot_Google_0331.png,86,soybean frog eye leaf spot,Soybean,834
+data/raw/images/val/soybean_mosaic_Baidu_0046.jpg,data/raw/annotations/val/soybean_mosaic_Baidu_0046.png,87,soybean mosaic,Soybean,835
+data/raw/images/val/soybean_mosaic_Baidu_0077.jpg,data/raw/annotations/val/soybean_mosaic_Baidu_0077.png,87,soybean mosaic,Soybean,836
+data/raw/images/val/soybean_mosaic_Baidu_0149.jpg,data/raw/annotations/val/soybean_mosaic_Baidu_0149.png,87,soybean mosaic,Soybean,837
+data/raw/images/val/soybean_mosaic_Baidu_0164.jpg,data/raw/annotations/val/soybean_mosaic_Baidu_0164.png,87,soybean mosaic,Soybean,838
+data/raw/images/val/soybean_mosaic_Bing_0070.jpg,data/raw/annotations/val/soybean_mosaic_Bing_0070.png,87,soybean mosaic,Soybean,839
+data/raw/images/val/soybean_mosaic_Bing_0082.jpg,data/raw/annotations/val/soybean_mosaic_Bing_0082.png,87,soybean mosaic,Soybean,840
+data/raw/images/val/soybean_mosaic_Bing_0143.jpg,data/raw/annotations/val/soybean_mosaic_Bing_0143.png,87,soybean mosaic,Soybean,841
+data/raw/images/val/soybean_mosaic_Bing_0194.jpg,data/raw/annotations/val/soybean_mosaic_Bing_0194.png,87,soybean mosaic,Soybean,842
+data/raw/images/val/soybean_mosaic_Bing_0217.jpg,data/raw/annotations/val/soybean_mosaic_Bing_0217.png,87,soybean mosaic,Soybean,843
+data/raw/images/val/soybean_mosaic_Bing_0226.jpg,data/raw/annotations/val/soybean_mosaic_Bing_0226.png,87,soybean mosaic,Soybean,844
+data/raw/images/val/soybean_mosaic_Google_0071.jpg,data/raw/annotations/val/soybean_mosaic_Google_0071.png,87,soybean mosaic,Soybean,845
+data/raw/images/val/soybean_mosaic_Google_0125.jpg,data/raw/annotations/val/soybean_mosaic_Google_0125.png,87,soybean mosaic,Soybean,846
+data/raw/images/val/soybean_mosaic_Google_0350.jpg,data/raw/annotations/val/soybean_mosaic_Google_0350.png,87,soybean mosaic,Soybean,847
+data/raw/images/val/soybean_rust_Baidu_0022.jpg,data/raw/annotations/val/soybean_rust_Baidu_0022.png,88,bean rust,Soybean,848
+data/raw/images/val/soybean_rust_Bing_0023.jpg,data/raw/annotations/val/soybean_rust_Bing_0023.png,88,bean rust,Soybean,849
+data/raw/images/val/soybean_rust_Bing_0044.jpg,data/raw/annotations/val/soybean_rust_Bing_0044.png,88,bean rust,Soybean,850
+data/raw/images/val/soybean_rust_Bing_0050.jpg,data/raw/annotations/val/soybean_rust_Bing_0050.png,88,bean rust,Soybean,851
+data/raw/images/val/soybean_rust_Bing_0082.jpg,data/raw/annotations/val/soybean_rust_Bing_0082.png,88,bean rust,Soybean,852
+data/raw/images/val/soybean_rust_Bing_0099.jpg,data/raw/annotations/val/soybean_rust_Bing_0099.png,88,bean rust,Soybean,853
+data/raw/images/val/soybean_rust_Bing_0100.jpg,data/raw/annotations/val/soybean_rust_Bing_0100.png,88,bean rust,Soybean,854
+data/raw/images/val/soybean_rust_Bing_0135.jpg,data/raw/annotations/val/soybean_rust_Bing_0135.png,88,bean rust,Soybean,855
+data/raw/images/val/soybean_rust_Bing_0143.jpg,data/raw/annotations/val/soybean_rust_Bing_0143.png,88,bean rust,Soybean,856
+data/raw/images/val/soybean_rust_Bing_0146.jpg,data/raw/annotations/val/soybean_rust_Bing_0146.png,88,bean rust,Soybean,857
+data/raw/images/val/soybean_rust_Bing_0217.jpg,data/raw/annotations/val/soybean_rust_Bing_0217.png,88,bean rust,Soybean,858
+data/raw/images/val/soybean_rust_Bing_0255.jpg,data/raw/annotations/val/soybean_rust_Bing_0255.png,88,bean rust,Soybean,859
+data/raw/images/val/soybean_rust_Google_0031.jpg,data/raw/annotations/val/soybean_rust_Google_0031.png,88,bean rust,Soybean,860

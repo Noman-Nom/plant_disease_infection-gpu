@@ -1,0 +1,97 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/test/cucumber_angular_leaf_spot_1.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_1.png,48,cucumber angular leaf spot,Cucumber,835
+data/raw/images/test/cucumber_angular_leaf_spot_130.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_130.png,48,cucumber angular leaf spot,Cucumber,836
+data/raw/images/test/cucumber_angular_leaf_spot_14.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_14.png,48,cucumber angular leaf spot,Cucumber,837
+data/raw/images/test/cucumber_angular_leaf_spot_141.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_141.png,48,cucumber angular leaf spot,Cucumber,838
+data/raw/images/test/cucumber_angular_leaf_spot_154.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_154.png,48,cucumber angular leaf spot,Cucumber,839
+data/raw/images/test/cucumber_angular_leaf_spot_156.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_156.png,48,cucumber angular leaf spot,Cucumber,840
+data/raw/images/test/cucumber_angular_leaf_spot_172.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_172.png,48,cucumber angular leaf spot,Cucumber,841
+data/raw/images/test/cucumber_angular_leaf_spot_175.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_175.png,48,cucumber angular leaf spot,Cucumber,842
+data/raw/images/test/cucumber_angular_leaf_spot_20.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_20.png,48,cucumber angular leaf spot,Cucumber,843
+data/raw/images/test/cucumber_angular_leaf_spot_214.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_214.png,48,cucumber angular leaf spot,Cucumber,844
+data/raw/images/test/cucumber_angular_leaf_spot_217.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_217.png,48,cucumber angular leaf spot,Cucumber,845
+data/raw/images/test/cucumber_angular_leaf_spot_243.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_243.png,48,cucumber angular leaf spot,Cucumber,846
+data/raw/images/test/cucumber_angular_leaf_spot_261.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_261.png,48,cucumber angular leaf spot,Cucumber,847
+data/raw/images/test/cucumber_angular_leaf_spot_286.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_286.png,48,cucumber angular leaf spot,Cucumber,848
+data/raw/images/test/cucumber_angular_leaf_spot_292.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_292.png,48,cucumber angular leaf spot,Cucumber,849
+data/raw/images/test/cucumber_angular_leaf_spot_311.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_311.png,48,cucumber angular leaf spot,Cucumber,850
+data/raw/images/test/cucumber_angular_leaf_spot_328.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_328.png,48,cucumber angular leaf spot,Cucumber,851
+data/raw/images/test/cucumber_angular_leaf_spot_33.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_33.png,48,cucumber angular leaf spot,Cucumber,852
+data/raw/images/test/cucumber_angular_leaf_spot_4.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_4.png,48,cucumber angular leaf spot,Cucumber,853
+data/raw/images/test/cucumber_angular_leaf_spot_41.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_41.png,48,cucumber angular leaf spot,Cucumber,854
+data/raw/images/test/cucumber_angular_leaf_spot_42.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_42.png,48,cucumber angular leaf spot,Cucumber,855
+data/raw/images/test/cucumber_angular_leaf_spot_48.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_48.png,48,cucumber angular leaf spot,Cucumber,856
+data/raw/images/test/cucumber_angular_leaf_spot_6.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_6.png,48,cucumber angular leaf spot,Cucumber,857
+data/raw/images/test/cucumber_angular_leaf_spot_7.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_7.png,48,cucumber angular leaf spot,Cucumber,858
+data/raw/images/test/cucumber_angular_leaf_spot_75.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_75.png,48,cucumber angular leaf spot,Cucumber,859
+data/raw/images/test/cucumber_angular_leaf_spot_79.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_79.png,48,cucumber angular leaf spot,Cucumber,860
+data/raw/images/test/cucumber_angular_leaf_spot_9.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_9.png,48,cucumber angular leaf spot,Cucumber,861
+data/raw/images/test/cucumber_angular_leaf_spot_google_0018.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_google_0018.png,48,cucumber angular leaf spot,Cucumber,862
+data/raw/images/test/cucumber_angular_leaf_spot_google_0020.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_google_0020.png,48,cucumber angular leaf spot,Cucumber,863
+data/raw/images/test/cucumber_angular_leaf_spot_google_0021.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_google_0021.png,48,cucumber angular leaf spot,Cucumber,864
+data/raw/images/test/cucumber_angular_leaf_spot_google_0028.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_google_0028.png,48,cucumber angular leaf spot,Cucumber,865
+data/raw/images/test/cucumber_angular_leaf_spot_google_0043.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_google_0043.png,48,cucumber angular leaf spot,Cucumber,866
+data/raw/images/test/cucumber_angular_leaf_spot_google_0083.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_google_0083.png,48,cucumber angular leaf spot,Cucumber,867
+data/raw/images/test/cucumber_angular_leaf_spot_google_0085.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_google_0085.png,48,cucumber angular leaf spot,Cucumber,868
+data/raw/images/test/cucumber_angular_leaf_spot_google_0097.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_google_0097.png,48,cucumber angular leaf spot,Cucumber,869
+data/raw/images/test/cucumber_angular_leaf_spot_google_0116.jpg,data/raw/annotations/test/cucumber_angular_leaf_spot_google_0116.png,48,cucumber angular leaf spot,Cucumber,870
+data/raw/images/test/cucumber_bacterial_wilt_109.jpg,data/raw/annotations/test/cucumber_bacterial_wilt_109.png,49,cucumber bacterial wilt,Cucumber,871
+data/raw/images/test/cucumber_bacterial_wilt_12.jpg,data/raw/annotations/test/cucumber_bacterial_wilt_12.png,49,cucumber bacterial wilt,Cucumber,872
+data/raw/images/test/cucumber_bacterial_wilt_139.jpg,data/raw/annotations/test/cucumber_bacterial_wilt_139.png,49,cucumber bacterial wilt,Cucumber,873
+data/raw/images/test/cucumber_bacterial_wilt_14.jpg,data/raw/annotations/test/cucumber_bacterial_wilt_14.png,49,cucumber bacterial wilt,Cucumber,874
+data/raw/images/test/cucumber_bacterial_wilt_184.jpg,data/raw/annotations/test/cucumber_bacterial_wilt_184.png,49,cucumber bacterial wilt,Cucumber,875
+data/raw/images/test/cucumber_bacterial_wilt_313.jpg,data/raw/annotations/test/cucumber_bacterial_wilt_313.png,49,cucumber bacterial wilt,Cucumber,876
+data/raw/images/test/cucumber_bacterial_wilt_38.jpg,data/raw/annotations/test/cucumber_bacterial_wilt_38.png,49,cucumber bacterial wilt,Cucumber,877
+data/raw/images/test/cucumber_bacterial_wilt_50.jpg,data/raw/annotations/test/cucumber_bacterial_wilt_50.png,49,cucumber bacterial wilt,Cucumber,878
+data/raw/images/test/cucumber_bacterial_wilt_58.jpg,data/raw/annotations/test/cucumber_bacterial_wilt_58.png,49,cucumber bacterial wilt,Cucumber,879
+data/raw/images/test/cucumber_bacterial_wilt_69.jpg,data/raw/annotations/test/cucumber_bacterial_wilt_69.png,49,cucumber bacterial wilt,Cucumber,880
+data/raw/images/test/cucumber_bacterial_wilt_google_0017.jpg,data/raw/annotations/test/cucumber_bacterial_wilt_google_0017.png,49,cucumber bacterial wilt,Cucumber,881
+data/raw/images/test/cucumber_bacterial_wilt_google_0020.jpg,data/raw/annotations/test/cucumber_bacterial_wilt_google_0020.png,49,cucumber bacterial wilt,Cucumber,882
+data/raw/images/test/cucumber_bacterial_wilt_google_0024.jpg,data/raw/annotations/test/cucumber_bacterial_wilt_google_0024.png,49,cucumber bacterial wilt,Cucumber,883
+data/raw/images/test/cucumber_bacterial_wilt_google_0027.jpg,data/raw/annotations/test/cucumber_bacterial_wilt_google_0027.png,49,cucumber bacterial wilt,Cucumber,884
+data/raw/images/test/cucumber_bacterial_wilt_google_0030.jpg,data/raw/annotations/test/cucumber_bacterial_wilt_google_0030.png,49,cucumber bacterial wilt,Cucumber,885
+data/raw/images/test/cucumber_bacterial_wilt_google_0043.jpg,data/raw/annotations/test/cucumber_bacterial_wilt_google_0043.png,49,cucumber bacterial wilt,Cucumber,886
+data/raw/images/test/cucumber_bacterial_wilt_google_0066.jpg,data/raw/annotations/test/cucumber_bacterial_wilt_google_0066.png,49,cucumber bacterial wilt,Cucumber,887
+data/raw/images/test/cucumber_bacterial_wilt_google_0076.jpg,data/raw/annotations/test/cucumber_bacterial_wilt_google_0076.png,49,cucumber bacterial wilt,Cucumber,888
+data/raw/images/test/cucumber_bacterial_wilt_google_0099.jpg,data/raw/annotations/test/cucumber_bacterial_wilt_google_0099.png,49,cucumber bacterial wilt,Cucumber,889
+data/raw/images/test/cucumber_bacterial_wilt_google_0133.jpg,data/raw/annotations/test/cucumber_bacterial_wilt_google_0133.png,49,cucumber bacterial wilt,Cucumber,890
+data/raw/images/test/cucumber_bacterial_wilt_google_0143.jpg,data/raw/annotations/test/cucumber_bacterial_wilt_google_0143.png,49,cucumber bacterial wilt,Cucumber,891
+data/raw/images/test/cucumber_bacterial_wilt_google_0249.jpg,data/raw/annotations/test/cucumber_bacterial_wilt_google_0249.png,49,cucumber bacterial wilt,Cucumber,892
+data/raw/images/test/cucumber_powdery_mildew_10.jpg,data/raw/annotations/test/cucumber_powdery_mildew_10.png,50,cucumber powdery mildew,Cucumber,893
+data/raw/images/test/cucumber_powdery_mildew_125.jpg,data/raw/annotations/test/cucumber_powdery_mildew_125.png,50,cucumber powdery mildew,Cucumber,894
+data/raw/images/test/cucumber_powdery_mildew_13.jpg,data/raw/annotations/test/cucumber_powdery_mildew_13.png,50,cucumber powdery mildew,Cucumber,895
+data/raw/images/test/cucumber_powdery_mildew_178.jpg,data/raw/annotations/test/cucumber_powdery_mildew_178.png,50,cucumber powdery mildew,Cucumber,896
+data/raw/images/test/cucumber_powdery_mildew_18.jpg,data/raw/annotations/test/cucumber_powdery_mildew_18.png,50,cucumber powdery mildew,Cucumber,897
+data/raw/images/test/cucumber_powdery_mildew_183.jpg,data/raw/annotations/test/cucumber_powdery_mildew_183.png,50,cucumber powdery mildew,Cucumber,898
+data/raw/images/test/cucumber_powdery_mildew_197.jpg,data/raw/annotations/test/cucumber_powdery_mildew_197.png,50,cucumber powdery mildew,Cucumber,899
+data/raw/images/test/cucumber_powdery_mildew_198.jpg,data/raw/annotations/test/cucumber_powdery_mildew_198.png,50,cucumber powdery mildew,Cucumber,900
+data/raw/images/test/cucumber_powdery_mildew_22.jpg,data/raw/annotations/test/cucumber_powdery_mildew_22.png,50,cucumber powdery mildew,Cucumber,901
+data/raw/images/test/cucumber_powdery_mildew_227.jpg,data/raw/annotations/test/cucumber_powdery_mildew_227.png,50,cucumber powdery mildew,Cucumber,902
+data/raw/images/test/cucumber_powdery_mildew_24.jpg,data/raw/annotations/test/cucumber_powdery_mildew_24.png,50,cucumber powdery mildew,Cucumber,903
+data/raw/images/test/cucumber_powdery_mildew_26.jpg,data/raw/annotations/test/cucumber_powdery_mildew_26.png,50,cucumber powdery mildew,Cucumber,904
+data/raw/images/test/cucumber_powdery_mildew_28.jpg,data/raw/annotations/test/cucumber_powdery_mildew_28.png,50,cucumber powdery mildew,Cucumber,905
+data/raw/images/test/cucumber_powdery_mildew_32.jpg,data/raw/annotations/test/cucumber_powdery_mildew_32.png,50,cucumber powdery mildew,Cucumber,906
+data/raw/images/test/cucumber_powdery_mildew_35.jpg,data/raw/annotations/test/cucumber_powdery_mildew_35.png,50,cucumber powdery mildew,Cucumber,907
+data/raw/images/test/cucumber_powdery_mildew_38.jpg,data/raw/annotations/test/cucumber_powdery_mildew_38.png,50,cucumber powdery mildew,Cucumber,908
+data/raw/images/test/cucumber_powdery_mildew_58.jpg,data/raw/annotations/test/cucumber_powdery_mildew_58.png,50,cucumber powdery mildew,Cucumber,909
+data/raw/images/test/cucumber_powdery_mildew_59.jpg,data/raw/annotations/test/cucumber_powdery_mildew_59.png,50,cucumber powdery mildew,Cucumber,910
+data/raw/images/test/cucumber_powdery_mildew_64.jpg,data/raw/annotations/test/cucumber_powdery_mildew_64.png,50,cucumber powdery mildew,Cucumber,911
+data/raw/images/test/cucumber_powdery_mildew_69.jpg,data/raw/annotations/test/cucumber_powdery_mildew_69.png,50,cucumber powdery mildew,Cucumber,912
+data/raw/images/test/cucumber_powdery_mildew_70.jpg,data/raw/annotations/test/cucumber_powdery_mildew_70.png,50,cucumber powdery mildew,Cucumber,913
+data/raw/images/test/cucumber_powdery_mildew_73.jpg,data/raw/annotations/test/cucumber_powdery_mildew_73.png,50,cucumber powdery mildew,Cucumber,914
+data/raw/images/test/cucumber_powdery_mildew_77.jpg,data/raw/annotations/test/cucumber_powdery_mildew_77.png,50,cucumber powdery mildew,Cucumber,915
+data/raw/images/test/cucumber_powdery_mildew_google_0000.jpg,data/raw/annotations/test/cucumber_powdery_mildew_google_0000.png,50,cucumber powdery mildew,Cucumber,916
+data/raw/images/test/cucumber_powdery_mildew_google_0001.jpg,data/raw/annotations/test/cucumber_powdery_mildew_google_0001.png,50,cucumber powdery mildew,Cucumber,917
+data/raw/images/test/cucumber_powdery_mildew_google_0026.jpg,data/raw/annotations/test/cucumber_powdery_mildew_google_0026.png,50,cucumber powdery mildew,Cucumber,918
+data/raw/images/test/cucumber_powdery_mildew_google_0034.jpg,data/raw/annotations/test/cucumber_powdery_mildew_google_0034.png,50,cucumber powdery mildew,Cucumber,919
+data/raw/images/test/cucumber_powdery_mildew_google_0042.jpg,data/raw/annotations/test/cucumber_powdery_mildew_google_0042.png,50,cucumber powdery mildew,Cucumber,920
+data/raw/images/test/cucumber_powdery_mildew_google_0065.jpg,data/raw/annotations/test/cucumber_powdery_mildew_google_0065.png,50,cucumber powdery mildew,Cucumber,921
+data/raw/images/test/cucumber_powdery_mildew_google_0080.jpg,data/raw/annotations/test/cucumber_powdery_mildew_google_0080.png,50,cucumber powdery mildew,Cucumber,922
+data/raw/images/test/cucumber_powdery_mildew_google_0090.jpg,data/raw/annotations/test/cucumber_powdery_mildew_google_0090.png,50,cucumber powdery mildew,Cucumber,923
+data/raw/images/test/cucumber_powdery_mildew_google_0104.jpg,data/raw/annotations/test/cucumber_powdery_mildew_google_0104.png,50,cucumber powdery mildew,Cucumber,924
+data/raw/images/test/cucumber_powdery_mildew_google_0119.jpg,data/raw/annotations/test/cucumber_powdery_mildew_google_0119.png,50,cucumber powdery mildew,Cucumber,925
+data/raw/images/test/cucumber_powdery_mildew_google_0151.jpg,data/raw/annotations/test/cucumber_powdery_mildew_google_0151.png,50,cucumber powdery mildew,Cucumber,926
+data/raw/images/test/cucumber_powdery_mildew_google_0159.jpg,data/raw/annotations/test/cucumber_powdery_mildew_google_0159.png,50,cucumber powdery mildew,Cucumber,927
+data/raw/images/test/cucumber_powdery_mildew_google_0162.jpg,data/raw/annotations/test/cucumber_powdery_mildew_google_0162.png,50,cucumber powdery mildew,Cucumber,928
+data/raw/images/test/cucumber_powdery_mildew_google_0167.jpg,data/raw/annotations/test/cucumber_powdery_mildew_google_0167.png,50,cucumber powdery mildew,Cucumber,929
+data/raw/images/test/cucumber_powdery_mildew_google_0188.jpg,data/raw/annotations/test/cucumber_powdery_mildew_google_0188.png,50,cucumber powdery mildew,Cucumber,930

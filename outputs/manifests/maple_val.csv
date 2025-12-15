@@ -1,0 +1,13 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/val/maple_tar_spot_google_0029.jpg,data/raw/annotations/val/maple_tar_spot_google_0029.png,64,maple tar spot,Maple,631
+data/raw/images/val/maple_tar_spot_google_0031.jpg,data/raw/annotations/val/maple_tar_spot_google_0031.png,64,maple tar spot,Maple,632
+data/raw/images/val/maple_tar_spot_google_0064.jpg,data/raw/annotations/val/maple_tar_spot_google_0064.png,64,maple tar spot,Maple,633
+data/raw/images/val/maple_tar_spot_google_0069.jpg,data/raw/annotations/val/maple_tar_spot_google_0069.png,64,maple tar spot,Maple,634
+data/raw/images/val/maple_tar_spot_google_0072.jpg,data/raw/annotations/val/maple_tar_spot_google_0072.png,64,maple tar spot,Maple,635
+data/raw/images/val/maple_tar_spot_google_0091.jpg,data/raw/annotations/val/maple_tar_spot_google_0091.png,64,maple tar spot,Maple,636
+data/raw/images/val/maple_tar_spot_google_0096.jpg,data/raw/annotations/val/maple_tar_spot_google_0096.png,64,maple tar spot,Maple,637
+data/raw/images/val/maple_tar_spot_google_0097.jpg,data/raw/annotations/val/maple_tar_spot_google_0097.png,64,maple tar spot,Maple,638
+data/raw/images/val/maple_tar_spot_google_0130.jpg,data/raw/annotations/val/maple_tar_spot_google_0130.png,64,maple tar spot,Maple,639
+data/raw/images/val/maple_tar_spot_google_0193.jpg,data/raw/annotations/val/maple_tar_spot_google_0193.png,64,maple tar spot,Maple,640
+data/raw/images/val/maple_tar_spot_google_0215.jpg,data/raw/annotations/val/maple_tar_spot_google_0215.png,64,maple tar spot,Maple,641
+data/raw/images/val/maple_tar_spot_google_0227.jpg,data/raw/annotations/val/maple_tar_spot_google_0227.png,64,maple tar spot,Maple,642

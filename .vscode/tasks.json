@@ -1,0 +1,12 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Train wheat model (fixed remapping)",
+			"type": "shell",
+			"command": "cd /home/muhammad-noman/PlantSegmentation && python scripts/01_train_wheat_unet_weighted.py",
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}

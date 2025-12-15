@@ -1,0 +1,56 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/val/citrus_canker_112.jpg,data/raw/annotations/val/citrus_canker_112.png,38,citrus canker,Citrus,299
+data/raw/images/val/citrus_canker_114.jpg,data/raw/annotations/val/citrus_canker_114.png,38,citrus canker,Citrus,300
+data/raw/images/val/citrus_canker_117.jpg,data/raw/annotations/val/citrus_canker_117.png,38,citrus canker,Citrus,301
+data/raw/images/val/citrus_canker_143.jpg,data/raw/annotations/val/citrus_canker_143.png,38,citrus canker,Citrus,302
+data/raw/images/val/citrus_canker_151.jpg,data/raw/annotations/val/citrus_canker_151.png,38,citrus canker,Citrus,303
+data/raw/images/val/citrus_canker_16.jpg,data/raw/annotations/val/citrus_canker_16.png,38,citrus canker,Citrus,304
+data/raw/images/val/citrus_canker_17.jpg,data/raw/annotations/val/citrus_canker_17.png,38,citrus canker,Citrus,305
+data/raw/images/val/citrus_canker_179.jpg,data/raw/annotations/val/citrus_canker_179.png,38,citrus canker,Citrus,306
+data/raw/images/val/citrus_canker_186.jpg,data/raw/annotations/val/citrus_canker_186.png,38,citrus canker,Citrus,307
+data/raw/images/val/citrus_canker_202.jpg,data/raw/annotations/val/citrus_canker_202.png,38,citrus canker,Citrus,308
+data/raw/images/val/citrus_canker_216.jpg,data/raw/annotations/val/citrus_canker_216.png,38,citrus canker,Citrus,309
+data/raw/images/val/citrus_canker_239.jpg,data/raw/annotations/val/citrus_canker_239.png,38,citrus canker,Citrus,310
+data/raw/images/val/citrus_canker_275.jpg,data/raw/annotations/val/citrus_canker_275.png,38,citrus canker,Citrus,311
+data/raw/images/val/citrus_canker_301.jpg,data/raw/annotations/val/citrus_canker_301.png,38,citrus canker,Citrus,312
+data/raw/images/val/citrus_canker_322.jpg,data/raw/annotations/val/citrus_canker_322.png,38,citrus canker,Citrus,313
+data/raw/images/val/citrus_canker_349.jpg,data/raw/annotations/val/citrus_canker_349.png,38,citrus canker,Citrus,314
+data/raw/images/val/citrus_canker_37.jpg,data/raw/annotations/val/citrus_canker_37.png,38,citrus canker,Citrus,315
+data/raw/images/val/citrus_canker_371.jpg,data/raw/annotations/val/citrus_canker_371.png,38,citrus canker,Citrus,316
+data/raw/images/val/citrus_canker_377.jpg,data/raw/annotations/val/citrus_canker_377.png,38,citrus canker,Citrus,317
+data/raw/images/val/citrus_canker_396.jpg,data/raw/annotations/val/citrus_canker_396.png,38,citrus canker,Citrus,318
+data/raw/images/val/citrus_canker_408.jpg,data/raw/annotations/val/citrus_canker_408.png,38,citrus canker,Citrus,319
+data/raw/images/val/citrus_canker_432.jpg,data/raw/annotations/val/citrus_canker_432.png,38,citrus canker,Citrus,320
+data/raw/images/val/citrus_canker_434.jpg,data/raw/annotations/val/citrus_canker_434.png,38,citrus canker,Citrus,321
+data/raw/images/val/citrus_canker_441.jpg,data/raw/annotations/val/citrus_canker_441.png,38,citrus canker,Citrus,322
+data/raw/images/val/citrus_canker_45.jpg,data/raw/annotations/val/citrus_canker_45.png,38,citrus canker,Citrus,323
+data/raw/images/val/citrus_canker_56.jpg,data/raw/annotations/val/citrus_canker_56.png,38,citrus canker,Citrus,324
+data/raw/images/val/citrus_canker_59.jpg,data/raw/annotations/val/citrus_canker_59.png,38,citrus canker,Citrus,325
+data/raw/images/val/citrus_canker_78.jpg,data/raw/annotations/val/citrus_canker_78.png,38,citrus canker,Citrus,326
+data/raw/images/val/citrus_canker_85.jpg,data/raw/annotations/val/citrus_canker_85.png,38,citrus canker,Citrus,327
+data/raw/images/val/citrus_canker_google_0000.jpg,data/raw/annotations/val/citrus_canker_google_0000.png,38,citrus canker,Citrus,328
+data/raw/images/val/citrus_canker_google_0010.jpg,data/raw/annotations/val/citrus_canker_google_0010.png,38,citrus canker,Citrus,329
+data/raw/images/val/citrus_canker_google_0024.jpg,data/raw/annotations/val/citrus_canker_google_0024.png,38,citrus canker,Citrus,330
+data/raw/images/val/citrus_canker_google_0059.jpg,data/raw/annotations/val/citrus_canker_google_0059.png,38,citrus canker,Citrus,331
+data/raw/images/val/citrus_canker_google_0074.jpg,data/raw/annotations/val/citrus_canker_google_0074.png,38,citrus canker,Citrus,332
+data/raw/images/val/citrus_canker_google_0089.jpg,data/raw/annotations/val/citrus_canker_google_0089.png,38,citrus canker,Citrus,333
+data/raw/images/val/citrus_canker_google_0134.jpg,data/raw/annotations/val/citrus_canker_google_0134.png,38,citrus canker,Citrus,334
+data/raw/images/val/citrus_canker_google_0202.jpg,data/raw/annotations/val/citrus_canker_google_0202.png,38,citrus canker,Citrus,335
+data/raw/images/val/citrus_canker_google_0219.jpg,data/raw/annotations/val/citrus_canker_google_0219.png,38,citrus canker,Citrus,336
+data/raw/images/val/citrus_canker_google_0222.jpg,data/raw/annotations/val/citrus_canker_google_0222.png,38,citrus canker,Citrus,337
+data/raw/images/val/citrus_canker_google_0255.jpg,data/raw/annotations/val/citrus_canker_google_0255.png,38,citrus canker,Citrus,338
+data/raw/images/val/citrus_canker_google_0259.jpg,data/raw/annotations/val/citrus_canker_google_0259.png,38,citrus canker,Citrus,339
+data/raw/images/val/citrus_greening_disease_11.jpg,data/raw/annotations/val/citrus_greening_disease_11.png,39,citrus greening disease,Citrus,340
+data/raw/images/val/citrus_greening_disease_28.jpg,data/raw/annotations/val/citrus_greening_disease_28.png,39,citrus greening disease,Citrus,341
+data/raw/images/val/citrus_greening_disease_35.jpg,data/raw/annotations/val/citrus_greening_disease_35.png,39,citrus greening disease,Citrus,342
+data/raw/images/val/citrus_greening_disease_4.jpg,data/raw/annotations/val/citrus_greening_disease_4.png,39,citrus greening disease,Citrus,343
+data/raw/images/val/citrus_greening_disease_49.jpg,data/raw/annotations/val/citrus_greening_disease_49.png,39,citrus greening disease,Citrus,344
+data/raw/images/val/citrus_greening_disease_65.jpg,data/raw/annotations/val/citrus_greening_disease_65.png,39,citrus greening disease,Citrus,345
+data/raw/images/val/citrus_greening_disease_google_0001.jpg,data/raw/annotations/val/citrus_greening_disease_google_0001.png,39,citrus greening disease,Citrus,346
+data/raw/images/val/citrus_greening_disease_google_0036.jpg,data/raw/annotations/val/citrus_greening_disease_google_0036.png,39,citrus greening disease,Citrus,347
+data/raw/images/val/citrus_greening_disease_google_0091.jpg,data/raw/annotations/val/citrus_greening_disease_google_0091.png,39,citrus greening disease,Citrus,348
+data/raw/images/val/citrus_greening_disease_google_0097.jpg,data/raw/annotations/val/citrus_greening_disease_google_0097.png,39,citrus greening disease,Citrus,349
+data/raw/images/val/citrus_greening_disease_google_0127.jpg,data/raw/annotations/val/citrus_greening_disease_google_0127.png,39,citrus greening disease,Citrus,350
+data/raw/images/val/citrus_greening_disease_google_0134.jpg,data/raw/annotations/val/citrus_greening_disease_google_0134.png,39,citrus greening disease,Citrus,351
+data/raw/images/val/citrus_greening_disease_google_0226.jpg,data/raw/annotations/val/citrus_greening_disease_google_0226.png,39,citrus greening disease,Citrus,352
+data/raw/images/val/citrus_greening_disease_google_0283.jpg,data/raw/annotations/val/citrus_greening_disease_google_0283.png,39,citrus greening disease,Citrus,353

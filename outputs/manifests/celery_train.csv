@@ -1,0 +1,46 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/train/celery_anthracnose_google_0000.jpg,data/raw/annotations/train/celery_anthracnose_google_0000.png,34,celery anthracnose,Celery,1740
+data/raw/images/train/celery_anthracnose_google_0001.jpg,data/raw/annotations/train/celery_anthracnose_google_0001.png,34,celery anthracnose,Celery,1741
+data/raw/images/train/celery_anthracnose_google_0002.jpg,data/raw/annotations/train/celery_anthracnose_google_0002.png,34,celery anthracnose,Celery,1742
+data/raw/images/train/celery_anthracnose_google_0004.jpg,data/raw/annotations/train/celery_anthracnose_google_0004.png,34,celery anthracnose,Celery,1743
+data/raw/images/train/celery_anthracnose_google_0006.jpg,data/raw/annotations/train/celery_anthracnose_google_0006.png,34,celery anthracnose,Celery,1744
+data/raw/images/train/celery_anthracnose_google_0008.jpg,data/raw/annotations/train/celery_anthracnose_google_0008.png,34,celery anthracnose,Celery,1745
+data/raw/images/train/celery_anthracnose_google_0010.jpg,data/raw/annotations/train/celery_anthracnose_google_0010.png,34,celery anthracnose,Celery,1746
+data/raw/images/train/celery_anthracnose_google_0011.jpg,data/raw/annotations/train/celery_anthracnose_google_0011.png,34,celery anthracnose,Celery,1747
+data/raw/images/train/celery_anthracnose_google_0012.jpg,data/raw/annotations/train/celery_anthracnose_google_0012.png,34,celery anthracnose,Celery,1748
+data/raw/images/train/celery_anthracnose_google_0013.jpg,data/raw/annotations/train/celery_anthracnose_google_0013.png,34,celery anthracnose,Celery,1749
+data/raw/images/train/celery_anthracnose_google_0014.jpg,data/raw/annotations/train/celery_anthracnose_google_0014.png,34,celery anthracnose,Celery,1750
+data/raw/images/train/celery_anthracnose_google_0016.jpg,data/raw/annotations/train/celery_anthracnose_google_0016.png,34,celery anthracnose,Celery,1751
+data/raw/images/train/celery_anthracnose_google_0017.jpg,data/raw/annotations/train/celery_anthracnose_google_0017.png,34,celery anthracnose,Celery,1752
+data/raw/images/train/celery_anthracnose_google_0024.jpg,data/raw/annotations/train/celery_anthracnose_google_0024.png,34,celery anthracnose,Celery,1753
+data/raw/images/train/celery_anthracnose_google_0031.jpg,data/raw/annotations/train/celery_anthracnose_google_0031.png,34,celery anthracnose,Celery,1754
+data/raw/images/train/celery_anthracnose_google_0038.jpg,data/raw/annotations/train/celery_anthracnose_google_0038.png,34,celery anthracnose,Celery,1755
+data/raw/images/train/celery_anthracnose_google_0045.jpg,data/raw/annotations/train/celery_anthracnose_google_0045.png,34,celery anthracnose,Celery,1756
+data/raw/images/train/celery_anthracnose_google_0051.jpg,data/raw/annotations/train/celery_anthracnose_google_0051.png,34,celery anthracnose,Celery,1757
+data/raw/images/train/celery_anthracnose_google_0056.jpg,data/raw/annotations/train/celery_anthracnose_google_0056.png,34,celery anthracnose,Celery,1758
+data/raw/images/train/celery_anthracnose_google_0104.jpg,data/raw/annotations/train/celery_anthracnose_google_0104.png,34,celery anthracnose,Celery,1759
+data/raw/images/train/celery_early_blight_1.jpg,data/raw/annotations/train/celery_early_blight_1.png,35,celery early blight,Celery,1760
+data/raw/images/train/celery_early_blight_10.jpg,data/raw/annotations/train/celery_early_blight_10.png,35,celery early blight,Celery,1761
+data/raw/images/train/celery_early_blight_11.jpg,data/raw/annotations/train/celery_early_blight_11.png,35,celery early blight,Celery,1762
+data/raw/images/train/celery_early_blight_13.jpg,data/raw/annotations/train/celery_early_blight_13.png,35,celery early blight,Celery,1763
+data/raw/images/train/celery_early_blight_14.jpg,data/raw/annotations/train/celery_early_blight_14.png,35,celery early blight,Celery,1764
+data/raw/images/train/celery_early_blight_16.jpg,data/raw/annotations/train/celery_early_blight_16.png,35,celery early blight,Celery,1765
+data/raw/images/train/celery_early_blight_17.jpg,data/raw/annotations/train/celery_early_blight_17.png,35,celery early blight,Celery,1766
+data/raw/images/train/celery_early_blight_18.jpg,data/raw/annotations/train/celery_early_blight_18.png,35,celery early blight,Celery,1767
+data/raw/images/train/celery_early_blight_19.jpg,data/raw/annotations/train/celery_early_blight_19.png,35,celery early blight,Celery,1768
+data/raw/images/train/celery_early_blight_24.jpg,data/raw/annotations/train/celery_early_blight_24.png,35,celery early blight,Celery,1769
+data/raw/images/train/celery_early_blight_25.jpg,data/raw/annotations/train/celery_early_blight_25.png,35,celery early blight,Celery,1770
+data/raw/images/train/celery_early_blight_27.jpg,data/raw/annotations/train/celery_early_blight_27.png,35,celery early blight,Celery,1771
+data/raw/images/train/celery_early_blight_29.jpg,data/raw/annotations/train/celery_early_blight_29.png,35,celery early blight,Celery,1772
+data/raw/images/train/celery_early_blight_3.jpg,data/raw/annotations/train/celery_early_blight_3.png,35,celery early blight,Celery,1773
+data/raw/images/train/celery_early_blight_4.jpg,data/raw/annotations/train/celery_early_blight_4.png,35,celery early blight,Celery,1774
+data/raw/images/train/celery_early_blight_41.jpg,data/raw/annotations/train/celery_early_blight_41.png,35,celery early blight,Celery,1775
+data/raw/images/train/celery_early_blight_47.jpg,data/raw/annotations/train/celery_early_blight_47.png,35,celery early blight,Celery,1776
+data/raw/images/train/celery_early_blight_8.jpg,data/raw/annotations/train/celery_early_blight_8.png,35,celery early blight,Celery,1777
+data/raw/images/train/celery_early_blight_google_0004.jpg,data/raw/annotations/train/celery_early_blight_google_0004.png,35,celery early blight,Celery,1778
+data/raw/images/train/celery_early_blight_google_0007.jpg,data/raw/annotations/train/celery_early_blight_google_0007.png,35,celery early blight,Celery,1779
+data/raw/images/train/celery_early_blight_google_0010.jpg,data/raw/annotations/train/celery_early_blight_google_0010.png,35,celery early blight,Celery,1780
+data/raw/images/train/celery_early_blight_google_0022.jpg,data/raw/annotations/train/celery_early_blight_google_0022.png,35,celery early blight,Celery,1781
+data/raw/images/train/celery_early_blight_google_0047.jpg,data/raw/annotations/train/celery_early_blight_google_0047.png,35,celery early blight,Celery,1782
+data/raw/images/train/celery_early_blight_google_0071.jpg,data/raw/annotations/train/celery_early_blight_google_0071.png,35,celery early blight,Celery,1783
+data/raw/images/train/celery_early_blight_google_0109.jpg,data/raw/annotations/train/celery_early_blight_google_0109.png,35,celery early blight,Celery,1784

@@ -1,0 +1,25 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/val/blueberry_anthracnose_Bing_0027.jpg,data/raw/annotations/val/blueberry_anthracnose_Bing_0027.png,18,blueberry anthracnose,Blueberry,183
+data/raw/images/val/blueberry_anthracnose_Bing_0052.jpg,data/raw/annotations/val/blueberry_anthracnose_Bing_0052.png,18,blueberry anthracnose,Blueberry,184
+data/raw/images/val/blueberry_anthracnose_Bing_0108.jpg,data/raw/annotations/val/blueberry_anthracnose_Bing_0108.png,18,blueberry anthracnose,Blueberry,185
+data/raw/images/val/blueberry_anthracnose_Bing_0115.jpg,data/raw/annotations/val/blueberry_anthracnose_Bing_0115.png,18,blueberry anthracnose,Blueberry,186
+data/raw/images/val/blueberry_anthracnose_Google_0126.jpg,data/raw/annotations/val/blueberry_anthracnose_Google_0126.png,18,blueberry anthracnose,Blueberry,187
+data/raw/images/val/blueberry_botrytis_blight_Bing_0004.jpg,data/raw/annotations/val/blueberry_botrytis_blight_Bing_0004.png,19,blueberry botrytis blight,Blueberry,188
+data/raw/images/val/blueberry_botrytis_blight_Bing_0018.jpg,data/raw/annotations/val/blueberry_botrytis_blight_Bing_0018.png,19,blueberry botrytis blight,Blueberry,189
+data/raw/images/val/blueberry_botrytis_blight_Bing_0025.jpg,data/raw/annotations/val/blueberry_botrytis_blight_Bing_0025.png,19,blueberry botrytis blight,Blueberry,190
+data/raw/images/val/blueberry_botrytis_blight_Bing_0071.jpg,data/raw/annotations/val/blueberry_botrytis_blight_Bing_0071.png,19,blueberry botrytis blight,Blueberry,191
+data/raw/images/val/blueberry_mummy_berry_Bing_0003.jpg,data/raw/annotations/val/blueberry_mummy_berry_Bing_0003.png,20,blueberry mummy berry,Blueberry,192
+data/raw/images/val/blueberry_mummy_berry_Bing_0277.jpg,data/raw/annotations/val/blueberry_mummy_berry_Bing_0277.png,20,blueberry mummy berry,Blueberry,193
+data/raw/images/val/blueberry_mummy_berry_Bing_0281.jpg,data/raw/annotations/val/blueberry_mummy_berry_Bing_0281.png,20,blueberry mummy berry,Blueberry,194
+data/raw/images/val/blueberry_mummy_berry_Bing_0304.jpg,data/raw/annotations/val/blueberry_mummy_berry_Bing_0304.png,20,blueberry mummy berry,Blueberry,195
+data/raw/images/val/blueberry_mummy_berry_Google_0083.jpg,data/raw/annotations/val/blueberry_mummy_berry_Google_0083.png,20,blueberry mummy berry,Blueberry,196
+data/raw/images/val/blueberry_rust_3.jpg,data/raw/annotations/val/blueberry_rust_3.png,21,blueberry rust,Blueberry,197
+data/raw/images/val/blueberry_rust_9.jpg,data/raw/annotations/val/blueberry_rust_9.png,21,blueberry rust,Blueberry,198
+data/raw/images/val/blueberry_rust_google_0013.jpg,data/raw/annotations/val/blueberry_rust_google_0013.png,21,blueberry rust,Blueberry,199
+data/raw/images/val/blueberry_rust_google_0038.jpg,data/raw/annotations/val/blueberry_rust_google_0038.png,21,blueberry rust,Blueberry,200
+data/raw/images/val/blueberry_rust_google_0099.jpg,data/raw/annotations/val/blueberry_rust_google_0099.png,21,blueberry rust,Blueberry,201
+data/raw/images/val/blueberry_scorch_Bing_0001.jpg,data/raw/annotations/val/blueberry_scorch_Bing_0001.png,22,blueberry scorch,Blueberry,202
+data/raw/images/val/blueberry_scorch_Bing_0051.jpg,data/raw/annotations/val/blueberry_scorch_Bing_0051.png,22,blueberry scorch,Blueberry,203
+data/raw/images/val/blueberry_scorch_Bing_0126.jpg,data/raw/annotations/val/blueberry_scorch_Bing_0126.png,22,blueberry scorch,Blueberry,204
+data/raw/images/val/blueberry_scorch_Bing_0214.jpg,data/raw/annotations/val/blueberry_scorch_Bing_0214.png,22,blueberry scorch,Blueberry,205
+data/raw/images/val/blueberry_scorch_Google_0126.jpg,data/raw/annotations/val/blueberry_scorch_Google_0126.png,22,blueberry scorch,Blueberry,206

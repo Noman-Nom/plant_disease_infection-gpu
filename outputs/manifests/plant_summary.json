@@ -1,0 +1,397 @@
+{
+  "Apple": {
+    "num_diseases": 4,
+    "diseases": [
+      "apple black rot",
+      "apple mosaic virus",
+      "apple rust",
+      "apple scab"
+    ],
+    "num_train": 393,
+    "num_val": 61,
+    "num_test": 114
+  },
+  "Banana": {
+    "num_diseases": 6,
+    "diseases": [
+      "banana anthracnose",
+      "banana black leaf streak",
+      "banana bunchy top",
+      "banana cigar end rot",
+      "banana cordana leaf spot",
+      "banana panama disease"
+    ],
+    "num_train": 396,
+    "num_val": 63,
+    "num_test": 114
+  },
+  "Basil": {
+    "num_diseases": 1,
+    "diseases": [
+      "basil downy mildew"
+    ],
+    "num_train": 43,
+    "num_val": 7,
+    "num_test": 13
+  },
+  "Bean": {
+    "num_diseases": 3,
+    "diseases": [
+      "bean halo blight",
+      "bean mosaic virus",
+      "bean rust"
+    ],
+    "num_train": 159,
+    "num_val": 24,
+    "num_test": 46
+  },
+  "Bell pepper": {
+    "num_diseases": 4,
+    "diseases": [
+      "bell pepper bacterial spot",
+      "bell pepper blossom end rot",
+      "bell pepper frogeye leaf spot",
+      "bell pepper powdery mildew"
+    ],
+    "num_train": 171,
+    "num_val": 27,
+    "num_test": 49
+  },
+  "Blueberry": {
+    "num_diseases": 5,
+    "diseases": [
+      "blueberry anthracnose",
+      "blueberry botrytis blight",
+      "blueberry mummy berry",
+      "blueberry rust",
+      "blueberry scorch"
+    ],
+    "num_train": 145,
+    "num_val": 24,
+    "num_test": 42
+  },
+  "Broccoli": {
+    "num_diseases": 3,
+    "diseases": [
+      "broccoli alternaria leaf spot",
+      "broccoli downy mildew",
+      "broccoli ring spot"
+    ],
+    "num_train": 76,
+    "num_val": 12,
+    "num_test": 22
+  },
+  "Cabbage": {
+    "num_diseases": 3,
+    "diseases": [
+      "cabbage alternaria leaf spot",
+      "cabbage black rot",
+      "cabbage downy mildew"
+    ],
+    "num_train": 190,
+    "num_val": 30,
+    "num_test": 56
+  },
+  "Carrot": {
+    "num_diseases": 3,
+    "diseases": [
+      "carrot alternaria leaf blight",
+      "carrot cavity spot",
+      "carrot cercospora leaf blight"
+    ],
+    "num_train": 104,
+    "num_val": 17,
+    "num_test": 30
+  },
+  "Cauliflower": {
+    "num_diseases": 2,
+    "diseases": [
+      "cauliflower alternaria leaf spot",
+      "cauliflower bacterial soft rot"
+    ],
+    "num_train": 62,
+    "num_val": 10,
+    "num_test": 18
+  },
+  "Celery": {
+    "num_diseases": 2,
+    "diseases": [
+      "celery anthracnose",
+      "celery early blight"
+    ],
+    "num_train": 45,
+    "num_val": 7,
+    "num_test": 13
+  },
+  "Cherry": {
+    "num_diseases": 2,
+    "diseases": [
+      "cherry leaf spot",
+      "cherry powdery mildew"
+    ],
+    "num_train": 95,
+    "num_val": 16,
+    "num_test": 28
+  },
+  "Citrus": {
+    "num_diseases": 2,
+    "diseases": [
+      "citrus canker",
+      "citrus greening disease"
+    ],
+    "num_train": 363,
+    "num_val": 55,
+    "num_test": 105
+  },
+  "Coffee": {
+    "num_diseases": 4,
+    "diseases": [
+      "coffee berry blotch",
+      "coffee black rot",
+      "coffee brown eye spot",
+      "coffee leaf rust"
+    ],
+    "num_train": 209,
+    "num_val": 34,
+    "num_test": 61
+  },
+  "Corn": {
+    "num_diseases": 4,
+    "diseases": [
+      "corn gray leaf spot",
+      "corn northern leaf blight",
+      "corn rust",
+      "corn smut"
+    ],
+    "num_train": 427,
+    "num_val": 67,
+    "num_test": 122
+  },
+  "Cucumber": {
+    "num_diseases": 3,
+    "diseases": [
+      "cucumber angular leaf spot",
+      "cucumber bacterial wilt",
+      "cucumber powdery mildew"
+    ],
+    "num_train": 330,
+    "num_val": 52,
+    "num_test": 96
+  },
+  "Eggplant": {
+    "num_diseases": 3,
+    "diseases": [
+      "eggplant cercospora leaf spot",
+      "eggplant phomopsis fruit rot",
+      "eggplant phytophthora blight"
+    ],
+    "num_train": 95,
+    "num_val": 16,
+    "num_test": 28
+  },
+  "Garlic": {
+    "num_diseases": 2,
+    "diseases": [
+      "garlic leaf blight",
+      "garlic rust"
+    ],
+    "num_train": 137,
+    "num_val": 22,
+    "num_test": 39
+  },
+  "Ginger": {
+    "num_diseases": 2,
+    "diseases": [
+      "ginger leaf spot",
+      "ginger sheath blight"
+    ],
+    "num_train": 63,
+    "num_val": 11,
+    "num_test": 19
+  },
+  "Grape": {
+    "num_diseases": 3,
+    "diseases": [
+      "grape black rot",
+      "grape downy mildew",
+      "grape leaf spot"
+    ],
+    "num_train": 342,
+    "num_val": 53,
+    "num_test": 98
+  },
+  "Grapevine": {
+    "num_diseases": 1,
+    "diseases": [
+      "grapevine leafroll disease"
+    ],
+    "num_train": 49,
+    "num_val": 8,
+    "num_test": 14
+  },
+  "Lettuce": {
+    "num_diseases": 2,
+    "diseases": [
+      "lettuce downy mildew",
+      "lettuce mosaic virus"
+    ],
+    "num_train": 84,
+    "num_val": 14,
+    "num_test": 25
+  },
+  "Maple": {
+    "num_diseases": 1,
+    "diseases": [
+      "maple tar spot"
+    ],
+    "num_train": 79,
+    "num_val": 12,
+    "num_test": 23
+  },
+  "Peach": {
+    "num_diseases": 5,
+    "diseases": [
+      "peach anthracnose",
+      "peach brown rot",
+      "peach leaf curl",
+      "peach rust",
+      "peach scab"
+    ],
+    "num_train": 313,
+    "num_val": 49,
+    "num_test": 92
+  },
+  "Plum": {
+    "num_diseases": 5,
+    "diseases": [
+      "plum bacterial spot",
+      "plum brown rot",
+      "plum pocket disease",
+      "plum pox virus",
+      "plum rust"
+    ],
+    "num_train": 152,
+    "num_val": 25,
+    "num_test": 44
+  },
+  "Potato": {
+    "num_diseases": 2,
+    "diseases": [
+      "potato early blight",
+      "potato late blight"
+    ],
+    "num_train": 168,
+    "num_val": 27,
+    "num_test": 48
+  },
+  "Raspberry": {
+    "num_diseases": 4,
+    "diseases": [
+      "raspberry fire blight",
+      "raspberry gray mold",
+      "raspberry leaf spot",
+      "raspberry yellow rust"
+    ],
+    "num_train": 89,
+    "num_val": 15,
+    "num_test": 25
+  },
+  "Rice": {
+    "num_diseases": 2,
+    "diseases": [
+      "rice blast",
+      "rice sheath blight"
+    ],
+    "num_train": 110,
+    "num_val": 17,
+    "num_test": 32
+  },
+  "Soybean": {
+    "num_diseases": 6,
+    "diseases": [
+      "bean rust",
+      "soybean bacterial blight",
+      "soybean brown spot",
+      "soybean downy mildew",
+      "soybean frog eye leaf spot",
+      "soybean mosaic"
+    ],
+    "num_train": 545,
+    "num_val": 85,
+    "num_test": 158
+  },
+  "Squash": {
+    "num_diseases": 1,
+    "diseases": [
+      "squash powdery mildew"
+    ],
+    "num_train": 127,
+    "num_val": 19,
+    "num_test": 36
+  },
+  "Strawberry": {
+    "num_diseases": 2,
+    "diseases": [
+      "strawberry anthracnose",
+      "strawberry leaf scorch"
+    ],
+    "num_train": 66,
+    "num_val": 11,
+    "num_test": 20
+  },
+  "Tobacco": {
+    "num_diseases": 4,
+    "diseases": [
+      "tobacco blue mold",
+      "tobacco brown spot",
+      "tobacco frogeye leaf spot",
+      "tobacco mosaic virus"
+    ],
+    "num_train": 134,
+    "num_val": 22,
+    "num_test": 39
+  },
+  "Tomato": {
+    "num_diseases": 7,
+    "diseases": [
+      "tomato bacterial leaf spot",
+      "tomato early blight",
+      "tomato late blight",
+      "tomato leaf mold",
+      "tomato mosaic virus",
+      "tomato septoria leaf spot",
+      "tomato yellow leaf curl virus"
+    ],
+    "num_train": 623,
+    "num_val": 97,
+    "num_test": 181
+  },
+  "Wheat": {
+    "num_diseases": 8,
+    "diseases": [
+      "wheat bacterial leaf streak (black chaff)",
+      "wheat head scab",
+      "wheat leaf rust",
+      "wheat loose smut",
+      "wheat powdery mildew",
+      "wheat septoria blotch",
+      "wheat stem rust",
+      "wheat stripe rust"
+    ],
+    "num_train": 1242,
+    "num_val": 192,
+    "num_test": 358
+  },
+  "Zucchini": {
+    "num_diseases": 4,
+    "diseases": [
+      "zucchini bacterial wilt",
+      "zucchini downy mildew",
+      "zucchini powdery mildew",
+      "zucchini yellow mosaic virus"
+    ],
+    "num_train": 290,
+    "num_val": 46,
+    "num_test": 86
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "mean_iou": 0.12102776020765305,
+  "per_class_iou": {
+    "Background": 0.837047278881073,
+    "wheat bacterial leaf streak (black chaff)": 0.0,
+    "wheat head scab": 0.0,
+    "wheat leaf rust": 0.0,
+    "wheat loose smut": 0.0,
+    "wheat powdery mildew": 0.0,
+    "wheat septoria blotch": 0.0,
+    "wheat stem rust": 0.0,
+    "wheat stripe rust": 0.25220251083374023
+  },
+  "total_samples": 357,
+  "model_path": "outputs/models/checkpoints/wheat_best.pth"
+}

@@ -1,0 +1,153 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/train/plum_bacterial_spot_Bing_0015.jpg,data/raw/annotations/train/plum_bacterial_spot_Bing_0015.png,70,plum bacterial spot,Plum,4371
+data/raw/images/train/plum_bacterial_spot_Bing_0019.jpg,data/raw/annotations/train/plum_bacterial_spot_Bing_0019.png,70,plum bacterial spot,Plum,4372
+data/raw/images/train/plum_bacterial_spot_Bing_0026.jpg,data/raw/annotations/train/plum_bacterial_spot_Bing_0026.png,70,plum bacterial spot,Plum,4373
+data/raw/images/train/plum_bacterial_spot_Bing_0035.jpg,data/raw/annotations/train/plum_bacterial_spot_Bing_0035.png,70,plum bacterial spot,Plum,4374
+data/raw/images/train/plum_bacterial_spot_Bing_0051.jpg,data/raw/annotations/train/plum_bacterial_spot_Bing_0051.png,70,plum bacterial spot,Plum,4375
+data/raw/images/train/plum_bacterial_spot_Bing_0067.jpg,data/raw/annotations/train/plum_bacterial_spot_Bing_0067.png,70,plum bacterial spot,Plum,4376
+data/raw/images/train/plum_bacterial_spot_Bing_0140.jpg,data/raw/annotations/train/plum_bacterial_spot_Bing_0140.png,70,plum bacterial spot,Plum,4377
+data/raw/images/train/plum_bacterial_spot_Bing_0246.jpg,data/raw/annotations/train/plum_bacterial_spot_Bing_0246.png,70,plum bacterial spot,Plum,4378
+data/raw/images/train/plum_bacterial_spot_Google_0087.jpg,data/raw/annotations/train/plum_bacterial_spot_Google_0087.png,70,plum bacterial spot,Plum,4379
+data/raw/images/train/plum_bacterial_spot_Google_0167.jpg,data/raw/annotations/train/plum_bacterial_spot_Google_0167.png,70,plum bacterial spot,Plum,4380
+data/raw/images/train/plum_bacterial_spot_Google_0319.jpg,data/raw/annotations/train/plum_bacterial_spot_Google_0319.png,70,plum bacterial spot,Plum,4381
+data/raw/images/train/plum_brown_rot_Bing_0002.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0002.png,71,plum brown rot,Plum,4382
+data/raw/images/train/plum_brown_rot_Bing_0003.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0003.png,71,plum brown rot,Plum,4383
+data/raw/images/train/plum_brown_rot_Bing_0006.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0006.png,71,plum brown rot,Plum,4384
+data/raw/images/train/plum_brown_rot_Bing_0007.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0007.png,71,plum brown rot,Plum,4385
+data/raw/images/train/plum_brown_rot_Bing_0008.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0008.png,71,plum brown rot,Plum,4386
+data/raw/images/train/plum_brown_rot_Bing_0009.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0009.png,71,plum brown rot,Plum,4387
+data/raw/images/train/plum_brown_rot_Bing_0013.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0013.png,71,plum brown rot,Plum,4388
+data/raw/images/train/plum_brown_rot_Bing_0016.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0016.png,71,plum brown rot,Plum,4389
+data/raw/images/train/plum_brown_rot_Bing_0020.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0020.png,71,plum brown rot,Plum,4390
+data/raw/images/train/plum_brown_rot_Bing_0024.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0024.png,71,plum brown rot,Plum,4391
+data/raw/images/train/plum_brown_rot_Bing_0026.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0026.png,71,plum brown rot,Plum,4392
+data/raw/images/train/plum_brown_rot_Bing_0031.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0031.png,71,plum brown rot,Plum,4393
+data/raw/images/train/plum_brown_rot_Bing_0032.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0032.png,71,plum brown rot,Plum,4394
+data/raw/images/train/plum_brown_rot_Bing_0038.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0038.png,71,plum brown rot,Plum,4395
+data/raw/images/train/plum_brown_rot_Bing_0039.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0039.png,71,plum brown rot,Plum,4396
+data/raw/images/train/plum_brown_rot_Bing_0042.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0042.png,71,plum brown rot,Plum,4397
+data/raw/images/train/plum_brown_rot_Bing_0045.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0045.png,71,plum brown rot,Plum,4398
+data/raw/images/train/plum_brown_rot_Bing_0047.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0047.png,71,plum brown rot,Plum,4399
+data/raw/images/train/plum_brown_rot_Bing_0049.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0049.png,71,plum brown rot,Plum,4400
+data/raw/images/train/plum_brown_rot_Bing_0053.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0053.png,71,plum brown rot,Plum,4401
+data/raw/images/train/plum_brown_rot_Bing_0057.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0057.png,71,plum brown rot,Plum,4402
+data/raw/images/train/plum_brown_rot_Bing_0059.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0059.png,71,plum brown rot,Plum,4403
+data/raw/images/train/plum_brown_rot_Bing_0060.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0060.png,71,plum brown rot,Plum,4404
+data/raw/images/train/plum_brown_rot_Bing_0061.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0061.png,71,plum brown rot,Plum,4405
+data/raw/images/train/plum_brown_rot_Bing_0063.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0063.png,71,plum brown rot,Plum,4406
+data/raw/images/train/plum_brown_rot_Bing_0064.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0064.png,71,plum brown rot,Plum,4407
+data/raw/images/train/plum_brown_rot_Bing_0070.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0070.png,71,plum brown rot,Plum,4408
+data/raw/images/train/plum_brown_rot_Bing_0072.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0072.png,71,plum brown rot,Plum,4409
+data/raw/images/train/plum_brown_rot_Bing_0073.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0073.png,71,plum brown rot,Plum,4410
+data/raw/images/train/plum_brown_rot_Bing_0074.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0074.png,71,plum brown rot,Plum,4411
+data/raw/images/train/plum_brown_rot_Bing_0080.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0080.png,71,plum brown rot,Plum,4412
+data/raw/images/train/plum_brown_rot_Bing_0081.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0081.png,71,plum brown rot,Plum,4413
+data/raw/images/train/plum_brown_rot_Bing_0086.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0086.png,71,plum brown rot,Plum,4414
+data/raw/images/train/plum_brown_rot_Bing_0087.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0087.png,71,plum brown rot,Plum,4415
+data/raw/images/train/plum_brown_rot_Bing_0092.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0092.png,71,plum brown rot,Plum,4416
+data/raw/images/train/plum_brown_rot_Bing_0106.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0106.png,71,plum brown rot,Plum,4417
+data/raw/images/train/plum_brown_rot_Bing_0107.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0107.png,71,plum brown rot,Plum,4418
+data/raw/images/train/plum_brown_rot_Bing_0125.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0125.png,71,plum brown rot,Plum,4419
+data/raw/images/train/plum_brown_rot_Bing_0130.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0130.png,71,plum brown rot,Plum,4420
+data/raw/images/train/plum_brown_rot_Bing_0132.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0132.png,71,plum brown rot,Plum,4421
+data/raw/images/train/plum_brown_rot_Bing_0149.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0149.png,71,plum brown rot,Plum,4422
+data/raw/images/train/plum_brown_rot_Bing_0150.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0150.png,71,plum brown rot,Plum,4423
+data/raw/images/train/plum_brown_rot_Bing_0165.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0165.png,71,plum brown rot,Plum,4424
+data/raw/images/train/plum_brown_rot_Bing_0183.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0183.png,71,plum brown rot,Plum,4425
+data/raw/images/train/plum_brown_rot_Bing_0196.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0196.png,71,plum brown rot,Plum,4426
+data/raw/images/train/plum_brown_rot_Bing_0212.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0212.png,71,plum brown rot,Plum,4427
+data/raw/images/train/plum_brown_rot_Bing_0249.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0249.png,71,plum brown rot,Plum,4428
+data/raw/images/train/plum_brown_rot_Bing_0295.jpg,data/raw/annotations/train/plum_brown_rot_Bing_0295.png,71,plum brown rot,Plum,4429
+data/raw/images/train/plum_brown_rot_Google_0013.jpg,data/raw/annotations/train/plum_brown_rot_Google_0013.png,71,plum brown rot,Plum,4430
+data/raw/images/train/plum_brown_rot_Google_0035.jpg,data/raw/annotations/train/plum_brown_rot_Google_0035.png,71,plum brown rot,Plum,4431
+data/raw/images/train/plum_brown_rot_Google_0050.jpg,data/raw/annotations/train/plum_brown_rot_Google_0050.png,71,plum brown rot,Plum,4432
+data/raw/images/train/plum_brown_rot_Google_0051.jpg,data/raw/annotations/train/plum_brown_rot_Google_0051.png,71,plum brown rot,Plum,4433
+data/raw/images/train/plum_brown_rot_Google_0077.jpg,data/raw/annotations/train/plum_brown_rot_Google_0077.png,71,plum brown rot,Plum,4434
+data/raw/images/train/plum_brown_rot_Google_0104.jpg,data/raw/annotations/train/plum_brown_rot_Google_0104.png,71,plum brown rot,Plum,4435
+data/raw/images/train/plum_brown_rot_Google_0108.jpg,data/raw/annotations/train/plum_brown_rot_Google_0108.png,71,plum brown rot,Plum,4436
+data/raw/images/train/plum_brown_rot_Google_0117.jpg,data/raw/annotations/train/plum_brown_rot_Google_0117.png,71,plum brown rot,Plum,4437
+data/raw/images/train/plum_pocket_disease_17.jpg,data/raw/annotations/train/plum_pocket_disease_17.png,72,plum pocket disease,Plum,4438
+data/raw/images/train/plum_pocket_disease_26.jpg,data/raw/annotations/train/plum_pocket_disease_26.png,72,plum pocket disease,Plum,4439
+data/raw/images/train/plum_pocket_disease_5.jpg,data/raw/annotations/train/plum_pocket_disease_5.png,72,plum pocket disease,Plum,4440
+data/raw/images/train/plum_pocket_disease_google_0000.jpg,data/raw/annotations/train/plum_pocket_disease_google_0000.png,72,plum pocket disease,Plum,4441
+data/raw/images/train/plum_pocket_disease_google_0001.jpg,data/raw/annotations/train/plum_pocket_disease_google_0001.png,72,plum pocket disease,Plum,4442
+data/raw/images/train/plum_pocket_disease_google_0002.jpg,data/raw/annotations/train/plum_pocket_disease_google_0002.png,72,plum pocket disease,Plum,4443
+data/raw/images/train/plum_pocket_disease_google_0003.jpg,data/raw/annotations/train/plum_pocket_disease_google_0003.png,72,plum pocket disease,Plum,4444
+data/raw/images/train/plum_pocket_disease_google_0004.jpg,data/raw/annotations/train/plum_pocket_disease_google_0004.png,72,plum pocket disease,Plum,4445
+data/raw/images/train/plum_pocket_disease_google_0005.jpg,data/raw/annotations/train/plum_pocket_disease_google_0005.png,72,plum pocket disease,Plum,4446
+data/raw/images/train/plum_pocket_disease_google_0008.jpg,data/raw/annotations/train/plum_pocket_disease_google_0008.png,72,plum pocket disease,Plum,4447
+data/raw/images/train/plum_pocket_disease_google_0011.jpg,data/raw/annotations/train/plum_pocket_disease_google_0011.png,72,plum pocket disease,Plum,4448
+data/raw/images/train/plum_pocket_disease_google_0015.jpg,data/raw/annotations/train/plum_pocket_disease_google_0015.png,72,plum pocket disease,Plum,4449
+data/raw/images/train/plum_pocket_disease_google_0021.jpg,data/raw/annotations/train/plum_pocket_disease_google_0021.png,72,plum pocket disease,Plum,4450
+data/raw/images/train/plum_pocket_disease_google_0022.jpg,data/raw/annotations/train/plum_pocket_disease_google_0022.png,72,plum pocket disease,Plum,4451
+data/raw/images/train/plum_pocket_disease_google_0023.jpg,data/raw/annotations/train/plum_pocket_disease_google_0023.png,72,plum pocket disease,Plum,4452
+data/raw/images/train/plum_pocket_disease_google_0024.jpg,data/raw/annotations/train/plum_pocket_disease_google_0024.png,72,plum pocket disease,Plum,4453
+data/raw/images/train/plum_pocket_disease_google_0027.jpg,data/raw/annotations/train/plum_pocket_disease_google_0027.png,72,plum pocket disease,Plum,4454
+data/raw/images/train/plum_pocket_disease_google_0031.jpg,data/raw/annotations/train/plum_pocket_disease_google_0031.png,72,plum pocket disease,Plum,4455
+data/raw/images/train/plum_pocket_disease_google_0033.jpg,data/raw/annotations/train/plum_pocket_disease_google_0033.png,72,plum pocket disease,Plum,4456
+data/raw/images/train/plum_pocket_disease_google_0034.jpg,data/raw/annotations/train/plum_pocket_disease_google_0034.png,72,plum pocket disease,Plum,4457
+data/raw/images/train/plum_pocket_disease_google_0035.jpg,data/raw/annotations/train/plum_pocket_disease_google_0035.png,72,plum pocket disease,Plum,4458
+data/raw/images/train/plum_pocket_disease_google_0039.jpg,data/raw/annotations/train/plum_pocket_disease_google_0039.png,72,plum pocket disease,Plum,4459
+data/raw/images/train/plum_pocket_disease_google_0040.jpg,data/raw/annotations/train/plum_pocket_disease_google_0040.png,72,plum pocket disease,Plum,4460
+data/raw/images/train/plum_pocket_disease_google_0043.jpg,data/raw/annotations/train/plum_pocket_disease_google_0043.png,72,plum pocket disease,Plum,4461
+data/raw/images/train/plum_pocket_disease_google_0048.jpg,data/raw/annotations/train/plum_pocket_disease_google_0048.png,72,plum pocket disease,Plum,4462
+data/raw/images/train/plum_pocket_disease_google_0056.jpg,data/raw/annotations/train/plum_pocket_disease_google_0056.png,72,plum pocket disease,Plum,4463
+data/raw/images/train/plum_pocket_disease_google_0059.jpg,data/raw/annotations/train/plum_pocket_disease_google_0059.png,72,plum pocket disease,Plum,4464
+data/raw/images/train/plum_pocket_disease_google_0060.jpg,data/raw/annotations/train/plum_pocket_disease_google_0060.png,72,plum pocket disease,Plum,4465
+data/raw/images/train/plum_pocket_disease_google_0064.jpg,data/raw/annotations/train/plum_pocket_disease_google_0064.png,72,plum pocket disease,Plum,4466
+data/raw/images/train/plum_pocket_disease_google_0066.jpg,data/raw/annotations/train/plum_pocket_disease_google_0066.png,72,plum pocket disease,Plum,4467
+data/raw/images/train/plum_pocket_disease_google_0071.jpg,data/raw/annotations/train/plum_pocket_disease_google_0071.png,72,plum pocket disease,Plum,4468
+data/raw/images/train/plum_pocket_disease_google_0094.jpg,data/raw/annotations/train/plum_pocket_disease_google_0094.png,72,plum pocket disease,Plum,4469
+data/raw/images/train/plum_pocket_disease_google_0098.jpg,data/raw/annotations/train/plum_pocket_disease_google_0098.png,72,plum pocket disease,Plum,4470
+data/raw/images/train/plum_pocket_disease_google_0099.jpg,data/raw/annotations/train/plum_pocket_disease_google_0099.png,72,plum pocket disease,Plum,4471
+data/raw/images/train/plum_pocket_disease_google_0101.jpg,data/raw/annotations/train/plum_pocket_disease_google_0101.png,72,plum pocket disease,Plum,4472
+data/raw/images/train/plum_pocket_disease_google_0104.jpg,data/raw/annotations/train/plum_pocket_disease_google_0104.png,72,plum pocket disease,Plum,4473
+data/raw/images/train/plum_pocket_disease_google_0115.jpg,data/raw/annotations/train/plum_pocket_disease_google_0115.png,72,plum pocket disease,Plum,4474
+data/raw/images/train/plum_pocket_disease_google_0131.jpg,data/raw/annotations/train/plum_pocket_disease_google_0131.png,72,plum pocket disease,Plum,4475
+data/raw/images/train/plum_pocket_disease_google_0143.jpg,data/raw/annotations/train/plum_pocket_disease_google_0143.png,72,plum pocket disease,Plum,4476
+data/raw/images/train/plum_pocket_disease_google_0161.jpg,data/raw/annotations/train/plum_pocket_disease_google_0161.png,72,plum pocket disease,Plum,4477
+data/raw/images/train/plum_pox_virus_Bing_0018.jpg,data/raw/annotations/train/plum_pox_virus_Bing_0018.png,73,plum pox virus,Plum,4478
+data/raw/images/train/plum_pox_virus_Bing_0023.jpg,data/raw/annotations/train/plum_pox_virus_Bing_0023.png,73,plum pox virus,Plum,4479
+data/raw/images/train/plum_pox_virus_Bing_0026.jpg,data/raw/annotations/train/plum_pox_virus_Bing_0026.png,73,plum pox virus,Plum,4480
+data/raw/images/train/plum_pox_virus_Bing_0037.jpg,data/raw/annotations/train/plum_pox_virus_Bing_0037.png,73,plum pox virus,Plum,4481
+data/raw/images/train/plum_pox_virus_Bing_0063.jpg,data/raw/annotations/train/plum_pox_virus_Bing_0063.png,73,plum pox virus,Plum,4482
+data/raw/images/train/plum_pox_virus_Bing_0074.jpg,data/raw/annotations/train/plum_pox_virus_Bing_0074.png,73,plum pox virus,Plum,4483
+data/raw/images/train/plum_pox_virus_Bing_0077.jpg,data/raw/annotations/train/plum_pox_virus_Bing_0077.png,73,plum pox virus,Plum,4484
+data/raw/images/train/plum_pox_virus_Bing_0078.jpg,data/raw/annotations/train/plum_pox_virus_Bing_0078.png,73,plum pox virus,Plum,4485
+data/raw/images/train/plum_pox_virus_Bing_0087.jpg,data/raw/annotations/train/plum_pox_virus_Bing_0087.png,73,plum pox virus,Plum,4486
+data/raw/images/train/plum_pox_virus_Bing_0096.jpg,data/raw/annotations/train/plum_pox_virus_Bing_0096.png,73,plum pox virus,Plum,4487
+data/raw/images/train/plum_pox_virus_Bing_0101.jpg,data/raw/annotations/train/plum_pox_virus_Bing_0101.png,73,plum pox virus,Plum,4488
+data/raw/images/train/plum_pox_virus_Bing_0104.jpg,data/raw/annotations/train/plum_pox_virus_Bing_0104.png,73,plum pox virus,Plum,4489
+data/raw/images/train/plum_pox_virus_Bing_0108.jpg,data/raw/annotations/train/plum_pox_virus_Bing_0108.png,73,plum pox virus,Plum,4490
+data/raw/images/train/plum_pox_virus_Bing_0110.jpg,data/raw/annotations/train/plum_pox_virus_Bing_0110.png,73,plum pox virus,Plum,4491
+data/raw/images/train/plum_pox_virus_Bing_0112.jpg,data/raw/annotations/train/plum_pox_virus_Bing_0112.png,73,plum pox virus,Plum,4492
+data/raw/images/train/plum_pox_virus_Bing_0139.jpg,data/raw/annotations/train/plum_pox_virus_Bing_0139.png,73,plum pox virus,Plum,4493
+data/raw/images/train/plum_pox_virus_Bing_0156.jpg,data/raw/annotations/train/plum_pox_virus_Bing_0156.png,73,plum pox virus,Plum,4494
+data/raw/images/train/plum_pox_virus_Bing_0157.jpg,data/raw/annotations/train/plum_pox_virus_Bing_0157.png,73,plum pox virus,Plum,4495
+data/raw/images/train/plum_pox_virus_Google_0065.jpg,data/raw/annotations/train/plum_pox_virus_Google_0065.png,73,plum pox virus,Plum,4496
+data/raw/images/train/plum_pox_virus_Google_0115.jpg,data/raw/annotations/train/plum_pox_virus_Google_0115.png,73,plum pox virus,Plum,4497
+data/raw/images/train/plum_pox_virus_Google_0117.jpg,data/raw/annotations/train/plum_pox_virus_Google_0117.png,73,plum pox virus,Plum,4498
+data/raw/images/train/plum_pox_virus_Google_0125.jpg,data/raw/annotations/train/plum_pox_virus_Google_0125.png,73,plum pox virus,Plum,4499
+data/raw/images/train/plum_rust_Bing_0001.jpg,data/raw/annotations/train/plum_rust_Bing_0001.png,74,plum rust,Plum,4500
+data/raw/images/train/plum_rust_Bing_0002.jpg,data/raw/annotations/train/plum_rust_Bing_0002.png,74,plum rust,Plum,4501
+data/raw/images/train/plum_rust_Bing_0003.jpg,data/raw/annotations/train/plum_rust_Bing_0003.png,74,plum rust,Plum,4502
+data/raw/images/train/plum_rust_Bing_0006.jpg,data/raw/annotations/train/plum_rust_Bing_0006.png,74,plum rust,Plum,4503
+data/raw/images/train/plum_rust_Bing_0008.jpg,data/raw/annotations/train/plum_rust_Bing_0008.png,74,plum rust,Plum,4504
+data/raw/images/train/plum_rust_Bing_0009.jpg,data/raw/annotations/train/plum_rust_Bing_0009.png,74,plum rust,Plum,4505
+data/raw/images/train/plum_rust_Bing_0011.jpg,data/raw/annotations/train/plum_rust_Bing_0011.png,74,plum rust,Plum,4506
+data/raw/images/train/plum_rust_Bing_0013.jpg,data/raw/annotations/train/plum_rust_Bing_0013.png,74,plum rust,Plum,4507
+data/raw/images/train/plum_rust_Bing_0014.jpg,data/raw/annotations/train/plum_rust_Bing_0014.png,74,plum rust,Plum,4508
+data/raw/images/train/plum_rust_Bing_0015.jpg,data/raw/annotations/train/plum_rust_Bing_0015.png,74,plum rust,Plum,4509
+data/raw/images/train/plum_rust_Bing_0016.jpg,data/raw/annotations/train/plum_rust_Bing_0016.png,74,plum rust,Plum,4510
+data/raw/images/train/plum_rust_Bing_0018.jpg,data/raw/annotations/train/plum_rust_Bing_0018.png,74,plum rust,Plum,4511
+data/raw/images/train/plum_rust_Bing_0020.jpg,data/raw/annotations/train/plum_rust_Bing_0020.png,74,plum rust,Plum,4512
+data/raw/images/train/plum_rust_Bing_0023.jpg,data/raw/annotations/train/plum_rust_Bing_0023.png,74,plum rust,Plum,4513
+data/raw/images/train/plum_rust_Bing_0027.jpg,data/raw/annotations/train/plum_rust_Bing_0027.png,74,plum rust,Plum,4514
+data/raw/images/train/plum_rust_Bing_0028.jpg,data/raw/annotations/train/plum_rust_Bing_0028.png,74,plum rust,Plum,4515
+data/raw/images/train/plum_rust_Bing_0035.jpg,data/raw/annotations/train/plum_rust_Bing_0035.png,74,plum rust,Plum,4516
+data/raw/images/train/plum_rust_Bing_0071.jpg,data/raw/annotations/train/plum_rust_Bing_0071.png,74,plum rust,Plum,4517
+data/raw/images/train/plum_rust_Bing_0110.jpg,data/raw/annotations/train/plum_rust_Bing_0110.png,74,plum rust,Plum,4518
+data/raw/images/train/plum_rust_Bing_0119.jpg,data/raw/annotations/train/plum_rust_Bing_0119.png,74,plum rust,Plum,4519
+data/raw/images/train/plum_rust_Bing_0231.jpg,data/raw/annotations/train/plum_rust_Bing_0231.png,74,plum rust,Plum,4520
+data/raw/images/train/plum_rust_Google_0043.jpg,data/raw/annotations/train/plum_rust_Google_0043.png,74,plum rust,Plum,4521
+data/raw/images/train/plum_rust_Google_0044.jpg,data/raw/annotations/train/plum_rust_Google_0044.png,74,plum rust,Plum,4522

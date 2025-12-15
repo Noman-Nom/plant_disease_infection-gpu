@@ -1,0 +1,64 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/val/banana_anthracnose_Baidu_0019.jpg,data/raw/annotations/val/banana_anthracnose_Baidu_0019.png,4,banana anthracnose,Banana,62
+data/raw/images/val/banana_anthracnose_Baidu_0021.jpg,data/raw/annotations/val/banana_anthracnose_Baidu_0021.png,4,banana anthracnose,Banana,63
+data/raw/images/val/banana_anthracnose_Baidu_0054.jpg,data/raw/annotations/val/banana_anthracnose_Baidu_0054.png,4,banana anthracnose,Banana,64
+data/raw/images/val/banana_anthracnose_Baidu_0115.jpg,data/raw/annotations/val/banana_anthracnose_Baidu_0115.png,4,banana anthracnose,Banana,65
+data/raw/images/val/banana_anthracnose_Bing_0000.jpg,data/raw/annotations/val/banana_anthracnose_Bing_0000.png,4,banana anthracnose,Banana,66
+data/raw/images/val/banana_anthracnose_Bing_0122.jpg,data/raw/annotations/val/banana_anthracnose_Bing_0122.png,4,banana anthracnose,Banana,67
+data/raw/images/val/banana_anthracnose_Bing_0187.jpg,data/raw/annotations/val/banana_anthracnose_Bing_0187.png,4,banana anthracnose,Banana,68
+data/raw/images/val/banana_anthracnose_Google_0113.jpg,data/raw/annotations/val/banana_anthracnose_Google_0113.png,4,banana anthracnose,Banana,69
+data/raw/images/val/banana_black_leaf_streak_Baidu_0002.jpg,data/raw/annotations/val/banana_black_leaf_streak_Baidu_0002.png,5,banana black leaf streak,Banana,70
+data/raw/images/val/banana_black_leaf_streak_Baidu_0085.jpg,data/raw/annotations/val/banana_black_leaf_streak_Baidu_0085.png,5,banana black leaf streak,Banana,71
+data/raw/images/val/banana_black_leaf_streak_Baidu_0204.jpg,data/raw/annotations/val/banana_black_leaf_streak_Baidu_0204.png,5,banana black leaf streak,Banana,72
+data/raw/images/val/banana_black_leaf_streak_Baidu_0256.jpg,data/raw/annotations/val/banana_black_leaf_streak_Baidu_0256.png,5,banana black leaf streak,Banana,73
+data/raw/images/val/banana_black_leaf_streak_Bing_0009.jpg,data/raw/annotations/val/banana_black_leaf_streak_Bing_0009.png,5,banana black leaf streak,Banana,74
+data/raw/images/val/banana_black_leaf_streak_Bing_0022.jpg,data/raw/annotations/val/banana_black_leaf_streak_Bing_0022.png,5,banana black leaf streak,Banana,75
+data/raw/images/val/banana_black_leaf_streak_Bing_0073.jpg,data/raw/annotations/val/banana_black_leaf_streak_Bing_0073.png,5,banana black leaf streak,Banana,76
+data/raw/images/val/banana_black_leaf_streak_Bing_0165.jpg,data/raw/annotations/val/banana_black_leaf_streak_Bing_0165.png,5,banana black leaf streak,Banana,77
+data/raw/images/val/banana_black_leaf_streak_Bing_0230.jpg,data/raw/annotations/val/banana_black_leaf_streak_Bing_0230.png,5,banana black leaf streak,Banana,78
+data/raw/images/val/banana_black_leaf_streak_banana black sigatoka (15).jpg,data/raw/annotations/val/banana_black_leaf_streak_banana black sigatoka (15).png,5,banana black leaf streak,Banana,79
+data/raw/images/val/banana_black_leaf_streak_banana black sigatoka (20).jpg,data/raw/annotations/val/banana_black_leaf_streak_banana black sigatoka (20).png,5,banana black leaf streak,Banana,80
+data/raw/images/val/banana_black_leaf_streak_banana black sigatoka (3).jpg,data/raw/annotations/val/banana_black_leaf_streak_banana black sigatoka (3).png,5,banana black leaf streak,Banana,81
+data/raw/images/val/banana_black_leaf_streak_banana black sigatoka (51).jpg,data/raw/annotations/val/banana_black_leaf_streak_banana black sigatoka (51).png,5,banana black leaf streak,Banana,82
+data/raw/images/val/banana_black_leaf_streak_banana black sigatoka (55).jpg,data/raw/annotations/val/banana_black_leaf_streak_banana black sigatoka (55).png,5,banana black leaf streak,Banana,83
+data/raw/images/val/banana_black_leaf_streak_banana black sigatoka (66).jpg,data/raw/annotations/val/banana_black_leaf_streak_banana black sigatoka (66).png,5,banana black leaf streak,Banana,84
+data/raw/images/val/banana_black_leaf_streak_banana black sigatoka (69).jpg,data/raw/annotations/val/banana_black_leaf_streak_banana black sigatoka (69).png,5,banana black leaf streak,Banana,85
+data/raw/images/val/banana_black_leaf_streak_banana black sigatoka (7).jpg,data/raw/annotations/val/banana_black_leaf_streak_banana black sigatoka (7).png,5,banana black leaf streak,Banana,86
+data/raw/images/val/banana_black_leaf_streak_banana black sigatoka (99).jpg,data/raw/annotations/val/banana_black_leaf_streak_banana black sigatoka (99).png,5,banana black leaf streak,Banana,87
+data/raw/images/val/banana_bunchy_top_Baidu_0003.jpg,data/raw/annotations/val/banana_bunchy_top_Baidu_0003.png,6,banana bunchy top,Banana,88
+data/raw/images/val/banana_bunchy_top_Baidu_0022.jpg,data/raw/annotations/val/banana_bunchy_top_Baidu_0022.png,6,banana bunchy top,Banana,89
+data/raw/images/val/banana_bunchy_top_Baidu_0046.jpg,data/raw/annotations/val/banana_bunchy_top_Baidu_0046.png,6,banana bunchy top,Banana,90
+data/raw/images/val/banana_bunchy_top_Baidu_0135.jpg,data/raw/annotations/val/banana_bunchy_top_Baidu_0135.png,6,banana bunchy top,Banana,91
+data/raw/images/val/banana_bunchy_top_Baidu_0152.jpg,data/raw/annotations/val/banana_bunchy_top_Baidu_0152.png,6,banana bunchy top,Banana,92
+data/raw/images/val/banana_bunchy_top_Bing_0019.jpg,data/raw/annotations/val/banana_bunchy_top_Bing_0019.png,6,banana bunchy top,Banana,93
+data/raw/images/val/banana_bunchy_top_Bing_0021.jpg,data/raw/annotations/val/banana_bunchy_top_Bing_0021.png,6,banana bunchy top,Banana,94
+data/raw/images/val/banana_bunchy_top_Bing_0052.jpg,data/raw/annotations/val/banana_bunchy_top_Bing_0052.png,6,banana bunchy top,Banana,95
+data/raw/images/val/banana_bunchy_top_Bing_0056.jpg,data/raw/annotations/val/banana_bunchy_top_Bing_0056.png,6,banana bunchy top,Banana,96
+data/raw/images/val/banana_bunchy_top_Bing_0122.jpg,data/raw/annotations/val/banana_bunchy_top_Bing_0122.png,6,banana bunchy top,Banana,97
+data/raw/images/val/banana_bunchy_top_Bing_0133.jpg,data/raw/annotations/val/banana_bunchy_top_Bing_0133.png,6,banana bunchy top,Banana,98
+data/raw/images/val/banana_bunchy_top_Bing_0216.jpg,data/raw/annotations/val/banana_bunchy_top_Bing_0216.png,6,banana bunchy top,Banana,99
+data/raw/images/val/banana_bunchy_top_Bing_0226.jpg,data/raw/annotations/val/banana_bunchy_top_Bing_0226.png,6,banana bunchy top,Banana,100
+data/raw/images/val/banana_bunchy_top_Bing_0242.jpg,data/raw/annotations/val/banana_bunchy_top_Bing_0242.png,6,banana bunchy top,Banana,101
+data/raw/images/val/banana_bunchy_top_Bing_0345.jpg,data/raw/annotations/val/banana_bunchy_top_Bing_0345.png,6,banana bunchy top,Banana,102
+data/raw/images/val/banana_bunchy_top_Google_0159.jpg,data/raw/annotations/val/banana_bunchy_top_Google_0159.png,6,banana bunchy top,Banana,103
+data/raw/images/val/banana_bunchy_top_Google_0295.jpg,data/raw/annotations/val/banana_bunchy_top_Google_0295.png,6,banana bunchy top,Banana,104
+data/raw/images/val/banana_cigar_end_rot_Bing_0012.jpg,data/raw/annotations/val/banana_cigar_end_rot_Bing_0012.png,7,banana cigar end rot,Banana,105
+data/raw/images/val/banana_cigar_end_rot_Bing_0073.jpg,data/raw/annotations/val/banana_cigar_end_rot_Bing_0073.png,7,banana cigar end rot,Banana,106
+data/raw/images/val/banana_cigar_end_rot_Bing_0182.jpg,data/raw/annotations/val/banana_cigar_end_rot_Bing_0182.png,7,banana cigar end rot,Banana,107
+data/raw/images/val/banana_cigar_end_rot_Google_0040.jpg,data/raw/annotations/val/banana_cigar_end_rot_Google_0040.png,7,banana cigar end rot,Banana,108
+data/raw/images/val/banana_cigar_end_rot_Google_0058.jpg,data/raw/annotations/val/banana_cigar_end_rot_Google_0058.png,7,banana cigar end rot,Banana,109
+data/raw/images/val/banana_cigar_end_rot_Google_0163.jpg,data/raw/annotations/val/banana_cigar_end_rot_Google_0163.png,7,banana cigar end rot,Banana,110
+data/raw/images/val/banana_cigar_end_rot_Google_0350.jpg,data/raw/annotations/val/banana_cigar_end_rot_Google_0350.png,7,banana cigar end rot,Banana,111
+data/raw/images/val/banana_cordana_leaf_spot_Bing_0031.jpg,data/raw/annotations/val/banana_cordana_leaf_spot_Bing_0031.png,8,banana cordana leaf spot,Banana,112
+data/raw/images/val/banana_cordana_leaf_spot_Bing_0054.jpg,data/raw/annotations/val/banana_cordana_leaf_spot_Bing_0054.png,8,banana cordana leaf spot,Banana,113
+data/raw/images/val/banana_cordana_leaf_spot_Bing_0059.jpg,data/raw/annotations/val/banana_cordana_leaf_spot_Bing_0059.png,8,banana cordana leaf spot,Banana,114
+data/raw/images/val/banana_cordana_leaf_spot_Bing_0097.jpg,data/raw/annotations/val/banana_cordana_leaf_spot_Bing_0097.png,8,banana cordana leaf spot,Banana,115
+data/raw/images/val/banana_cordana_leaf_spot_Google_0075.jpg,data/raw/annotations/val/banana_cordana_leaf_spot_Google_0075.png,8,banana cordana leaf spot,Banana,116
+data/raw/images/val/banana_cordana_leaf_spot_Google_0194.jpg,data/raw/annotations/val/banana_cordana_leaf_spot_Google_0194.png,8,banana cordana leaf spot,Banana,117
+data/raw/images/val/banana_panama_disease_10.jpg,data/raw/annotations/val/banana_panama_disease_10.png,9,banana panama disease,Banana,118
+data/raw/images/val/banana_panama_disease_109.jpg,data/raw/annotations/val/banana_panama_disease_109.png,9,banana panama disease,Banana,119
+data/raw/images/val/banana_panama_disease_131.jpg,data/raw/annotations/val/banana_panama_disease_131.png,9,banana panama disease,Banana,120
+data/raw/images/val/banana_panama_disease_89.jpg,data/raw/annotations/val/banana_panama_disease_89.png,9,banana panama disease,Banana,121
+data/raw/images/val/banana_panama_disease_google_0019.jpg,data/raw/annotations/val/banana_panama_disease_google_0019.png,9,banana panama disease,Banana,122
+data/raw/images/val/banana_panama_disease_google_0049.jpg,data/raw/annotations/val/banana_panama_disease_google_0049.png,9,banana panama disease,Banana,123
+data/raw/images/val/banana_panama_disease_google_0070.jpg,data/raw/annotations/val/banana_panama_disease_google_0070.png,9,banana panama disease,Banana,124

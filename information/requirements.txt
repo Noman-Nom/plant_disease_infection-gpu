@@ -1,0 +1,55 @@
+# PlantSegmentation Requirements
+# Python 3.10 | CUDA 11.8
+# Install with: pip install -r requirements.txt
+
+# Core PyTorch (install from index URL for CUDA support)
+# torch==2.1.0
+# torchvision==0.16.0
+# torchaudio==2.1.0
+# Install these separately:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+
+# PyTorch utilities
+pytorch-lightning==2.1.2
+
+# Segmentation models
+segmentation-models-pytorch==0.3.3
+
+# Scientific Computing
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+scikit-image>=0.21
+pandas>=2.0
+matplotlib>=3.7
+seaborn>=0.12
+
+# Image Processing
+Pillow>=9.5
+opencv-python>=4.8
+imageio>=2.31
+albumentations>=1.3
+
+# Data & Configuration
+PyYAML>=6.0
+tqdm>=4.66
+requests>=2.31
+python-dotenv>=1.0
+
+# Logging & Monitoring
+tensorboard>=2.14
+wandb>=0.15
+
+# Development Tools
+jupyter>=1.0
+jupyterlab>=3.6
+ipython>=8.14
+ipykernel>=6.25
+pytest>=7.4
+
+# Code Quality
+black>=23.7
+flake8>=6.0
+pylint>=2.17
+isort>=5.12
+

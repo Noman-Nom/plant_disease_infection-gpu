@@ -1,0 +1,19 @@
+
+====================================================================================================
+🌾 WHEAT DISEASE SEGMENTATION - INFERENCE
+====================================================================================================
+
+📂 Loading model from outputs/models/checkpoints/wheat_best.pth...
+✅ Model loaded successfully!
+   Device: cuda
+   Classes: 9
+
+📂 Loading test dataset...
+⚠️  Warning: 1 manifest rows reference missing files and will be skipped.
+   - Row 230 missing: image=data/raw/images/test/wheat_septoria_blotch_blotch (10).jpg mask=data/raw/annotations/test/wheat_septoria_blotch_blotch (10).png
+✅ Test dataset loaded: 357 samples
+
+====================================================================================================
+🧪 TESTING ON TEST SET
+====================================================================================================
+

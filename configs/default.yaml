@@ -1,0 +1,163 @@
+# Default Configuration for PlantSegmentation Project
+
+# Dataset Configuration
+data:
+  # Directory paths
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  cache_dir: "data/cache"
+  
+  # Data split ratios
+  train_split: 0.70
+  val_split: 0.15
+  test_split: 0.15
+  
+  # DataLoader settings
+  num_workers: 4
+  batch_size: 8
+  prefetch_factor: 2
+  
+  # Image settings
+  image_size: [512, 512]
+  normalize_mean: [0.485, 0.456, 0.406]
+  normalize_std: [0.229, 0.224, 0.225]
+
+
+# Model Configuration
+model:
+  # Architecture
+  backbone: "efficientnet-b0"
+  encoder_weights: "imagenet"
+  encoder_depth: 5
+  decoder_channels: [256, 128, 64, 32, 16]
+  
+  # Task configuration
+  num_disease_classes: 114
+  num_plant_classes: 35
+  
+  # Segmentation head
+  segmentation_head: "deeplabv3"
+  atrous_rates: [6, 12, 18]
+  
+  # Dropout and regularization
+  dropout: 0.5
+  activation: "relu"
+
+
+# Training Configuration
+training:
+  # Training parameters
+  epochs: 100
+  batch_size: 8
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  momentum: 0.9
+  
+  # Optimizer
+  optimizer: "adamw"  # adam, sgd, adamw
+  
+  # Learning rate scheduler
+  scheduler: "cosine"  # cosine, linear, exponential
+  warmup_epochs: 5
+  
+  # Loss weights
+  loss_weights:
+    classification: 0.7
+    segmentation: 0.3
+  
+  # Training settings
+  device: "cuda"  # cuda or cpu
+  mixed_precision: true
+  gradient_accumulation_steps: 1
+  max_grad_norm: 1.0
+  
+  # Checkpointing
+  save_interval: 5
+  eval_interval: 1
+  
+  # Logging
+  log_interval: 100
+  use_tensorboard: true
+  use_wandb: false
+
+
+# Data Augmentation
+augmentation:
+  # Geometric transforms
+  random_rotate: 10
+  random_flip: true
+  random_crop: true
+  crop_size: [512, 512]
+  
+  # Color transforms
+  random_brightness: 0.2
+  random_contrast: 0.2
+  random_saturation: 0.2
+  random_hue: 0.1
+  
+  # Elastic and grid transforms
+  elastic_transform: true
+  grid_distortion: false
+  
+  # Cutout and mixup
+  cutout: true
+  cutout_size: 32
+  mixup: true
+  mixup_alpha: 0.2
+
+
+# Evaluation Configuration
+evaluation:
+  # Metrics
+  metrics: ["accuracy", "f1", "iou", "dice"]
+  
+  # Thresholds
+  iou_threshold: 0.5
+  confidence_threshold: 0.5
+  
+  # Evaluation interval
+  eval_interval: 1
+
+
+# Inference Configuration
+inference:
+  # Model checkpoint
+  checkpoint: "outputs/models/best_model.pth"
+  
+  # Inference settings
+  batch_size: 16
+  device: "cuda"
+  
+  # Post-processing
+  confidence_threshold: 0.5
+  nms_threshold: 0.5
+  
+  # Output settings
+  save_visualizations: true
+  save_predictions: true
+
+
+# Experiment Configuration
+experiment:
+  name: "plantseg_v1"
+  description: "Multi-task learning: disease classification + lesion segmentation"
+  seed: 42
+  
+  # Reproducibility
+  deterministic: true
+  benchmark: false
+
+
+# Logging and Monitoring
+logging:
+  level: "INFO"
+  log_file: "outputs/logs/training.log"
+  
+  # TensorBoard
+  tensorboard_dir: "outputs/logs/tensorboard"
+  
+  # Weights & Biases
+  wandb:
+    enabled: false
+    project: "plant-segmentation"
+    entity: null

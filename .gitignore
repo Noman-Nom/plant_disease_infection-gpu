@@ -1,0 +1,319 @@
+# ============================================================================
+# PYTHON & ENVIRONMENT
+# ============================================================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# C extensions
+*.c
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+conda-env/
+.env.local
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# ============================================================================
+# IDE & EDITOR
+# ============================================================================
+
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.editorconfig
+*.code-workspace
+
+# Backup files
+*.backup
+*.bak
+*.swp
+*.swo
+*~
+.~*
+
+# ============================================================================
+# DATA FILES & FOLDERS (DO NOT PUSH DATASET)
+# ============================================================================
+
+# Raw data (IMPORTANT: These are large files)
+data/raw/images/
+data/raw/annotations/
+data/raw/*.png
+data/raw/*.jpg
+data/raw/*.jpeg
+data/raw/*.json
+data/raw/*.csv
+
+# Processed data
+data/processed/
+data/cache/
+data/*.pkl
+data/*.pickle
+
+# All image files (be explicit)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+
+# ============================================================================
+# MODELS & CHECKPOINTS (DO NOT PUSH)
+# ============================================================================
+
+# Model files
+models_v2/checkpoints/
+models_v2/logs/
+models_v2/visualizations/
+models_v2/results/
+outputs/models/
+
+# Weight files
+*.pth
+*.pt
+*.onnx
+*.h5
+*.joblib
+*.pkl
+
+# ============================================================================
+# OUTPUT & RESULT DIRECTORIES (DO NOT PUSH)
+# ============================================================================
+
+outputs/
+outputs/logs/
+outputs/predictions/
+outputs/visualizations/
+outputs/manifests/
+outputs/metrics/
+
+# Predictions
+predictions/
+results/
+experiments/
+
+# Inference outputs
+inference_outputs/
+validation_outputs/
+
+# ============================================================================
+# LARGE ARCHIVE FILES
+# ============================================================================
+
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+*.iso
+*.dmg
+
+# ============================================================================
+# JUPYTER NOTEBOOKS (Optional: comment if you want to track)
+# ============================================================================
+
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# Uncomment next line if you don't want to track notebooks
+# *.ipynb
+
+# ============================================================================
+# OS SPECIFIC FILES
+# ============================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+.directory
+
+# ============================================================================
+# LOGGING & TEMPORARY FILES
+# ============================================================================
+
+*.log
+logs/
+*.log.*
+temp/
+tmp/
+.temp/
+cache/
+.cache/
+
+# Temporary files
+*.tmp
+*.temp
+*.bkp
+
+# ============================================================================
+# DOCUMENTATION BUILD
+# ============================================================================
+
+docs/_build/
+docs/.build/
+site/
+_build/
+
+# ============================================================================
+# BUILD & DISTRIBUTION
+# ============================================================================
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ============================================================================
+# IDE SPECIFIC
+# ============================================================================
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VSCode
+.vscode/settings.json
+.vscode/extensions.json
+
+# Spyder
+.spyderproject
+.spyproject
+
+# Rope
+.ropeproject
+
+# PyBuilder
+target/
+
+# ============================================================================
+# TESTING & COVERAGE
+# ============================================================================
+
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# ============================================================================
+# MACHINE LEARNING SPECIFIC
+# ============================================================================
+
+# Weights & Biases
+wandb/
+.wandb/
+
+# Hydra
+.hydra/
+multirun/
+
+# Lightning
+lightning_logs/
+
+# MLflow
+mlruns/
+.mlruns/
+
+# DVC
+.dvc/
+
+# ============================================================================
+# CREDENTIALS & SECRETS
+# ============================================================================
+
+.env
+.env.local
+.env.*.local
+secrets.json
+credentials.json
+api_key.txt
+config.local.yaml
+
+# ============================================================================
+# AWS & CLOUD
+# ============================================================================
+
+.aws/
+.gcloud/
+
+# ============================================================================
+# KEEP DIRECTORY STRUCTURE WITH EMPTY FOLDERS
+# ============================================================================
+
+# Allow tracking of empty directories via .gitkeep files
+!.gitkeep
+!*/

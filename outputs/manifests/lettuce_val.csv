@@ -1,0 +1,15 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/val/lettuce_downy_mildew_15.jpg,data/raw/annotations/val/lettuce_downy_mildew_15.png,62,lettuce downy mildew,Lettuce,617
+data/raw/images/val/lettuce_downy_mildew_175.jpg,data/raw/annotations/val/lettuce_downy_mildew_175.png,62,lettuce downy mildew,Lettuce,618
+data/raw/images/val/lettuce_downy_mildew_65.jpg,data/raw/annotations/val/lettuce_downy_mildew_65.png,62,lettuce downy mildew,Lettuce,619
+data/raw/images/val/lettuce_downy_mildew_7.jpg,data/raw/annotations/val/lettuce_downy_mildew_7.png,62,lettuce downy mildew,Lettuce,620
+data/raw/images/val/lettuce_downy_mildew_google_0004.jpg,data/raw/annotations/val/lettuce_downy_mildew_google_0004.png,62,lettuce downy mildew,Lettuce,621
+data/raw/images/val/lettuce_downy_mildew_google_0053.jpg,data/raw/annotations/val/lettuce_downy_mildew_google_0053.png,62,lettuce downy mildew,Lettuce,622
+data/raw/images/val/lettuce_downy_mildew_google_0058.jpg,data/raw/annotations/val/lettuce_downy_mildew_google_0058.png,62,lettuce downy mildew,Lettuce,623
+data/raw/images/val/lettuce_downy_mildew_google_0075.jpg,data/raw/annotations/val/lettuce_downy_mildew_google_0075.png,62,lettuce downy mildew,Lettuce,624
+data/raw/images/val/lettuce_downy_mildew_google_0095.jpg,data/raw/annotations/val/lettuce_downy_mildew_google_0095.png,62,lettuce downy mildew,Lettuce,625
+data/raw/images/val/lettuce_mosaic_virus_1.jpg,data/raw/annotations/val/lettuce_mosaic_virus_1.png,63,lettuce mosaic virus,Lettuce,626
+data/raw/images/val/lettuce_mosaic_virus_7.jpg,data/raw/annotations/val/lettuce_mosaic_virus_7.png,63,lettuce mosaic virus,Lettuce,627
+data/raw/images/val/lettuce_mosaic_virus_google_0008.jpg,data/raw/annotations/val/lettuce_mosaic_virus_google_0008.png,63,lettuce mosaic virus,Lettuce,628
+data/raw/images/val/lettuce_mosaic_virus_google_0015.jpg,data/raw/annotations/val/lettuce_mosaic_virus_google_0015.png,63,lettuce mosaic virus,Lettuce,629
+data/raw/images/val/lettuce_mosaic_virus_google_0170.jpg,data/raw/annotations/val/lettuce_mosaic_virus_google_0170.png,63,lettuce mosaic virus,Lettuce,630

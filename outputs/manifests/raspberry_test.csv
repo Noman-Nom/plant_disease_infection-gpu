@@ -1,0 +1,26 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/test/raspberry_fire_blight_Bing_0005.jpg,data/raw/annotations/test/raspberry_fire_blight_Bing_0005.png,77,raspberry fire blight,Raspberry,1361
+data/raw/images/test/raspberry_fire_blight_Bing_0013.jpg,data/raw/annotations/test/raspberry_fire_blight_Bing_0013.png,77,raspberry fire blight,Raspberry,1362
+data/raw/images/test/raspberry_fire_blight_Bing_0018.jpg,data/raw/annotations/test/raspberry_fire_blight_Bing_0018.png,77,raspberry fire blight,Raspberry,1363
+data/raw/images/test/raspberry_fire_blight_Bing_0041.jpg,data/raw/annotations/test/raspberry_fire_blight_Bing_0041.png,77,raspberry fire blight,Raspberry,1364
+data/raw/images/test/raspberry_fire_blight_Bing_0190.jpg,data/raw/annotations/test/raspberry_fire_blight_Bing_0190.png,77,raspberry fire blight,Raspberry,1365
+data/raw/images/test/raspberry_fire_blight_Google_0005.jpg,data/raw/annotations/test/raspberry_fire_blight_Google_0005.png,77,raspberry fire blight,Raspberry,1366
+data/raw/images/test/raspberry_fire_blight_Google_0221.jpg,data/raw/annotations/test/raspberry_fire_blight_Google_0221.png,77,raspberry fire blight,Raspberry,1367
+data/raw/images/test/raspberry_gray_mold_Bing_0000.jpg,data/raw/annotations/test/raspberry_gray_mold_Bing_0000.png,78,raspberry gray mold,Raspberry,1368
+data/raw/images/test/raspberry_gray_mold_Bing_0001.jpg,data/raw/annotations/test/raspberry_gray_mold_Bing_0001.png,78,raspberry gray mold,Raspberry,1369
+data/raw/images/test/raspberry_gray_mold_Bing_0020.jpg,data/raw/annotations/test/raspberry_gray_mold_Bing_0020.png,78,raspberry gray mold,Raspberry,1370
+data/raw/images/test/raspberry_gray_mold_Bing_0039.jpg,data/raw/annotations/test/raspberry_gray_mold_Bing_0039.png,78,raspberry gray mold,Raspberry,1371
+data/raw/images/test/raspberry_gray_mold_Bing_0075.jpg,data/raw/annotations/test/raspberry_gray_mold_Bing_0075.png,78,raspberry gray mold,Raspberry,1372
+data/raw/images/test/raspberry_gray_mold_Bing_0089.jpg,data/raw/annotations/test/raspberry_gray_mold_Bing_0089.png,78,raspberry gray mold,Raspberry,1373
+data/raw/images/test/raspberry_gray_mold_Google_0005.jpg,data/raw/annotations/test/raspberry_gray_mold_Google_0005.png,78,raspberry gray mold,Raspberry,1374
+data/raw/images/test/raspberry_gray_mold_Google_0078.jpg,data/raw/annotations/test/raspberry_gray_mold_Google_0078.png,78,raspberry gray mold,Raspberry,1375
+data/raw/images/test/raspberry_leaf_spot_Bing_0073.jpg,data/raw/annotations/test/raspberry_leaf_spot_Bing_0073.png,79,raspberry leaf spot,Raspberry,1376
+data/raw/images/test/raspberry_leaf_spot_Bing_0112.jpg,data/raw/annotations/test/raspberry_leaf_spot_Bing_0112.png,79,raspberry leaf spot,Raspberry,1377
+data/raw/images/test/raspberry_leaf_spot_Google_0115.jpg,data/raw/annotations/test/raspberry_leaf_spot_Google_0115.png,79,raspberry leaf spot,Raspberry,1378
+data/raw/images/test/raspberry_yellow_rust_Bing_0006.jpg,data/raw/annotations/test/raspberry_yellow_rust_Bing_0006.png,80,raspberry yellow rust,Raspberry,1379
+data/raw/images/test/raspberry_yellow_rust_Bing_0007.jpg,data/raw/annotations/test/raspberry_yellow_rust_Bing_0007.png,80,raspberry yellow rust,Raspberry,1380
+data/raw/images/test/raspberry_yellow_rust_Bing_0010.jpg,data/raw/annotations/test/raspberry_yellow_rust_Bing_0010.png,80,raspberry yellow rust,Raspberry,1381
+data/raw/images/test/raspberry_yellow_rust_Bing_0018.jpg,data/raw/annotations/test/raspberry_yellow_rust_Bing_0018.png,80,raspberry yellow rust,Raspberry,1382
+data/raw/images/test/raspberry_yellow_rust_Bing_0101.jpg,data/raw/annotations/test/raspberry_yellow_rust_Bing_0101.png,80,raspberry yellow rust,Raspberry,1383
+data/raw/images/test/raspberry_yellow_rust_Bing_0175.jpg,data/raw/annotations/test/raspberry_yellow_rust_Bing_0175.png,80,raspberry yellow rust,Raspberry,1384
+data/raw/images/test/raspberry_yellow_rust_Bing_0183.jpg,data/raw/annotations/test/raspberry_yellow_rust_Bing_0183.png,80,raspberry yellow rust,Raspberry,1385

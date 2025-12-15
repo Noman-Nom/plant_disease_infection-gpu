@@ -1,0 +1,394 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/train/apple_black_rot_1.jpg,data/raw/annotations/train/apple_black_rot_1.png,0,apple black rot,Apple,1
+data/raw/images/train/apple_black_rot_11.jpg,data/raw/annotations/train/apple_black_rot_11.png,0,apple black rot,Apple,2
+data/raw/images/train/apple_black_rot_12.jpg,data/raw/annotations/train/apple_black_rot_12.png,0,apple black rot,Apple,3
+data/raw/images/train/apple_black_rot_15.jpg,data/raw/annotations/train/apple_black_rot_15.png,0,apple black rot,Apple,4
+data/raw/images/train/apple_black_rot_156.jpg,data/raw/annotations/train/apple_black_rot_156.png,0,apple black rot,Apple,5
+data/raw/images/train/apple_black_rot_187.jpg,data/raw/annotations/train/apple_black_rot_187.png,0,apple black rot,Apple,6
+data/raw/images/train/apple_black_rot_3.jpg,data/raw/annotations/train/apple_black_rot_3.png,0,apple black rot,Apple,7
+data/raw/images/train/apple_black_rot_34.jpg,data/raw/annotations/train/apple_black_rot_34.png,0,apple black rot,Apple,8
+data/raw/images/train/apple_black_rot_38.jpg,data/raw/annotations/train/apple_black_rot_38.png,0,apple black rot,Apple,9
+data/raw/images/train/apple_black_rot_4.jpg,data/raw/annotations/train/apple_black_rot_4.png,0,apple black rot,Apple,10
+data/raw/images/train/apple_black_rot_44.jpg,data/raw/annotations/train/apple_black_rot_44.png,0,apple black rot,Apple,11
+data/raw/images/train/apple_black_rot_5.jpg,data/raw/annotations/train/apple_black_rot_5.png,0,apple black rot,Apple,12
+data/raw/images/train/apple_black_rot_53.jpg,data/raw/annotations/train/apple_black_rot_53.png,0,apple black rot,Apple,13
+data/raw/images/train/apple_black_rot_6.jpg,data/raw/annotations/train/apple_black_rot_6.png,0,apple black rot,Apple,14
+data/raw/images/train/apple_black_rot_61.jpg,data/raw/annotations/train/apple_black_rot_61.png,0,apple black rot,Apple,15
+data/raw/images/train/apple_black_rot_69.jpg,data/raw/annotations/train/apple_black_rot_69.png,0,apple black rot,Apple,16
+data/raw/images/train/apple_black_rot_74.jpg,data/raw/annotations/train/apple_black_rot_74.png,0,apple black rot,Apple,17
+data/raw/images/train/apple_black_rot_8.jpg,data/raw/annotations/train/apple_black_rot_8.png,0,apple black rot,Apple,18
+data/raw/images/train/apple_black_rot_80.jpg,data/raw/annotations/train/apple_black_rot_80.png,0,apple black rot,Apple,19
+data/raw/images/train/apple_black_rot_9.jpg,data/raw/annotations/train/apple_black_rot_9.png,0,apple black rot,Apple,20
+data/raw/images/train/apple_black_rot_google_0000.jpg,data/raw/annotations/train/apple_black_rot_google_0000.png,0,apple black rot,Apple,21
+data/raw/images/train/apple_black_rot_google_0002.jpg,data/raw/annotations/train/apple_black_rot_google_0002.png,0,apple black rot,Apple,22
+data/raw/images/train/apple_black_rot_google_0003.jpg,data/raw/annotations/train/apple_black_rot_google_0003.png,0,apple black rot,Apple,23
+data/raw/images/train/apple_black_rot_google_0022.jpg,data/raw/annotations/train/apple_black_rot_google_0022.png,0,apple black rot,Apple,24
+data/raw/images/train/apple_black_rot_google_0024.jpg,data/raw/annotations/train/apple_black_rot_google_0024.png,0,apple black rot,Apple,25
+data/raw/images/train/apple_black_rot_google_0026.jpg,data/raw/annotations/train/apple_black_rot_google_0026.png,0,apple black rot,Apple,26
+data/raw/images/train/apple_black_rot_google_0028.jpg,data/raw/annotations/train/apple_black_rot_google_0028.png,0,apple black rot,Apple,27
+data/raw/images/train/apple_black_rot_google_0033.jpg,data/raw/annotations/train/apple_black_rot_google_0033.png,0,apple black rot,Apple,28
+data/raw/images/train/apple_black_rot_google_0045.jpg,data/raw/annotations/train/apple_black_rot_google_0045.png,0,apple black rot,Apple,29
+data/raw/images/train/apple_black_rot_google_0048.jpg,data/raw/annotations/train/apple_black_rot_google_0048.png,0,apple black rot,Apple,30
+data/raw/images/train/apple_black_rot_google_0050.jpg,data/raw/annotations/train/apple_black_rot_google_0050.png,0,apple black rot,Apple,31
+data/raw/images/train/apple_black_rot_google_0051.jpg,data/raw/annotations/train/apple_black_rot_google_0051.png,0,apple black rot,Apple,32
+data/raw/images/train/apple_black_rot_google_0055.jpg,data/raw/annotations/train/apple_black_rot_google_0055.png,0,apple black rot,Apple,33
+data/raw/images/train/apple_black_rot_google_0062.jpg,data/raw/annotations/train/apple_black_rot_google_0062.png,0,apple black rot,Apple,34
+data/raw/images/train/apple_black_rot_google_0063.jpg,data/raw/annotations/train/apple_black_rot_google_0063.png,0,apple black rot,Apple,35
+data/raw/images/train/apple_black_rot_google_0064.jpg,data/raw/annotations/train/apple_black_rot_google_0064.png,0,apple black rot,Apple,36
+data/raw/images/train/apple_black_rot_google_0072.jpg,data/raw/annotations/train/apple_black_rot_google_0072.png,0,apple black rot,Apple,37
+data/raw/images/train/apple_black_rot_google_0073.jpg,data/raw/annotations/train/apple_black_rot_google_0073.png,0,apple black rot,Apple,38
+data/raw/images/train/apple_black_rot_google_0074.jpg,data/raw/annotations/train/apple_black_rot_google_0074.png,0,apple black rot,Apple,39
+data/raw/images/train/apple_black_rot_google_0078.jpg,data/raw/annotations/train/apple_black_rot_google_0078.png,0,apple black rot,Apple,40
+data/raw/images/train/apple_black_rot_google_0080.jpg,data/raw/annotations/train/apple_black_rot_google_0080.png,0,apple black rot,Apple,41
+data/raw/images/train/apple_black_rot_google_0082.jpg,data/raw/annotations/train/apple_black_rot_google_0082.png,0,apple black rot,Apple,42
+data/raw/images/train/apple_black_rot_google_0085.jpg,data/raw/annotations/train/apple_black_rot_google_0085.png,0,apple black rot,Apple,43
+data/raw/images/train/apple_black_rot_google_0093.jpg,data/raw/annotations/train/apple_black_rot_google_0093.png,0,apple black rot,Apple,44
+data/raw/images/train/apple_black_rot_google_0101.jpg,data/raw/annotations/train/apple_black_rot_google_0101.png,0,apple black rot,Apple,45
+data/raw/images/train/apple_black_rot_google_0112.jpg,data/raw/annotations/train/apple_black_rot_google_0112.png,0,apple black rot,Apple,46
+data/raw/images/train/apple_black_rot_google_0131.jpg,data/raw/annotations/train/apple_black_rot_google_0131.png,0,apple black rot,Apple,47
+data/raw/images/train/apple_black_rot_google_0133.jpg,data/raw/annotations/train/apple_black_rot_google_0133.png,0,apple black rot,Apple,48
+data/raw/images/train/apple_black_rot_google_0136.jpg,data/raw/annotations/train/apple_black_rot_google_0136.png,0,apple black rot,Apple,49
+data/raw/images/train/apple_black_rot_google_0137.jpg,data/raw/annotations/train/apple_black_rot_google_0137.png,0,apple black rot,Apple,50
+data/raw/images/train/apple_black_rot_google_0154.jpg,data/raw/annotations/train/apple_black_rot_google_0154.png,0,apple black rot,Apple,51
+data/raw/images/train/apple_black_rot_google_0155.jpg,data/raw/annotations/train/apple_black_rot_google_0155.png,0,apple black rot,Apple,52
+data/raw/images/train/apple_black_rot_google_0157.jpg,data/raw/annotations/train/apple_black_rot_google_0157.png,0,apple black rot,Apple,53
+data/raw/images/train/apple_black_rot_google_0166.jpg,data/raw/annotations/train/apple_black_rot_google_0166.png,0,apple black rot,Apple,54
+data/raw/images/train/apple_black_rot_google_0174.jpg,data/raw/annotations/train/apple_black_rot_google_0174.png,0,apple black rot,Apple,55
+data/raw/images/train/apple_black_rot_google_0190.jpg,data/raw/annotations/train/apple_black_rot_google_0190.png,0,apple black rot,Apple,56
+data/raw/images/train/apple_black_rot_google_0221.jpg,data/raw/annotations/train/apple_black_rot_google_0221.png,0,apple black rot,Apple,57
+data/raw/images/train/apple_mosaic_virus_10.jpg,data/raw/annotations/train/apple_mosaic_virus_10.png,1,apple mosaic virus,Apple,58
+data/raw/images/train/apple_mosaic_virus_101.jpg,data/raw/annotations/train/apple_mosaic_virus_101.png,1,apple mosaic virus,Apple,59
+data/raw/images/train/apple_mosaic_virus_11.jpg,data/raw/annotations/train/apple_mosaic_virus_11.png,1,apple mosaic virus,Apple,60
+data/raw/images/train/apple_mosaic_virus_12.jpg,data/raw/annotations/train/apple_mosaic_virus_12.png,1,apple mosaic virus,Apple,61
+data/raw/images/train/apple_mosaic_virus_13.jpg,data/raw/annotations/train/apple_mosaic_virus_13.png,1,apple mosaic virus,Apple,62
+data/raw/images/train/apple_mosaic_virus_17.jpg,data/raw/annotations/train/apple_mosaic_virus_17.png,1,apple mosaic virus,Apple,63
+data/raw/images/train/apple_mosaic_virus_20.jpg,data/raw/annotations/train/apple_mosaic_virus_20.png,1,apple mosaic virus,Apple,64
+data/raw/images/train/apple_mosaic_virus_21.jpg,data/raw/annotations/train/apple_mosaic_virus_21.png,1,apple mosaic virus,Apple,65
+data/raw/images/train/apple_mosaic_virus_22.jpg,data/raw/annotations/train/apple_mosaic_virus_22.png,1,apple mosaic virus,Apple,66
+data/raw/images/train/apple_mosaic_virus_25.jpg,data/raw/annotations/train/apple_mosaic_virus_25.png,1,apple mosaic virus,Apple,67
+data/raw/images/train/apple_mosaic_virus_29.jpg,data/raw/annotations/train/apple_mosaic_virus_29.png,1,apple mosaic virus,Apple,68
+data/raw/images/train/apple_mosaic_virus_35.jpg,data/raw/annotations/train/apple_mosaic_virus_35.png,1,apple mosaic virus,Apple,69
+data/raw/images/train/apple_mosaic_virus_37.jpg,data/raw/annotations/train/apple_mosaic_virus_37.png,1,apple mosaic virus,Apple,70
+data/raw/images/train/apple_mosaic_virus_38.jpg,data/raw/annotations/train/apple_mosaic_virus_38.png,1,apple mosaic virus,Apple,71
+data/raw/images/train/apple_mosaic_virus_39.jpg,data/raw/annotations/train/apple_mosaic_virus_39.png,1,apple mosaic virus,Apple,72
+data/raw/images/train/apple_mosaic_virus_4.jpg,data/raw/annotations/train/apple_mosaic_virus_4.png,1,apple mosaic virus,Apple,73
+data/raw/images/train/apple_mosaic_virus_40.jpg,data/raw/annotations/train/apple_mosaic_virus_40.png,1,apple mosaic virus,Apple,74
+data/raw/images/train/apple_mosaic_virus_44.jpg,data/raw/annotations/train/apple_mosaic_virus_44.png,1,apple mosaic virus,Apple,75
+data/raw/images/train/apple_mosaic_virus_46.jpg,data/raw/annotations/train/apple_mosaic_virus_46.png,1,apple mosaic virus,Apple,76
+data/raw/images/train/apple_mosaic_virus_47.jpg,data/raw/annotations/train/apple_mosaic_virus_47.png,1,apple mosaic virus,Apple,77
+data/raw/images/train/apple_mosaic_virus_48.jpg,data/raw/annotations/train/apple_mosaic_virus_48.png,1,apple mosaic virus,Apple,78
+data/raw/images/train/apple_mosaic_virus_49.jpg,data/raw/annotations/train/apple_mosaic_virus_49.png,1,apple mosaic virus,Apple,79
+data/raw/images/train/apple_mosaic_virus_56.jpg,data/raw/annotations/train/apple_mosaic_virus_56.png,1,apple mosaic virus,Apple,80
+data/raw/images/train/apple_mosaic_virus_6.jpg,data/raw/annotations/train/apple_mosaic_virus_6.png,1,apple mosaic virus,Apple,81
+data/raw/images/train/apple_mosaic_virus_63.jpg,data/raw/annotations/train/apple_mosaic_virus_63.png,1,apple mosaic virus,Apple,82
+data/raw/images/train/apple_mosaic_virus_65.jpg,data/raw/annotations/train/apple_mosaic_virus_65.png,1,apple mosaic virus,Apple,83
+data/raw/images/train/apple_mosaic_virus_68.jpg,data/raw/annotations/train/apple_mosaic_virus_68.png,1,apple mosaic virus,Apple,84
+data/raw/images/train/apple_mosaic_virus_7.jpg,data/raw/annotations/train/apple_mosaic_virus_7.png,1,apple mosaic virus,Apple,85
+data/raw/images/train/apple_mosaic_virus_74.jpg,data/raw/annotations/train/apple_mosaic_virus_74.png,1,apple mosaic virus,Apple,86
+data/raw/images/train/apple_mosaic_virus_8.jpg,data/raw/annotations/train/apple_mosaic_virus_8.png,1,apple mosaic virus,Apple,87
+data/raw/images/train/apple_mosaic_virus_9.jpg,data/raw/annotations/train/apple_mosaic_virus_9.png,1,apple mosaic virus,Apple,88
+data/raw/images/train/apple_mosaic_virus_google_0001.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0001.png,1,apple mosaic virus,Apple,89
+data/raw/images/train/apple_mosaic_virus_google_0002.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0002.png,1,apple mosaic virus,Apple,90
+data/raw/images/train/apple_mosaic_virus_google_0003.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0003.png,1,apple mosaic virus,Apple,91
+data/raw/images/train/apple_mosaic_virus_google_0005.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0005.png,1,apple mosaic virus,Apple,92
+data/raw/images/train/apple_mosaic_virus_google_0008.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0008.png,1,apple mosaic virus,Apple,93
+data/raw/images/train/apple_mosaic_virus_google_0009.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0009.png,1,apple mosaic virus,Apple,94
+data/raw/images/train/apple_mosaic_virus_google_0011.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0011.png,1,apple mosaic virus,Apple,95
+data/raw/images/train/apple_mosaic_virus_google_0013.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0013.png,1,apple mosaic virus,Apple,96
+data/raw/images/train/apple_mosaic_virus_google_0015.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0015.png,1,apple mosaic virus,Apple,97
+data/raw/images/train/apple_mosaic_virus_google_0016.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0016.png,1,apple mosaic virus,Apple,98
+data/raw/images/train/apple_mosaic_virus_google_0017.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0017.png,1,apple mosaic virus,Apple,99
+data/raw/images/train/apple_mosaic_virus_google_0018.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0018.png,1,apple mosaic virus,Apple,100
+data/raw/images/train/apple_mosaic_virus_google_0019.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0019.png,1,apple mosaic virus,Apple,101
+data/raw/images/train/apple_mosaic_virus_google_0022.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0022.png,1,apple mosaic virus,Apple,102
+data/raw/images/train/apple_mosaic_virus_google_0026.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0026.png,1,apple mosaic virus,Apple,103
+data/raw/images/train/apple_mosaic_virus_google_0031.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0031.png,1,apple mosaic virus,Apple,104
+data/raw/images/train/apple_mosaic_virus_google_0034.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0034.png,1,apple mosaic virus,Apple,105
+data/raw/images/train/apple_mosaic_virus_google_0039.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0039.png,1,apple mosaic virus,Apple,106
+data/raw/images/train/apple_mosaic_virus_google_0048.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0048.png,1,apple mosaic virus,Apple,107
+data/raw/images/train/apple_mosaic_virus_google_0049.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0049.png,1,apple mosaic virus,Apple,108
+data/raw/images/train/apple_mosaic_virus_google_0050.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0050.png,1,apple mosaic virus,Apple,109
+data/raw/images/train/apple_mosaic_virus_google_0056.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0056.png,1,apple mosaic virus,Apple,110
+data/raw/images/train/apple_mosaic_virus_google_0062.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0062.png,1,apple mosaic virus,Apple,111
+data/raw/images/train/apple_mosaic_virus_google_0087.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0087.png,1,apple mosaic virus,Apple,112
+data/raw/images/train/apple_mosaic_virus_google_0089.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0089.png,1,apple mosaic virus,Apple,113
+data/raw/images/train/apple_mosaic_virus_google_0095.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0095.png,1,apple mosaic virus,Apple,114
+data/raw/images/train/apple_mosaic_virus_google_0097.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0097.png,1,apple mosaic virus,Apple,115
+data/raw/images/train/apple_mosaic_virus_google_0105.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0105.png,1,apple mosaic virus,Apple,116
+data/raw/images/train/apple_mosaic_virus_google_0108.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0108.png,1,apple mosaic virus,Apple,117
+data/raw/images/train/apple_mosaic_virus_google_0118.jpg,data/raw/annotations/train/apple_mosaic_virus_google_0118.png,1,apple mosaic virus,Apple,118
+data/raw/images/train/apple_rust_10.jpg,data/raw/annotations/train/apple_rust_10.png,2,apple rust,Apple,119
+data/raw/images/train/apple_rust_102.jpg,data/raw/annotations/train/apple_rust_102.png,2,apple rust,Apple,120
+data/raw/images/train/apple_rust_106.jpg,data/raw/annotations/train/apple_rust_106.png,2,apple rust,Apple,121
+data/raw/images/train/apple_rust_107.jpg,data/raw/annotations/train/apple_rust_107.png,2,apple rust,Apple,122
+data/raw/images/train/apple_rust_114.jpg,data/raw/annotations/train/apple_rust_114.png,2,apple rust,Apple,123
+data/raw/images/train/apple_rust_12.jpg,data/raw/annotations/train/apple_rust_12.png,2,apple rust,Apple,124
+data/raw/images/train/apple_rust_124.jpg,data/raw/annotations/train/apple_rust_124.png,2,apple rust,Apple,125
+data/raw/images/train/apple_rust_129.jpg,data/raw/annotations/train/apple_rust_129.png,2,apple rust,Apple,126
+data/raw/images/train/apple_rust_13.jpg,data/raw/annotations/train/apple_rust_13.png,2,apple rust,Apple,127
+data/raw/images/train/apple_rust_14.jpg,data/raw/annotations/train/apple_rust_14.png,2,apple rust,Apple,128
+data/raw/images/train/apple_rust_150.jpg,data/raw/annotations/train/apple_rust_150.png,2,apple rust,Apple,129
+data/raw/images/train/apple_rust_151.jpg,data/raw/annotations/train/apple_rust_151.png,2,apple rust,Apple,130
+data/raw/images/train/apple_rust_153.jpg,data/raw/annotations/train/apple_rust_153.png,2,apple rust,Apple,131
+data/raw/images/train/apple_rust_155.jpg,data/raw/annotations/train/apple_rust_155.png,2,apple rust,Apple,132
+data/raw/images/train/apple_rust_162.jpg,data/raw/annotations/train/apple_rust_162.png,2,apple rust,Apple,133
+data/raw/images/train/apple_rust_173.jpg,data/raw/annotations/train/apple_rust_173.png,2,apple rust,Apple,134
+data/raw/images/train/apple_rust_178.jpg,data/raw/annotations/train/apple_rust_178.png,2,apple rust,Apple,135
+data/raw/images/train/apple_rust_181.jpg,data/raw/annotations/train/apple_rust_181.png,2,apple rust,Apple,136
+data/raw/images/train/apple_rust_182.jpg,data/raw/annotations/train/apple_rust_182.png,2,apple rust,Apple,137
+data/raw/images/train/apple_rust_20.jpg,data/raw/annotations/train/apple_rust_20.png,2,apple rust,Apple,138
+data/raw/images/train/apple_rust_21.jpg,data/raw/annotations/train/apple_rust_21.png,2,apple rust,Apple,139
+data/raw/images/train/apple_rust_27.jpg,data/raw/annotations/train/apple_rust_27.png,2,apple rust,Apple,140
+data/raw/images/train/apple_rust_28.jpg,data/raw/annotations/train/apple_rust_28.png,2,apple rust,Apple,141
+data/raw/images/train/apple_rust_30.jpg,data/raw/annotations/train/apple_rust_30.png,2,apple rust,Apple,142
+data/raw/images/train/apple_rust_35.jpg,data/raw/annotations/train/apple_rust_35.png,2,apple rust,Apple,143
+data/raw/images/train/apple_rust_36.jpg,data/raw/annotations/train/apple_rust_36.png,2,apple rust,Apple,144
+data/raw/images/train/apple_rust_40.jpg,data/raw/annotations/train/apple_rust_40.png,2,apple rust,Apple,145
+data/raw/images/train/apple_rust_41.jpg,data/raw/annotations/train/apple_rust_41.png,2,apple rust,Apple,146
+data/raw/images/train/apple_rust_42.jpg,data/raw/annotations/train/apple_rust_42.png,2,apple rust,Apple,147
+data/raw/images/train/apple_rust_46.jpg,data/raw/annotations/train/apple_rust_46.png,2,apple rust,Apple,148
+data/raw/images/train/apple_rust_47.jpg,data/raw/annotations/train/apple_rust_47.png,2,apple rust,Apple,149
+data/raw/images/train/apple_rust_5.jpg,data/raw/annotations/train/apple_rust_5.png,2,apple rust,Apple,150
+data/raw/images/train/apple_rust_50.jpg,data/raw/annotations/train/apple_rust_50.png,2,apple rust,Apple,151
+data/raw/images/train/apple_rust_51.jpg,data/raw/annotations/train/apple_rust_51.png,2,apple rust,Apple,152
+data/raw/images/train/apple_rust_52.jpg,data/raw/annotations/train/apple_rust_52.png,2,apple rust,Apple,153
+data/raw/images/train/apple_rust_60.jpg,data/raw/annotations/train/apple_rust_60.png,2,apple rust,Apple,154
+data/raw/images/train/apple_rust_61.jpg,data/raw/annotations/train/apple_rust_61.png,2,apple rust,Apple,155
+data/raw/images/train/apple_rust_64.jpg,data/raw/annotations/train/apple_rust_64.png,2,apple rust,Apple,156
+data/raw/images/train/apple_rust_65.jpg,data/raw/annotations/train/apple_rust_65.png,2,apple rust,Apple,157
+data/raw/images/train/apple_rust_66.jpg,data/raw/annotations/train/apple_rust_66.png,2,apple rust,Apple,158
+data/raw/images/train/apple_rust_67.jpg,data/raw/annotations/train/apple_rust_67.png,2,apple rust,Apple,159
+data/raw/images/train/apple_rust_69.jpg,data/raw/annotations/train/apple_rust_69.png,2,apple rust,Apple,160
+data/raw/images/train/apple_rust_7.jpg,data/raw/annotations/train/apple_rust_7.png,2,apple rust,Apple,161
+data/raw/images/train/apple_rust_73.jpg,data/raw/annotations/train/apple_rust_73.png,2,apple rust,Apple,162
+data/raw/images/train/apple_rust_76.jpg,data/raw/annotations/train/apple_rust_76.png,2,apple rust,Apple,163
+data/raw/images/train/apple_rust_78.jpg,data/raw/annotations/train/apple_rust_78.png,2,apple rust,Apple,164
+data/raw/images/train/apple_rust_8.jpg,data/raw/annotations/train/apple_rust_8.png,2,apple rust,Apple,165
+data/raw/images/train/apple_rust_80.jpg,data/raw/annotations/train/apple_rust_80.png,2,apple rust,Apple,166
+data/raw/images/train/apple_rust_9.jpg,data/raw/annotations/train/apple_rust_9.png,2,apple rust,Apple,167
+data/raw/images/train/apple_rust_92.jpg,data/raw/annotations/train/apple_rust_92.png,2,apple rust,Apple,168
+data/raw/images/train/apple_rust_93.jpg,data/raw/annotations/train/apple_rust_93.png,2,apple rust,Apple,169
+data/raw/images/train/apple_rust_94.jpg,data/raw/annotations/train/apple_rust_94.png,2,apple rust,Apple,170
+data/raw/images/train/apple_rust_98.jpg,data/raw/annotations/train/apple_rust_98.png,2,apple rust,Apple,171
+data/raw/images/train/apple_rust_google_0008.jpg,data/raw/annotations/train/apple_rust_google_0008.png,2,apple rust,Apple,172
+data/raw/images/train/apple_rust_google_0010.jpg,data/raw/annotations/train/apple_rust_google_0010.png,2,apple rust,Apple,173
+data/raw/images/train/apple_rust_google_0027.jpg,data/raw/annotations/train/apple_rust_google_0027.png,2,apple rust,Apple,174
+data/raw/images/train/apple_rust_google_0031.jpg,data/raw/annotations/train/apple_rust_google_0031.png,2,apple rust,Apple,175
+data/raw/images/train/apple_rust_google_0032.jpg,data/raw/annotations/train/apple_rust_google_0032.png,2,apple rust,Apple,176
+data/raw/images/train/apple_rust_google_0039.jpg,data/raw/annotations/train/apple_rust_google_0039.png,2,apple rust,Apple,177
+data/raw/images/train/apple_rust_google_0054.jpg,data/raw/annotations/train/apple_rust_google_0054.png,2,apple rust,Apple,178
+data/raw/images/train/apple_rust_google_0056.jpg,data/raw/annotations/train/apple_rust_google_0056.png,2,apple rust,Apple,179
+data/raw/images/train/apple_rust_google_0057.jpg,data/raw/annotations/train/apple_rust_google_0057.png,2,apple rust,Apple,180
+data/raw/images/train/apple_rust_google_0065.jpg,data/raw/annotations/train/apple_rust_google_0065.png,2,apple rust,Apple,181
+data/raw/images/train/apple_rust_google_0069.jpg,data/raw/annotations/train/apple_rust_google_0069.png,2,apple rust,Apple,182
+data/raw/images/train/apple_rust_google_0073.jpg,data/raw/annotations/train/apple_rust_google_0073.png,2,apple rust,Apple,183
+data/raw/images/train/apple_rust_google_0081.jpg,data/raw/annotations/train/apple_rust_google_0081.png,2,apple rust,Apple,184
+data/raw/images/train/apple_rust_google_0083.jpg,data/raw/annotations/train/apple_rust_google_0083.png,2,apple rust,Apple,185
+data/raw/images/train/apple_rust_google_0092.jpg,data/raw/annotations/train/apple_rust_google_0092.png,2,apple rust,Apple,186
+data/raw/images/train/apple_rust_google_0094.jpg,data/raw/annotations/train/apple_rust_google_0094.png,2,apple rust,Apple,187
+data/raw/images/train/apple_rust_google_0095.jpg,data/raw/annotations/train/apple_rust_google_0095.png,2,apple rust,Apple,188
+data/raw/images/train/apple_rust_google_0097.jpg,data/raw/annotations/train/apple_rust_google_0097.png,2,apple rust,Apple,189
+data/raw/images/train/apple_rust_google_0107.jpg,data/raw/annotations/train/apple_rust_google_0107.png,2,apple rust,Apple,190
+data/raw/images/train/apple_rust_google_0121.jpg,data/raw/annotations/train/apple_rust_google_0121.png,2,apple rust,Apple,191
+data/raw/images/train/apple_rust_google_0123.jpg,data/raw/annotations/train/apple_rust_google_0123.png,2,apple rust,Apple,192
+data/raw/images/train/apple_rust_google_0128.jpg,data/raw/annotations/train/apple_rust_google_0128.png,2,apple rust,Apple,193
+data/raw/images/train/apple_rust_google_0129.jpg,data/raw/annotations/train/apple_rust_google_0129.png,2,apple rust,Apple,194
+data/raw/images/train/apple_rust_google_0135.jpg,data/raw/annotations/train/apple_rust_google_0135.png,2,apple rust,Apple,195
+data/raw/images/train/apple_rust_google_0136.jpg,data/raw/annotations/train/apple_rust_google_0136.png,2,apple rust,Apple,196
+data/raw/images/train/apple_rust_google_0139.jpg,data/raw/annotations/train/apple_rust_google_0139.png,2,apple rust,Apple,197
+data/raw/images/train/apple_rust_google_0140.jpg,data/raw/annotations/train/apple_rust_google_0140.png,2,apple rust,Apple,198
+data/raw/images/train/apple_rust_google_0169.jpg,data/raw/annotations/train/apple_rust_google_0169.png,2,apple rust,Apple,199
+data/raw/images/train/apple_rust_google_0171.jpg,data/raw/annotations/train/apple_rust_google_0171.png,2,apple rust,Apple,200
+data/raw/images/train/apple_rust_google_0172.jpg,data/raw/annotations/train/apple_rust_google_0172.png,2,apple rust,Apple,201
+data/raw/images/train/apple_rust_google_0175.jpg,data/raw/annotations/train/apple_rust_google_0175.png,2,apple rust,Apple,202
+data/raw/images/train/apple_rust_google_0184.jpg,data/raw/annotations/train/apple_rust_google_0184.png,2,apple rust,Apple,203
+data/raw/images/train/apple_rust_google_0190.jpg,data/raw/annotations/train/apple_rust_google_0190.png,2,apple rust,Apple,204
+data/raw/images/train/apple_rust_google_0191.jpg,data/raw/annotations/train/apple_rust_google_0191.png,2,apple rust,Apple,205
+data/raw/images/train/apple_rust_google_0193.jpg,data/raw/annotations/train/apple_rust_google_0193.png,2,apple rust,Apple,206
+data/raw/images/train/apple_rust_google_0196.jpg,data/raw/annotations/train/apple_rust_google_0196.png,2,apple rust,Apple,207
+data/raw/images/train/apple_rust_google_0203.jpg,data/raw/annotations/train/apple_rust_google_0203.png,2,apple rust,Apple,208
+data/raw/images/train/apple_rust_google_0206.jpg,data/raw/annotations/train/apple_rust_google_0206.png,2,apple rust,Apple,209
+data/raw/images/train/apple_rust_google_0218.jpg,data/raw/annotations/train/apple_rust_google_0218.png,2,apple rust,Apple,210
+data/raw/images/train/apple_rust_google_0220.jpg,data/raw/annotations/train/apple_rust_google_0220.png,2,apple rust,Apple,211
+data/raw/images/train/apple_rust_google_0228.jpg,data/raw/annotations/train/apple_rust_google_0228.png,2,apple rust,Apple,212
+data/raw/images/train/apple_rust_google_0233.jpg,data/raw/annotations/train/apple_rust_google_0233.png,2,apple rust,Apple,213
+data/raw/images/train/apple_rust_google_0238.jpg,data/raw/annotations/train/apple_rust_google_0238.png,2,apple rust,Apple,214
+data/raw/images/train/apple_scab_1.jpg,data/raw/annotations/train/apple_scab_1.png,3,apple scab,Apple,215
+data/raw/images/train/apple_scab_10.jpg,data/raw/annotations/train/apple_scab_10.png,3,apple scab,Apple,216
+data/raw/images/train/apple_scab_118.jpg,data/raw/annotations/train/apple_scab_118.png,3,apple scab,Apple,217
+data/raw/images/train/apple_scab_12.jpg,data/raw/annotations/train/apple_scab_12.png,3,apple scab,Apple,218
+data/raw/images/train/apple_scab_13.jpg,data/raw/annotations/train/apple_scab_13.png,3,apple scab,Apple,219
+data/raw/images/train/apple_scab_15.jpg,data/raw/annotations/train/apple_scab_15.png,3,apple scab,Apple,220
+data/raw/images/train/apple_scab_16.jpg,data/raw/annotations/train/apple_scab_16.png,3,apple scab,Apple,221
+data/raw/images/train/apple_scab_19.jpg,data/raw/annotations/train/apple_scab_19.png,3,apple scab,Apple,222
+data/raw/images/train/apple_scab_20.jpg,data/raw/annotations/train/apple_scab_20.png,3,apple scab,Apple,223
+data/raw/images/train/apple_scab_21.jpg,data/raw/annotations/train/apple_scab_21.png,3,apple scab,Apple,224
+data/raw/images/train/apple_scab_22.jpg,data/raw/annotations/train/apple_scab_22.png,3,apple scab,Apple,225
+data/raw/images/train/apple_scab_24.jpg,data/raw/annotations/train/apple_scab_24.png,3,apple scab,Apple,226
+data/raw/images/train/apple_scab_27.jpg,data/raw/annotations/train/apple_scab_27.png,3,apple scab,Apple,227
+data/raw/images/train/apple_scab_29.jpg,data/raw/annotations/train/apple_scab_29.png,3,apple scab,Apple,228
+data/raw/images/train/apple_scab_3.jpg,data/raw/annotations/train/apple_scab_3.png,3,apple scab,Apple,229
+data/raw/images/train/apple_scab_30.jpg,data/raw/annotations/train/apple_scab_30.png,3,apple scab,Apple,230
+data/raw/images/train/apple_scab_31.jpg,data/raw/annotations/train/apple_scab_31.png,3,apple scab,Apple,231
+data/raw/images/train/apple_scab_33.jpg,data/raw/annotations/train/apple_scab_33.png,3,apple scab,Apple,232
+data/raw/images/train/apple_scab_34.jpg,data/raw/annotations/train/apple_scab_34.png,3,apple scab,Apple,233
+data/raw/images/train/apple_scab_37.jpg,data/raw/annotations/train/apple_scab_37.png,3,apple scab,Apple,234
+data/raw/images/train/apple_scab_38.jpg,data/raw/annotations/train/apple_scab_38.png,3,apple scab,Apple,235
+data/raw/images/train/apple_scab_39.jpg,data/raw/annotations/train/apple_scab_39.png,3,apple scab,Apple,236
+data/raw/images/train/apple_scab_4.jpg,data/raw/annotations/train/apple_scab_4.png,3,apple scab,Apple,237
+data/raw/images/train/apple_scab_40.jpg,data/raw/annotations/train/apple_scab_40.png,3,apple scab,Apple,238
+data/raw/images/train/apple_scab_44.jpg,data/raw/annotations/train/apple_scab_44.png,3,apple scab,Apple,239
+data/raw/images/train/apple_scab_46.jpg,data/raw/annotations/train/apple_scab_46.png,3,apple scab,Apple,240
+data/raw/images/train/apple_scab_47.jpg,data/raw/annotations/train/apple_scab_47.png,3,apple scab,Apple,241
+data/raw/images/train/apple_scab_48.jpg,data/raw/annotations/train/apple_scab_48.png,3,apple scab,Apple,242
+data/raw/images/train/apple_scab_49.jpg,data/raw/annotations/train/apple_scab_49.png,3,apple scab,Apple,243
+data/raw/images/train/apple_scab_52.jpg,data/raw/annotations/train/apple_scab_52.png,3,apple scab,Apple,244
+data/raw/images/train/apple_scab_53.jpg,data/raw/annotations/train/apple_scab_53.png,3,apple scab,Apple,245
+data/raw/images/train/apple_scab_54.jpg,data/raw/annotations/train/apple_scab_54.png,3,apple scab,Apple,246
+data/raw/images/train/apple_scab_56.jpg,data/raw/annotations/train/apple_scab_56.png,3,apple scab,Apple,247
+data/raw/images/train/apple_scab_57.jpg,data/raw/annotations/train/apple_scab_57.png,3,apple scab,Apple,248
+data/raw/images/train/apple_scab_59.jpg,data/raw/annotations/train/apple_scab_59.png,3,apple scab,Apple,249
+data/raw/images/train/apple_scab_6.jpg,data/raw/annotations/train/apple_scab_6.png,3,apple scab,Apple,250
+data/raw/images/train/apple_scab_60.jpg,data/raw/annotations/train/apple_scab_60.png,3,apple scab,Apple,251
+data/raw/images/train/apple_scab_61.jpg,data/raw/annotations/train/apple_scab_61.png,3,apple scab,Apple,252
+data/raw/images/train/apple_scab_62.jpg,data/raw/annotations/train/apple_scab_62.png,3,apple scab,Apple,253
+data/raw/images/train/apple_scab_63.jpg,data/raw/annotations/train/apple_scab_63.png,3,apple scab,Apple,254
+data/raw/images/train/apple_scab_64.jpg,data/raw/annotations/train/apple_scab_64.png,3,apple scab,Apple,255
+data/raw/images/train/apple_scab_65.jpg,data/raw/annotations/train/apple_scab_65.png,3,apple scab,Apple,256
+data/raw/images/train/apple_scab_68.jpg,data/raw/annotations/train/apple_scab_68.png,3,apple scab,Apple,257
+data/raw/images/train/apple_scab_69.jpg,data/raw/annotations/train/apple_scab_69.png,3,apple scab,Apple,258
+data/raw/images/train/apple_scab_71.jpg,data/raw/annotations/train/apple_scab_71.png,3,apple scab,Apple,259
+data/raw/images/train/apple_scab_72.jpg,data/raw/annotations/train/apple_scab_72.png,3,apple scab,Apple,260
+data/raw/images/train/apple_scab_73.jpg,data/raw/annotations/train/apple_scab_73.png,3,apple scab,Apple,261
+data/raw/images/train/apple_scab_74.jpg,data/raw/annotations/train/apple_scab_74.png,3,apple scab,Apple,262
+data/raw/images/train/apple_scab_76.jpg,data/raw/annotations/train/apple_scab_76.png,3,apple scab,Apple,263
+data/raw/images/train/apple_scab_80.jpg,data/raw/annotations/train/apple_scab_80.png,3,apple scab,Apple,264
+data/raw/images/train/apple_scab_82.jpg,data/raw/annotations/train/apple_scab_82.png,3,apple scab,Apple,265
+data/raw/images/train/apple_scab_86.jpg,data/raw/annotations/train/apple_scab_86.png,3,apple scab,Apple,266
+data/raw/images/train/apple_scab_9.jpg,data/raw/annotations/train/apple_scab_9.png,3,apple scab,Apple,267
+data/raw/images/train/apple_scab_92.jpg,data/raw/annotations/train/apple_scab_92.png,3,apple scab,Apple,268
+data/raw/images/train/apple_scab_95.jpg,data/raw/annotations/train/apple_scab_95.png,3,apple scab,Apple,269
+data/raw/images/train/apple_scab_97.jpg,data/raw/annotations/train/apple_scab_97.png,3,apple scab,Apple,270
+data/raw/images/train/apple_scab_google_0001.jpg,data/raw/annotations/train/apple_scab_google_0001.png,3,apple scab,Apple,271
+data/raw/images/train/apple_scab_google_0002.jpg,data/raw/annotations/train/apple_scab_google_0002.png,3,apple scab,Apple,272
+data/raw/images/train/apple_scab_google_0006.jpg,data/raw/annotations/train/apple_scab_google_0006.png,3,apple scab,Apple,273
+data/raw/images/train/apple_scab_google_0007.jpg,data/raw/annotations/train/apple_scab_google_0007.png,3,apple scab,Apple,274
+data/raw/images/train/apple_scab_google_0008.jpg,data/raw/annotations/train/apple_scab_google_0008.png,3,apple scab,Apple,275
+data/raw/images/train/apple_scab_google_0009.jpg,data/raw/annotations/train/apple_scab_google_0009.png,3,apple scab,Apple,276
+data/raw/images/train/apple_scab_google_0012.jpg,data/raw/annotations/train/apple_scab_google_0012.png,3,apple scab,Apple,277
+data/raw/images/train/apple_scab_google_0013.jpg,data/raw/annotations/train/apple_scab_google_0013.png,3,apple scab,Apple,278
+data/raw/images/train/apple_scab_google_0014.jpg,data/raw/annotations/train/apple_scab_google_0014.png,3,apple scab,Apple,279
+data/raw/images/train/apple_scab_google_0015.jpg,data/raw/annotations/train/apple_scab_google_0015.png,3,apple scab,Apple,280
+data/raw/images/train/apple_scab_google_0016.jpg,data/raw/annotations/train/apple_scab_google_0016.png,3,apple scab,Apple,281
+data/raw/images/train/apple_scab_google_0019.jpg,data/raw/annotations/train/apple_scab_google_0019.png,3,apple scab,Apple,282
+data/raw/images/train/apple_scab_google_0021.jpg,data/raw/annotations/train/apple_scab_google_0021.png,3,apple scab,Apple,283
+data/raw/images/train/apple_scab_google_0024.jpg,data/raw/annotations/train/apple_scab_google_0024.png,3,apple scab,Apple,284
+data/raw/images/train/apple_scab_google_0028.jpg,data/raw/annotations/train/apple_scab_google_0028.png,3,apple scab,Apple,285
+data/raw/images/train/apple_scab_google_0030.jpg,data/raw/annotations/train/apple_scab_google_0030.png,3,apple scab,Apple,286
+data/raw/images/train/apple_scab_google_0034.jpg,data/raw/annotations/train/apple_scab_google_0034.png,3,apple scab,Apple,287
+data/raw/images/train/apple_scab_google_0035.jpg,data/raw/annotations/train/apple_scab_google_0035.png,3,apple scab,Apple,288
+data/raw/images/train/apple_scab_google_0038.jpg,data/raw/annotations/train/apple_scab_google_0038.png,3,apple scab,Apple,289
+data/raw/images/train/apple_scab_google_0039.jpg,data/raw/annotations/train/apple_scab_google_0039.png,3,apple scab,Apple,290
+data/raw/images/train/apple_scab_google_0043.jpg,data/raw/annotations/train/apple_scab_google_0043.png,3,apple scab,Apple,291
+data/raw/images/train/apple_scab_google_0049.jpg,data/raw/annotations/train/apple_scab_google_0049.png,3,apple scab,Apple,292
+data/raw/images/train/apple_scab_google_0055.jpg,data/raw/annotations/train/apple_scab_google_0055.png,3,apple scab,Apple,293
+data/raw/images/train/apple_scab_google_0057.jpg,data/raw/annotations/train/apple_scab_google_0057.png,3,apple scab,Apple,294
+data/raw/images/train/apple_scab_google_0058.jpg,data/raw/annotations/train/apple_scab_google_0058.png,3,apple scab,Apple,295
+data/raw/images/train/apple_scab_google_0059.jpg,data/raw/annotations/train/apple_scab_google_0059.png,3,apple scab,Apple,296
+data/raw/images/train/apple_scab_google_0060.jpg,data/raw/annotations/train/apple_scab_google_0060.png,3,apple scab,Apple,297
+data/raw/images/train/apple_scab_google_0062.jpg,data/raw/annotations/train/apple_scab_google_0062.png,3,apple scab,Apple,298
+data/raw/images/train/apple_scab_google_0064.jpg,data/raw/annotations/train/apple_scab_google_0064.png,3,apple scab,Apple,299
+data/raw/images/train/apple_scab_google_0067.jpg,data/raw/annotations/train/apple_scab_google_0067.png,3,apple scab,Apple,300
+data/raw/images/train/apple_scab_google_0068.jpg,data/raw/annotations/train/apple_scab_google_0068.png,3,apple scab,Apple,301
+data/raw/images/train/apple_scab_google_0071.jpg,data/raw/annotations/train/apple_scab_google_0071.png,3,apple scab,Apple,302
+data/raw/images/train/apple_scab_google_0072.jpg,data/raw/annotations/train/apple_scab_google_0072.png,3,apple scab,Apple,303
+data/raw/images/train/apple_scab_google_0073.jpg,data/raw/annotations/train/apple_scab_google_0073.png,3,apple scab,Apple,304
+data/raw/images/train/apple_scab_google_0074.jpg,data/raw/annotations/train/apple_scab_google_0074.png,3,apple scab,Apple,305
+data/raw/images/train/apple_scab_google_0075.jpg,data/raw/annotations/train/apple_scab_google_0075.png,3,apple scab,Apple,306
+data/raw/images/train/apple_scab_google_0082.jpg,data/raw/annotations/train/apple_scab_google_0082.png,3,apple scab,Apple,307
+data/raw/images/train/apple_scab_google_0084.jpg,data/raw/annotations/train/apple_scab_google_0084.png,3,apple scab,Apple,308
+data/raw/images/train/apple_scab_google_0086.jpg,data/raw/annotations/train/apple_scab_google_0086.png,3,apple scab,Apple,309
+data/raw/images/train/apple_scab_google_0092.jpg,data/raw/annotations/train/apple_scab_google_0092.png,3,apple scab,Apple,310
+data/raw/images/train/apple_scab_google_0095.jpg,data/raw/annotations/train/apple_scab_google_0095.png,3,apple scab,Apple,311
+data/raw/images/train/apple_scab_google_0097.jpg,data/raw/annotations/train/apple_scab_google_0097.png,3,apple scab,Apple,312
+data/raw/images/train/apple_scab_google_0098.jpg,data/raw/annotations/train/apple_scab_google_0098.png,3,apple scab,Apple,313
+data/raw/images/train/apple_scab_google_0099.jpg,data/raw/annotations/train/apple_scab_google_0099.png,3,apple scab,Apple,314
+data/raw/images/train/apple_scab_google_0104.jpg,data/raw/annotations/train/apple_scab_google_0104.png,3,apple scab,Apple,315
+data/raw/images/train/apple_scab_google_0105.jpg,data/raw/annotations/train/apple_scab_google_0105.png,3,apple scab,Apple,316
+data/raw/images/train/apple_scab_google_0108.jpg,data/raw/annotations/train/apple_scab_google_0108.png,3,apple scab,Apple,317
+data/raw/images/train/apple_scab_google_0109.jpg,data/raw/annotations/train/apple_scab_google_0109.png,3,apple scab,Apple,318
+data/raw/images/train/apple_scab_google_0110.jpg,data/raw/annotations/train/apple_scab_google_0110.png,3,apple scab,Apple,319
+data/raw/images/train/apple_scab_google_0111.jpg,data/raw/annotations/train/apple_scab_google_0111.png,3,apple scab,Apple,320
+data/raw/images/train/apple_scab_google_0113.jpg,data/raw/annotations/train/apple_scab_google_0113.png,3,apple scab,Apple,321
+data/raw/images/train/apple_scab_google_0114.jpg,data/raw/annotations/train/apple_scab_google_0114.png,3,apple scab,Apple,322
+data/raw/images/train/apple_scab_google_0115.jpg,data/raw/annotations/train/apple_scab_google_0115.png,3,apple scab,Apple,323
+data/raw/images/train/apple_scab_google_0117.jpg,data/raw/annotations/train/apple_scab_google_0117.png,3,apple scab,Apple,324
+data/raw/images/train/apple_scab_google_0118.jpg,data/raw/annotations/train/apple_scab_google_0118.png,3,apple scab,Apple,325
+data/raw/images/train/apple_scab_google_0125.jpg,data/raw/annotations/train/apple_scab_google_0125.png,3,apple scab,Apple,326
+data/raw/images/train/apple_scab_google_0129.jpg,data/raw/annotations/train/apple_scab_google_0129.png,3,apple scab,Apple,327
+data/raw/images/train/apple_scab_google_0133.jpg,data/raw/annotations/train/apple_scab_google_0133.png,3,apple scab,Apple,328
+data/raw/images/train/apple_scab_google_0134.jpg,data/raw/annotations/train/apple_scab_google_0134.png,3,apple scab,Apple,329
+data/raw/images/train/apple_scab_google_0135.jpg,data/raw/annotations/train/apple_scab_google_0135.png,3,apple scab,Apple,330
+data/raw/images/train/apple_scab_google_0137.jpg,data/raw/annotations/train/apple_scab_google_0137.png,3,apple scab,Apple,331
+data/raw/images/train/apple_scab_google_0139.jpg,data/raw/annotations/train/apple_scab_google_0139.png,3,apple scab,Apple,332
+data/raw/images/train/apple_scab_google_0140.jpg,data/raw/annotations/train/apple_scab_google_0140.png,3,apple scab,Apple,333
+data/raw/images/train/apple_scab_google_0142.jpg,data/raw/annotations/train/apple_scab_google_0142.png,3,apple scab,Apple,334
+data/raw/images/train/apple_scab_google_0143.jpg,data/raw/annotations/train/apple_scab_google_0143.png,3,apple scab,Apple,335
+data/raw/images/train/apple_scab_google_0147.jpg,data/raw/annotations/train/apple_scab_google_0147.png,3,apple scab,Apple,336
+data/raw/images/train/apple_scab_google_0152.jpg,data/raw/annotations/train/apple_scab_google_0152.png,3,apple scab,Apple,337
+data/raw/images/train/apple_scab_google_0154.jpg,data/raw/annotations/train/apple_scab_google_0154.png,3,apple scab,Apple,338
+data/raw/images/train/apple_scab_google_0155.jpg,data/raw/annotations/train/apple_scab_google_0155.png,3,apple scab,Apple,339
+data/raw/images/train/apple_scab_google_0156.jpg,data/raw/annotations/train/apple_scab_google_0156.png,3,apple scab,Apple,340
+data/raw/images/train/apple_scab_google_0157.jpg,data/raw/annotations/train/apple_scab_google_0157.png,3,apple scab,Apple,341
+data/raw/images/train/apple_scab_google_0158.jpg,data/raw/annotations/train/apple_scab_google_0158.png,3,apple scab,Apple,342
+data/raw/images/train/apple_scab_google_0163.jpg,data/raw/annotations/train/apple_scab_google_0163.png,3,apple scab,Apple,343
+data/raw/images/train/apple_scab_google_0167.jpg,data/raw/annotations/train/apple_scab_google_0167.png,3,apple scab,Apple,344
+data/raw/images/train/apple_scab_google_0174.jpg,data/raw/annotations/train/apple_scab_google_0174.png,3,apple scab,Apple,345
+data/raw/images/train/apple_scab_google_0177.jpg,data/raw/annotations/train/apple_scab_google_0177.png,3,apple scab,Apple,346
+data/raw/images/train/apple_scab_google_0178.jpg,data/raw/annotations/train/apple_scab_google_0178.png,3,apple scab,Apple,347
+data/raw/images/train/apple_scab_google_0184.jpg,data/raw/annotations/train/apple_scab_google_0184.png,3,apple scab,Apple,348
+data/raw/images/train/apple_scab_google_0187.jpg,data/raw/annotations/train/apple_scab_google_0187.png,3,apple scab,Apple,349
+data/raw/images/train/apple_scab_google_0188.jpg,data/raw/annotations/train/apple_scab_google_0188.png,3,apple scab,Apple,350
+data/raw/images/train/apple_scab_google_0189.jpg,data/raw/annotations/train/apple_scab_google_0189.png,3,apple scab,Apple,351
+data/raw/images/train/apple_scab_google_0191.jpg,data/raw/annotations/train/apple_scab_google_0191.png,3,apple scab,Apple,352
+data/raw/images/train/apple_scab_google_0193.jpg,data/raw/annotations/train/apple_scab_google_0193.png,3,apple scab,Apple,353
+data/raw/images/train/apple_scab_google_0194.jpg,data/raw/annotations/train/apple_scab_google_0194.png,3,apple scab,Apple,354
+data/raw/images/train/apple_scab_google_0195.jpg,data/raw/annotations/train/apple_scab_google_0195.png,3,apple scab,Apple,355
+data/raw/images/train/apple_scab_google_0199.jpg,data/raw/annotations/train/apple_scab_google_0199.png,3,apple scab,Apple,356
+data/raw/images/train/apple_scab_google_0201.jpg,data/raw/annotations/train/apple_scab_google_0201.png,3,apple scab,Apple,357
+data/raw/images/train/apple_scab_google_0204.jpg,data/raw/annotations/train/apple_scab_google_0204.png,3,apple scab,Apple,358
+data/raw/images/train/apple_scab_google_0205.jpg,data/raw/annotations/train/apple_scab_google_0205.png,3,apple scab,Apple,359
+data/raw/images/train/apple_scab_google_0206.jpg,data/raw/annotations/train/apple_scab_google_0206.png,3,apple scab,Apple,360
+data/raw/images/train/apple_scab_google_0207.jpg,data/raw/annotations/train/apple_scab_google_0207.png,3,apple scab,Apple,361
+data/raw/images/train/apple_scab_google_0208.jpg,data/raw/annotations/train/apple_scab_google_0208.png,3,apple scab,Apple,362
+data/raw/images/train/apple_scab_google_0209.jpg,data/raw/annotations/train/apple_scab_google_0209.png,3,apple scab,Apple,363
+data/raw/images/train/apple_scab_google_0212.jpg,data/raw/annotations/train/apple_scab_google_0212.png,3,apple scab,Apple,364
+data/raw/images/train/apple_scab_google_0216.jpg,data/raw/annotations/train/apple_scab_google_0216.png,3,apple scab,Apple,365
+data/raw/images/train/apple_scab_google_0223.jpg,data/raw/annotations/train/apple_scab_google_0223.png,3,apple scab,Apple,366
+data/raw/images/train/apple_scab_google_0224.jpg,data/raw/annotations/train/apple_scab_google_0224.png,3,apple scab,Apple,367
+data/raw/images/train/apple_scab_google_0240.jpg,data/raw/annotations/train/apple_scab_google_0240.png,3,apple scab,Apple,368
+data/raw/images/train/apple_scab_google_0251.jpg,data/raw/annotations/train/apple_scab_google_0251.png,3,apple scab,Apple,369
+data/raw/images/train/apple_scab_google_0254.jpg,data/raw/annotations/train/apple_scab_google_0254.png,3,apple scab,Apple,370
+data/raw/images/train/apple_scab_google_0259.jpg,data/raw/annotations/train/apple_scab_google_0259.png,3,apple scab,Apple,371
+data/raw/images/train/apple_scab_google_0272.jpg,data/raw/annotations/train/apple_scab_google_0272.png,3,apple scab,Apple,372
+data/raw/images/train/apple_scab_google_0274.jpg,data/raw/annotations/train/apple_scab_google_0274.png,3,apple scab,Apple,373
+data/raw/images/train/apple_scab_google_0281.jpg,data/raw/annotations/train/apple_scab_google_0281.png,3,apple scab,Apple,374
+data/raw/images/train/apple_scab_google_0285.jpg,data/raw/annotations/train/apple_scab_google_0285.png,3,apple scab,Apple,375
+data/raw/images/train/apple_scab_google_0289.jpg,data/raw/annotations/train/apple_scab_google_0289.png,3,apple scab,Apple,376
+data/raw/images/train/apple_scab_google_0291.jpg,data/raw/annotations/train/apple_scab_google_0291.png,3,apple scab,Apple,377
+data/raw/images/train/apple_scab_google_0296.jpg,data/raw/annotations/train/apple_scab_google_0296.png,3,apple scab,Apple,378
+data/raw/images/train/apple_scab_google_0301.jpg,data/raw/annotations/train/apple_scab_google_0301.png,3,apple scab,Apple,379
+data/raw/images/train/apple_scab_google_0302.jpg,data/raw/annotations/train/apple_scab_google_0302.png,3,apple scab,Apple,380
+data/raw/images/train/apple_scab_google_0304.jpg,data/raw/annotations/train/apple_scab_google_0304.png,3,apple scab,Apple,381
+data/raw/images/train/apple_scab_google_0310.jpg,data/raw/annotations/train/apple_scab_google_0310.png,3,apple scab,Apple,382
+data/raw/images/train/apple_scab_google_0312.jpg,data/raw/annotations/train/apple_scab_google_0312.png,3,apple scab,Apple,383
+data/raw/images/train/apple_scab_google_0315.jpg,data/raw/annotations/train/apple_scab_google_0315.png,3,apple scab,Apple,384
+data/raw/images/train/apple_scab_google_0316.jpg,data/raw/annotations/train/apple_scab_google_0316.png,3,apple scab,Apple,385
+data/raw/images/train/apple_scab_google_0317.jpg,data/raw/annotations/train/apple_scab_google_0317.png,3,apple scab,Apple,386
+data/raw/images/train/apple_scab_google_0318.jpg,data/raw/annotations/train/apple_scab_google_0318.png,3,apple scab,Apple,387
+data/raw/images/train/apple_scab_google_0319.jpg,data/raw/annotations/train/apple_scab_google_0319.png,3,apple scab,Apple,388
+data/raw/images/train/apple_scab_google_0325.jpg,data/raw/annotations/train/apple_scab_google_0325.png,3,apple scab,Apple,389
+data/raw/images/train/apple_scab_google_0330.jpg,data/raw/annotations/train/apple_scab_google_0330.png,3,apple scab,Apple,390
+data/raw/images/train/apple_scab_google_0332.jpg,data/raw/annotations/train/apple_scab_google_0332.png,3,apple scab,Apple,391
+data/raw/images/train/apple_scab_google_0333.jpg,data/raw/annotations/train/apple_scab_google_0333.png,3,apple scab,Apple,392
+data/raw/images/train/apple_scab_google_0334.jpg,data/raw/annotations/train/apple_scab_google_0334.png,3,apple scab,Apple,393

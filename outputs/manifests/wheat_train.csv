@@ -1,0 +1,1243 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0002.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0002.png,103,wheat bacterial leaf streak (black chaff),Wheat,6385
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0013.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0013.png,103,wheat bacterial leaf streak (black chaff),Wheat,6386
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0059.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0059.png,103,wheat bacterial leaf streak (black chaff),Wheat,6387
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0169.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0169.png,103,wheat bacterial leaf streak (black chaff),Wheat,6388
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0184.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0184.png,103,wheat bacterial leaf streak (black chaff),Wheat,6389
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0206.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0206.png,103,wheat bacterial leaf streak (black chaff),Wheat,6390
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0215.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0215.png,103,wheat bacterial leaf streak (black chaff),Wheat,6391
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0218.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0218.png,103,wheat bacterial leaf streak (black chaff),Wheat,6392
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0226.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0226.png,103,wheat bacterial leaf streak (black chaff),Wheat,6393
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0234.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0234.png,103,wheat bacterial leaf streak (black chaff),Wheat,6394
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0245.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0245.png,103,wheat bacterial leaf streak (black chaff),Wheat,6395
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0256.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0256.png,103,wheat bacterial leaf streak (black chaff),Wheat,6396
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0266.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0266.png,103,wheat bacterial leaf streak (black chaff),Wheat,6397
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0271.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0271.png,103,wheat bacterial leaf streak (black chaff),Wheat,6398
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0277.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0277.png,103,wheat bacterial leaf streak (black chaff),Wheat,6399
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0281.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Baidu_0281.png,103,wheat bacterial leaf streak (black chaff),Wheat,6400
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0000.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0000.png,103,wheat bacterial leaf streak (black chaff),Wheat,6401
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0001.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0001.png,103,wheat bacterial leaf streak (black chaff),Wheat,6402
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0003.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0003.png,103,wheat bacterial leaf streak (black chaff),Wheat,6403
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0005.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0005.png,103,wheat bacterial leaf streak (black chaff),Wheat,6404
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0006.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0006.png,103,wheat bacterial leaf streak (black chaff),Wheat,6405
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0008.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0008.png,103,wheat bacterial leaf streak (black chaff),Wheat,6406
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0010.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0010.png,103,wheat bacterial leaf streak (black chaff),Wheat,6407
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0011.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0011.png,103,wheat bacterial leaf streak (black chaff),Wheat,6408
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0014.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0014.png,103,wheat bacterial leaf streak (black chaff),Wheat,6409
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0018.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0018.png,103,wheat bacterial leaf streak (black chaff),Wheat,6410
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0019.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0019.png,103,wheat bacterial leaf streak (black chaff),Wheat,6411
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0020.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0020.png,103,wheat bacterial leaf streak (black chaff),Wheat,6412
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0023.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0023.png,103,wheat bacterial leaf streak (black chaff),Wheat,6413
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0025.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0025.png,103,wheat bacterial leaf streak (black chaff),Wheat,6414
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0026.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0026.png,103,wheat bacterial leaf streak (black chaff),Wheat,6415
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0027.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0027.png,103,wheat bacterial leaf streak (black chaff),Wheat,6416
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0028.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0028.png,103,wheat bacterial leaf streak (black chaff),Wheat,6417
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0030.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0030.png,103,wheat bacterial leaf streak (black chaff),Wheat,6418
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0031.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0031.png,103,wheat bacterial leaf streak (black chaff),Wheat,6419
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0033.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Bing_0033.png,103,wheat bacterial leaf streak (black chaff),Wheat,6420
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0037.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0037.png,103,wheat bacterial leaf streak (black chaff),Wheat,6421
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0052.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0052.png,103,wheat bacterial leaf streak (black chaff),Wheat,6422
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0065.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0065.png,103,wheat bacterial leaf streak (black chaff),Wheat,6423
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0086.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0086.png,103,wheat bacterial leaf streak (black chaff),Wheat,6424
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0099.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0099.png,103,wheat bacterial leaf streak (black chaff),Wheat,6425
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0180.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0180.png,103,wheat bacterial leaf streak (black chaff),Wheat,6426
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0226.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0226.png,103,wheat bacterial leaf streak (black chaff),Wheat,6427
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0231.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0231.png,103,wheat bacterial leaf streak (black chaff),Wheat,6428
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0260.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0260.png,103,wheat bacterial leaf streak (black chaff),Wheat,6429
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0318.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0318.png,103,wheat bacterial leaf streak (black chaff),Wheat,6430
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0325.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0325.png,103,wheat bacterial leaf streak (black chaff),Wheat,6431
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0350.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0350.png,103,wheat bacterial leaf streak (black chaff),Wheat,6432
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0363.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0363.png,103,wheat bacterial leaf streak (black chaff),Wheat,6433
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0373.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0373.png,103,wheat bacterial leaf streak (black chaff),Wheat,6434
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0378.jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_Google_0378.png,103,wheat bacterial leaf streak (black chaff),Wheat,6435
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (1).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (1).png,103,wheat bacterial leaf streak (black chaff),Wheat,6436
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (11).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (11).png,103,wheat bacterial leaf streak (black chaff),Wheat,6437
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (13).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (13).png,103,wheat bacterial leaf streak (black chaff),Wheat,6438
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (15).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (15).png,103,wheat bacterial leaf streak (black chaff),Wheat,6439
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (16).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (16).png,103,wheat bacterial leaf streak (black chaff),Wheat,6440
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (17).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (17).png,103,wheat bacterial leaf streak (black chaff),Wheat,6441
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (18).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (18).png,103,wheat bacterial leaf streak (black chaff),Wheat,6442
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (19).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (19).png,103,wheat bacterial leaf streak (black chaff),Wheat,6443
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (20).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (20).png,103,wheat bacterial leaf streak (black chaff),Wheat,6444
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (21).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (21).png,103,wheat bacterial leaf streak (black chaff),Wheat,6445
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (22).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (22).png,103,wheat bacterial leaf streak (black chaff),Wheat,6446
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (24).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (24).png,103,wheat bacterial leaf streak (black chaff),Wheat,6447
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (26).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (26).png,103,wheat bacterial leaf streak (black chaff),Wheat,6448
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (4).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (4).png,103,wheat bacterial leaf streak (black chaff),Wheat,6449
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (5).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (5).png,103,wheat bacterial leaf streak (black chaff),Wheat,6450
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (6).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (6).png,103,wheat bacterial leaf streak (black chaff),Wheat,6451
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (7).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (7).png,103,wheat bacterial leaf streak (black chaff),Wheat,6452
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (8).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_black_chaff (8).png,103,wheat bacterial leaf streak (black chaff),Wheat,6453
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (1).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (1).png,103,wheat bacterial leaf streak (black chaff),Wheat,6454
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (11).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (11).png,103,wheat bacterial leaf streak (black chaff),Wheat,6455
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (12).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (12).png,103,wheat bacterial leaf streak (black chaff),Wheat,6456
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (13).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (13).png,103,wheat bacterial leaf streak (black chaff),Wheat,6457
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (16).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (16).png,103,wheat bacterial leaf streak (black chaff),Wheat,6458
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (17).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (17).png,103,wheat bacterial leaf streak (black chaff),Wheat,6459
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (18).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (18).png,103,wheat bacterial leaf streak (black chaff),Wheat,6460
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (19).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (19).png,103,wheat bacterial leaf streak (black chaff),Wheat,6461
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (2).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (2).png,103,wheat bacterial leaf streak (black chaff),Wheat,6462
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (3).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (3).png,103,wheat bacterial leaf streak (black chaff),Wheat,6463
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (4).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (4).png,103,wheat bacterial leaf streak (black chaff),Wheat,6464
+data/raw/images/train/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (7).jpg,data/raw/annotations/train/wheat_bacterial_leaf_streak_(black_chaff)_google_black_chaff (7).png,103,wheat bacterial leaf streak (black chaff),Wheat,6465
+data/raw/images/train/wheat_head_scab_Baidu_0003.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0003.png,104,wheat head scab,Wheat,6466
+data/raw/images/train/wheat_head_scab_Baidu_0006.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0006.png,104,wheat head scab,Wheat,6467
+data/raw/images/train/wheat_head_scab_Baidu_0008.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0008.png,104,wheat head scab,Wheat,6468
+data/raw/images/train/wheat_head_scab_Baidu_0019.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0019.png,104,wheat head scab,Wheat,6469
+data/raw/images/train/wheat_head_scab_Baidu_0030.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0030.png,104,wheat head scab,Wheat,6470
+data/raw/images/train/wheat_head_scab_Baidu_0035.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0035.png,104,wheat head scab,Wheat,6471
+data/raw/images/train/wheat_head_scab_Baidu_0036.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0036.png,104,wheat head scab,Wheat,6472
+data/raw/images/train/wheat_head_scab_Baidu_0037.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0037.png,104,wheat head scab,Wheat,6473
+data/raw/images/train/wheat_head_scab_Baidu_0045.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0045.png,104,wheat head scab,Wheat,6474
+data/raw/images/train/wheat_head_scab_Baidu_0058.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0058.png,104,wheat head scab,Wheat,6475
+data/raw/images/train/wheat_head_scab_Baidu_0066.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0066.png,104,wheat head scab,Wheat,6476
+data/raw/images/train/wheat_head_scab_Baidu_0070.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0070.png,104,wheat head scab,Wheat,6477
+data/raw/images/train/wheat_head_scab_Baidu_0071.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0071.png,104,wheat head scab,Wheat,6478
+data/raw/images/train/wheat_head_scab_Baidu_0072.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0072.png,104,wheat head scab,Wheat,6479
+data/raw/images/train/wheat_head_scab_Baidu_0074.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0074.png,104,wheat head scab,Wheat,6480
+data/raw/images/train/wheat_head_scab_Baidu_0077.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0077.png,104,wheat head scab,Wheat,6481
+data/raw/images/train/wheat_head_scab_Baidu_0078.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0078.png,104,wheat head scab,Wheat,6482
+data/raw/images/train/wheat_head_scab_Baidu_0080.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0080.png,104,wheat head scab,Wheat,6483
+data/raw/images/train/wheat_head_scab_Baidu_0082.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0082.png,104,wheat head scab,Wheat,6484
+data/raw/images/train/wheat_head_scab_Baidu_0085.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0085.png,104,wheat head scab,Wheat,6485
+data/raw/images/train/wheat_head_scab_Baidu_0087.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0087.png,104,wheat head scab,Wheat,6486
+data/raw/images/train/wheat_head_scab_Baidu_0089.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0089.png,104,wheat head scab,Wheat,6487
+data/raw/images/train/wheat_head_scab_Baidu_0090.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0090.png,104,wheat head scab,Wheat,6488
+data/raw/images/train/wheat_head_scab_Baidu_0091.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0091.png,104,wheat head scab,Wheat,6489
+data/raw/images/train/wheat_head_scab_Baidu_0092.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0092.png,104,wheat head scab,Wheat,6490
+data/raw/images/train/wheat_head_scab_Baidu_0094.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0094.png,104,wheat head scab,Wheat,6491
+data/raw/images/train/wheat_head_scab_Baidu_0095.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0095.png,104,wheat head scab,Wheat,6492
+data/raw/images/train/wheat_head_scab_Baidu_0097.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0097.png,104,wheat head scab,Wheat,6493
+data/raw/images/train/wheat_head_scab_Baidu_0109.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0109.png,104,wheat head scab,Wheat,6494
+data/raw/images/train/wheat_head_scab_Baidu_0112.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0112.png,104,wheat head scab,Wheat,6495
+data/raw/images/train/wheat_head_scab_Baidu_0121.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0121.png,104,wheat head scab,Wheat,6496
+data/raw/images/train/wheat_head_scab_Baidu_0128.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0128.png,104,wheat head scab,Wheat,6497
+data/raw/images/train/wheat_head_scab_Baidu_0129.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0129.png,104,wheat head scab,Wheat,6498
+data/raw/images/train/wheat_head_scab_Baidu_0131.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0131.png,104,wheat head scab,Wheat,6499
+data/raw/images/train/wheat_head_scab_Baidu_0139.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0139.png,104,wheat head scab,Wheat,6500
+data/raw/images/train/wheat_head_scab_Baidu_0176.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0176.png,104,wheat head scab,Wheat,6501
+data/raw/images/train/wheat_head_scab_Baidu_0182.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0182.png,104,wheat head scab,Wheat,6502
+data/raw/images/train/wheat_head_scab_Baidu_0186.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0186.png,104,wheat head scab,Wheat,6503
+data/raw/images/train/wheat_head_scab_Baidu_0192.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0192.png,104,wheat head scab,Wheat,6504
+data/raw/images/train/wheat_head_scab_Baidu_0194.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0194.png,104,wheat head scab,Wheat,6505
+data/raw/images/train/wheat_head_scab_Baidu_0197.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0197.png,104,wheat head scab,Wheat,6506
+data/raw/images/train/wheat_head_scab_Baidu_0201.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0201.png,104,wheat head scab,Wheat,6507
+data/raw/images/train/wheat_head_scab_Baidu_0202.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0202.png,104,wheat head scab,Wheat,6508
+data/raw/images/train/wheat_head_scab_Baidu_0206.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0206.png,104,wheat head scab,Wheat,6509
+data/raw/images/train/wheat_head_scab_Baidu_0215.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0215.png,104,wheat head scab,Wheat,6510
+data/raw/images/train/wheat_head_scab_Baidu_0233.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0233.png,104,wheat head scab,Wheat,6511
+data/raw/images/train/wheat_head_scab_Baidu_0244.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0244.png,104,wheat head scab,Wheat,6512
+data/raw/images/train/wheat_head_scab_Baidu_0247.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0247.png,104,wheat head scab,Wheat,6513
+data/raw/images/train/wheat_head_scab_Baidu_0253.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0253.png,104,wheat head scab,Wheat,6514
+data/raw/images/train/wheat_head_scab_Baidu_0254.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0254.png,104,wheat head scab,Wheat,6515
+data/raw/images/train/wheat_head_scab_Baidu_0257.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0257.png,104,wheat head scab,Wheat,6516
+data/raw/images/train/wheat_head_scab_Baidu_0259.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0259.png,104,wheat head scab,Wheat,6517
+data/raw/images/train/wheat_head_scab_Baidu_0262.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0262.png,104,wheat head scab,Wheat,6518
+data/raw/images/train/wheat_head_scab_Baidu_0271.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0271.png,104,wheat head scab,Wheat,6519
+data/raw/images/train/wheat_head_scab_Baidu_0276.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0276.png,104,wheat head scab,Wheat,6520
+data/raw/images/train/wheat_head_scab_Baidu_0279.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0279.png,104,wheat head scab,Wheat,6521
+data/raw/images/train/wheat_head_scab_Baidu_0289.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0289.png,104,wheat head scab,Wheat,6522
+data/raw/images/train/wheat_head_scab_Baidu_0291.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0291.png,104,wheat head scab,Wheat,6523
+data/raw/images/train/wheat_head_scab_Baidu_0296.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0296.png,104,wheat head scab,Wheat,6524
+data/raw/images/train/wheat_head_scab_Baidu_0303.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0303.png,104,wheat head scab,Wheat,6525
+data/raw/images/train/wheat_head_scab_Baidu_0321.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0321.png,104,wheat head scab,Wheat,6526
+data/raw/images/train/wheat_head_scab_Baidu_0322.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0322.png,104,wheat head scab,Wheat,6527
+data/raw/images/train/wheat_head_scab_Baidu_0344.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0344.png,104,wheat head scab,Wheat,6528
+data/raw/images/train/wheat_head_scab_Baidu_0364.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0364.png,104,wheat head scab,Wheat,6529
+data/raw/images/train/wheat_head_scab_Baidu_0365.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0365.png,104,wheat head scab,Wheat,6530
+data/raw/images/train/wheat_head_scab_Baidu_0380.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0380.png,104,wheat head scab,Wheat,6531
+data/raw/images/train/wheat_head_scab_Baidu_0383.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0383.png,104,wheat head scab,Wheat,6532
+data/raw/images/train/wheat_head_scab_Baidu_0399.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0399.png,104,wheat head scab,Wheat,6533
+data/raw/images/train/wheat_head_scab_Baidu_0403.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0403.png,104,wheat head scab,Wheat,6534
+data/raw/images/train/wheat_head_scab_Baidu_0405.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0405.png,104,wheat head scab,Wheat,6535
+data/raw/images/train/wheat_head_scab_Baidu_0418.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0418.png,104,wheat head scab,Wheat,6536
+data/raw/images/train/wheat_head_scab_Baidu_0424.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0424.png,104,wheat head scab,Wheat,6537
+data/raw/images/train/wheat_head_scab_Baidu_0428.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0428.png,104,wheat head scab,Wheat,6538
+data/raw/images/train/wheat_head_scab_Baidu_0435.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0435.png,104,wheat head scab,Wheat,6539
+data/raw/images/train/wheat_head_scab_Baidu_0436.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0436.png,104,wheat head scab,Wheat,6540
+data/raw/images/train/wheat_head_scab_Baidu_0438.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0438.png,104,wheat head scab,Wheat,6541
+data/raw/images/train/wheat_head_scab_Baidu_0451.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0451.png,104,wheat head scab,Wheat,6542
+data/raw/images/train/wheat_head_scab_Baidu_0456.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0456.png,104,wheat head scab,Wheat,6543
+data/raw/images/train/wheat_head_scab_Baidu_0457.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0457.png,104,wheat head scab,Wheat,6544
+data/raw/images/train/wheat_head_scab_Baidu_0462.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0462.png,104,wheat head scab,Wheat,6545
+data/raw/images/train/wheat_head_scab_Baidu_0465.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0465.png,104,wheat head scab,Wheat,6546
+data/raw/images/train/wheat_head_scab_Baidu_0468.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0468.png,104,wheat head scab,Wheat,6547
+data/raw/images/train/wheat_head_scab_Baidu_0484.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0484.png,104,wheat head scab,Wheat,6548
+data/raw/images/train/wheat_head_scab_Baidu_0495.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0495.png,104,wheat head scab,Wheat,6549
+data/raw/images/train/wheat_head_scab_Baidu_0496.jpg,data/raw/annotations/train/wheat_head_scab_Baidu_0496.png,104,wheat head scab,Wheat,6550
+data/raw/images/train/wheat_head_scab_Bing_0001.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0001.png,104,wheat head scab,Wheat,6551
+data/raw/images/train/wheat_head_scab_Bing_0002.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0002.png,104,wheat head scab,Wheat,6552
+data/raw/images/train/wheat_head_scab_Bing_0005.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0005.png,104,wheat head scab,Wheat,6553
+data/raw/images/train/wheat_head_scab_Bing_0007.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0007.png,104,wheat head scab,Wheat,6554
+data/raw/images/train/wheat_head_scab_Bing_0008.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0008.png,104,wheat head scab,Wheat,6555
+data/raw/images/train/wheat_head_scab_Bing_0009.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0009.png,104,wheat head scab,Wheat,6556
+data/raw/images/train/wheat_head_scab_Bing_0010.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0010.png,104,wheat head scab,Wheat,6557
+data/raw/images/train/wheat_head_scab_Bing_0011.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0011.png,104,wheat head scab,Wheat,6558
+data/raw/images/train/wheat_head_scab_Bing_0013.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0013.png,104,wheat head scab,Wheat,6559
+data/raw/images/train/wheat_head_scab_Bing_0014.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0014.png,104,wheat head scab,Wheat,6560
+data/raw/images/train/wheat_head_scab_Bing_0015.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0015.png,104,wheat head scab,Wheat,6561
+data/raw/images/train/wheat_head_scab_Bing_0017.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0017.png,104,wheat head scab,Wheat,6562
+data/raw/images/train/wheat_head_scab_Bing_0019.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0019.png,104,wheat head scab,Wheat,6563
+data/raw/images/train/wheat_head_scab_Bing_0021.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0021.png,104,wheat head scab,Wheat,6564
+data/raw/images/train/wheat_head_scab_Bing_0025.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0025.png,104,wheat head scab,Wheat,6565
+data/raw/images/train/wheat_head_scab_Bing_0027.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0027.png,104,wheat head scab,Wheat,6566
+data/raw/images/train/wheat_head_scab_Bing_0030.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0030.png,104,wheat head scab,Wheat,6567
+data/raw/images/train/wheat_head_scab_Bing_0034.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0034.png,104,wheat head scab,Wheat,6568
+data/raw/images/train/wheat_head_scab_Bing_0035.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0035.png,104,wheat head scab,Wheat,6569
+data/raw/images/train/wheat_head_scab_Bing_0036.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0036.png,104,wheat head scab,Wheat,6570
+data/raw/images/train/wheat_head_scab_Bing_0037.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0037.png,104,wheat head scab,Wheat,6571
+data/raw/images/train/wheat_head_scab_Bing_0039.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0039.png,104,wheat head scab,Wheat,6572
+data/raw/images/train/wheat_head_scab_Bing_0051.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0051.png,104,wheat head scab,Wheat,6573
+data/raw/images/train/wheat_head_scab_Bing_0052.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0052.png,104,wheat head scab,Wheat,6574
+data/raw/images/train/wheat_head_scab_Bing_0053.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0053.png,104,wheat head scab,Wheat,6575
+data/raw/images/train/wheat_head_scab_Bing_0056.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0056.png,104,wheat head scab,Wheat,6576
+data/raw/images/train/wheat_head_scab_Bing_0058.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0058.png,104,wheat head scab,Wheat,6577
+data/raw/images/train/wheat_head_scab_Bing_0067.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0067.png,104,wheat head scab,Wheat,6578
+data/raw/images/train/wheat_head_scab_Bing_0068.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0068.png,104,wheat head scab,Wheat,6579
+data/raw/images/train/wheat_head_scab_Bing_0069.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0069.png,104,wheat head scab,Wheat,6580
+data/raw/images/train/wheat_head_scab_Bing_0072.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0072.png,104,wheat head scab,Wheat,6581
+data/raw/images/train/wheat_head_scab_Bing_0077.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0077.png,104,wheat head scab,Wheat,6582
+data/raw/images/train/wheat_head_scab_Bing_0078.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0078.png,104,wheat head scab,Wheat,6583
+data/raw/images/train/wheat_head_scab_Bing_0079.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0079.png,104,wheat head scab,Wheat,6584
+data/raw/images/train/wheat_head_scab_Bing_0080.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0080.png,104,wheat head scab,Wheat,6585
+data/raw/images/train/wheat_head_scab_Bing_0081.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0081.png,104,wheat head scab,Wheat,6586
+data/raw/images/train/wheat_head_scab_Bing_0083.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0083.png,104,wheat head scab,Wheat,6587
+data/raw/images/train/wheat_head_scab_Bing_0084.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0084.png,104,wheat head scab,Wheat,6588
+data/raw/images/train/wheat_head_scab_Bing_0086.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0086.png,104,wheat head scab,Wheat,6589
+data/raw/images/train/wheat_head_scab_Bing_0088.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0088.png,104,wheat head scab,Wheat,6590
+data/raw/images/train/wheat_head_scab_Bing_0090.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0090.png,104,wheat head scab,Wheat,6591
+data/raw/images/train/wheat_head_scab_Bing_0091.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0091.png,104,wheat head scab,Wheat,6592
+data/raw/images/train/wheat_head_scab_Bing_0096.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0096.png,104,wheat head scab,Wheat,6593
+data/raw/images/train/wheat_head_scab_Bing_0097.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0097.png,104,wheat head scab,Wheat,6594
+data/raw/images/train/wheat_head_scab_Bing_0100.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0100.png,104,wheat head scab,Wheat,6595
+data/raw/images/train/wheat_head_scab_Bing_0102.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0102.png,104,wheat head scab,Wheat,6596
+data/raw/images/train/wheat_head_scab_Bing_0106.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0106.png,104,wheat head scab,Wheat,6597
+data/raw/images/train/wheat_head_scab_Bing_0109.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0109.png,104,wheat head scab,Wheat,6598
+data/raw/images/train/wheat_head_scab_Bing_0112.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0112.png,104,wheat head scab,Wheat,6599
+data/raw/images/train/wheat_head_scab_Bing_0114.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0114.png,104,wheat head scab,Wheat,6600
+data/raw/images/train/wheat_head_scab_Bing_0118.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0118.png,104,wheat head scab,Wheat,6601
+data/raw/images/train/wheat_head_scab_Bing_0126.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0126.png,104,wheat head scab,Wheat,6602
+data/raw/images/train/wheat_head_scab_Bing_0129.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0129.png,104,wheat head scab,Wheat,6603
+data/raw/images/train/wheat_head_scab_Bing_0130.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0130.png,104,wheat head scab,Wheat,6604
+data/raw/images/train/wheat_head_scab_Bing_0132.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0132.png,104,wheat head scab,Wheat,6605
+data/raw/images/train/wheat_head_scab_Bing_0134.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0134.png,104,wheat head scab,Wheat,6606
+data/raw/images/train/wheat_head_scab_Bing_0137.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0137.png,104,wheat head scab,Wheat,6607
+data/raw/images/train/wheat_head_scab_Bing_0142.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0142.png,104,wheat head scab,Wheat,6608
+data/raw/images/train/wheat_head_scab_Bing_0144.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0144.png,104,wheat head scab,Wheat,6609
+data/raw/images/train/wheat_head_scab_Bing_0156.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0156.png,104,wheat head scab,Wheat,6610
+data/raw/images/train/wheat_head_scab_Bing_0163.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0163.png,104,wheat head scab,Wheat,6611
+data/raw/images/train/wheat_head_scab_Bing_0165.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0165.png,104,wheat head scab,Wheat,6612
+data/raw/images/train/wheat_head_scab_Bing_0172.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0172.png,104,wheat head scab,Wheat,6613
+data/raw/images/train/wheat_head_scab_Bing_0174.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0174.png,104,wheat head scab,Wheat,6614
+data/raw/images/train/wheat_head_scab_Bing_0175.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0175.png,104,wheat head scab,Wheat,6615
+data/raw/images/train/wheat_head_scab_Bing_0182.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0182.png,104,wheat head scab,Wheat,6616
+data/raw/images/train/wheat_head_scab_Bing_0184.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0184.png,104,wheat head scab,Wheat,6617
+data/raw/images/train/wheat_head_scab_Bing_0190.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0190.png,104,wheat head scab,Wheat,6618
+data/raw/images/train/wheat_head_scab_Bing_0192.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0192.png,104,wheat head scab,Wheat,6619
+data/raw/images/train/wheat_head_scab_Bing_0196.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0196.png,104,wheat head scab,Wheat,6620
+data/raw/images/train/wheat_head_scab_Bing_0198.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0198.png,104,wheat head scab,Wheat,6621
+data/raw/images/train/wheat_head_scab_Bing_0201.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0201.png,104,wheat head scab,Wheat,6622
+data/raw/images/train/wheat_head_scab_Bing_0202.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0202.png,104,wheat head scab,Wheat,6623
+data/raw/images/train/wheat_head_scab_Bing_0209.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0209.png,104,wheat head scab,Wheat,6624
+data/raw/images/train/wheat_head_scab_Bing_0211.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0211.png,104,wheat head scab,Wheat,6625
+data/raw/images/train/wheat_head_scab_Bing_0214.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0214.png,104,wheat head scab,Wheat,6626
+data/raw/images/train/wheat_head_scab_Bing_0216.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0216.png,104,wheat head scab,Wheat,6627
+data/raw/images/train/wheat_head_scab_Bing_0217.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0217.png,104,wheat head scab,Wheat,6628
+data/raw/images/train/wheat_head_scab_Bing_0218.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0218.png,104,wheat head scab,Wheat,6629
+data/raw/images/train/wheat_head_scab_Bing_0228.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0228.png,104,wheat head scab,Wheat,6630
+data/raw/images/train/wheat_head_scab_Bing_0229.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0229.png,104,wheat head scab,Wheat,6631
+data/raw/images/train/wheat_head_scab_Bing_0232.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0232.png,104,wheat head scab,Wheat,6632
+data/raw/images/train/wheat_head_scab_Bing_0234.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0234.png,104,wheat head scab,Wheat,6633
+data/raw/images/train/wheat_head_scab_Bing_0242.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0242.png,104,wheat head scab,Wheat,6634
+data/raw/images/train/wheat_head_scab_Bing_0244.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0244.png,104,wheat head scab,Wheat,6635
+data/raw/images/train/wheat_head_scab_Bing_0246.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0246.png,104,wheat head scab,Wheat,6636
+data/raw/images/train/wheat_head_scab_Bing_0248.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0248.png,104,wheat head scab,Wheat,6637
+data/raw/images/train/wheat_head_scab_Bing_0258.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0258.png,104,wheat head scab,Wheat,6638
+data/raw/images/train/wheat_head_scab_Bing_0269.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0269.png,104,wheat head scab,Wheat,6639
+data/raw/images/train/wheat_head_scab_Bing_0271.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0271.png,104,wheat head scab,Wheat,6640
+data/raw/images/train/wheat_head_scab_Bing_0276.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0276.png,104,wheat head scab,Wheat,6641
+data/raw/images/train/wheat_head_scab_Bing_0284.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0284.png,104,wheat head scab,Wheat,6642
+data/raw/images/train/wheat_head_scab_Bing_0286.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0286.png,104,wheat head scab,Wheat,6643
+data/raw/images/train/wheat_head_scab_Bing_0301.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0301.png,104,wheat head scab,Wheat,6644
+data/raw/images/train/wheat_head_scab_Bing_0302.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0302.png,104,wheat head scab,Wheat,6645
+data/raw/images/train/wheat_head_scab_Bing_0303.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0303.png,104,wheat head scab,Wheat,6646
+data/raw/images/train/wheat_head_scab_Bing_0307.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0307.png,104,wheat head scab,Wheat,6647
+data/raw/images/train/wheat_head_scab_Bing_0308.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0308.png,104,wheat head scab,Wheat,6648
+data/raw/images/train/wheat_head_scab_Bing_0315.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0315.png,104,wheat head scab,Wheat,6649
+data/raw/images/train/wheat_head_scab_Bing_0316.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0316.png,104,wheat head scab,Wheat,6650
+data/raw/images/train/wheat_head_scab_Bing_0329.jpg,data/raw/annotations/train/wheat_head_scab_Bing_0329.png,104,wheat head scab,Wheat,6651
+data/raw/images/train/wheat_head_scab_Google_0020.jpg,data/raw/annotations/train/wheat_head_scab_Google_0020.png,104,wheat head scab,Wheat,6652
+data/raw/images/train/wheat_head_scab_Google_0024.jpg,data/raw/annotations/train/wheat_head_scab_Google_0024.png,104,wheat head scab,Wheat,6653
+data/raw/images/train/wheat_head_scab_Google_0027.jpg,data/raw/annotations/train/wheat_head_scab_Google_0027.png,104,wheat head scab,Wheat,6654
+data/raw/images/train/wheat_head_scab_Google_0033.jpg,data/raw/annotations/train/wheat_head_scab_Google_0033.png,104,wheat head scab,Wheat,6655
+data/raw/images/train/wheat_head_scab_Google_0042.jpg,data/raw/annotations/train/wheat_head_scab_Google_0042.png,104,wheat head scab,Wheat,6656
+data/raw/images/train/wheat_head_scab_Google_0044.jpg,data/raw/annotations/train/wheat_head_scab_Google_0044.png,104,wheat head scab,Wheat,6657
+data/raw/images/train/wheat_head_scab_Google_0049.jpg,data/raw/annotations/train/wheat_head_scab_Google_0049.png,104,wheat head scab,Wheat,6658
+data/raw/images/train/wheat_head_scab_Google_0068.jpg,data/raw/annotations/train/wheat_head_scab_Google_0068.png,104,wheat head scab,Wheat,6659
+data/raw/images/train/wheat_head_scab_Google_0082.jpg,data/raw/annotations/train/wheat_head_scab_Google_0082.png,104,wheat head scab,Wheat,6660
+data/raw/images/train/wheat_head_scab_Google_0087.jpg,data/raw/annotations/train/wheat_head_scab_Google_0087.png,104,wheat head scab,Wheat,6661
+data/raw/images/train/wheat_head_scab_Google_0088.jpg,data/raw/annotations/train/wheat_head_scab_Google_0088.png,104,wheat head scab,Wheat,6662
+data/raw/images/train/wheat_head_scab_Google_0090.jpg,data/raw/annotations/train/wheat_head_scab_Google_0090.png,104,wheat head scab,Wheat,6663
+data/raw/images/train/wheat_head_scab_Google_0097.jpg,data/raw/annotations/train/wheat_head_scab_Google_0097.png,104,wheat head scab,Wheat,6664
+data/raw/images/train/wheat_head_scab_Google_0105.jpg,data/raw/annotations/train/wheat_head_scab_Google_0105.png,104,wheat head scab,Wheat,6665
+data/raw/images/train/wheat_head_scab_Google_0106.jpg,data/raw/annotations/train/wheat_head_scab_Google_0106.png,104,wheat head scab,Wheat,6666
+data/raw/images/train/wheat_head_scab_Google_0114.jpg,data/raw/annotations/train/wheat_head_scab_Google_0114.png,104,wheat head scab,Wheat,6667
+data/raw/images/train/wheat_head_scab_Google_0126.jpg,data/raw/annotations/train/wheat_head_scab_Google_0126.png,104,wheat head scab,Wheat,6668
+data/raw/images/train/wheat_head_scab_Google_0128.jpg,data/raw/annotations/train/wheat_head_scab_Google_0128.png,104,wheat head scab,Wheat,6669
+data/raw/images/train/wheat_head_scab_Google_0129.jpg,data/raw/annotations/train/wheat_head_scab_Google_0129.png,104,wheat head scab,Wheat,6670
+data/raw/images/train/wheat_head_scab_Google_0131.jpg,data/raw/annotations/train/wheat_head_scab_Google_0131.png,104,wheat head scab,Wheat,6671
+data/raw/images/train/wheat_head_scab_Google_0135.jpg,data/raw/annotations/train/wheat_head_scab_Google_0135.png,104,wheat head scab,Wheat,6672
+data/raw/images/train/wheat_head_scab_Google_0168.jpg,data/raw/annotations/train/wheat_head_scab_Google_0168.png,104,wheat head scab,Wheat,6673
+data/raw/images/train/wheat_head_scab_Google_0180.jpg,data/raw/annotations/train/wheat_head_scab_Google_0180.png,104,wheat head scab,Wheat,6674
+data/raw/images/train/wheat_head_scab_Google_0181.jpg,data/raw/annotations/train/wheat_head_scab_Google_0181.png,104,wheat head scab,Wheat,6675
+data/raw/images/train/wheat_head_scab_Google_0182.jpg,data/raw/annotations/train/wheat_head_scab_Google_0182.png,104,wheat head scab,Wheat,6676
+data/raw/images/train/wheat_head_scab_Google_0190.jpg,data/raw/annotations/train/wheat_head_scab_Google_0190.png,104,wheat head scab,Wheat,6677
+data/raw/images/train/wheat_head_scab_Google_0196.jpg,data/raw/annotations/train/wheat_head_scab_Google_0196.png,104,wheat head scab,Wheat,6678
+data/raw/images/train/wheat_head_scab_Google_0229.jpg,data/raw/annotations/train/wheat_head_scab_Google_0229.png,104,wheat head scab,Wheat,6679
+data/raw/images/train/wheat_head_scab_Google_0236.jpg,data/raw/annotations/train/wheat_head_scab_Google_0236.png,104,wheat head scab,Wheat,6680
+data/raw/images/train/wheat_head_scab_Google_0253.jpg,data/raw/annotations/train/wheat_head_scab_Google_0253.png,104,wheat head scab,Wheat,6681
+data/raw/images/train/wheat_head_scab_Google_0258.jpg,data/raw/annotations/train/wheat_head_scab_Google_0258.png,104,wheat head scab,Wheat,6682
+data/raw/images/train/wheat_head_scab_Google_0274.jpg,data/raw/annotations/train/wheat_head_scab_Google_0274.png,104,wheat head scab,Wheat,6683
+data/raw/images/train/wheat_head_scab_Google_0278.jpg,data/raw/annotations/train/wheat_head_scab_Google_0278.png,104,wheat head scab,Wheat,6684
+data/raw/images/train/wheat_head_scab_Google_0331.jpg,data/raw/annotations/train/wheat_head_scab_Google_0331.png,104,wheat head scab,Wheat,6685
+data/raw/images/train/wheat_head_scab_Google_0340.jpg,data/raw/annotations/train/wheat_head_scab_Google_0340.png,104,wheat head scab,Wheat,6686
+data/raw/images/train/wheat_leaf_rust_Baidu_0000.jpg,data/raw/annotations/train/wheat_leaf_rust_Baidu_0000.png,105,wheat leaf rust,Wheat,6687
+data/raw/images/train/wheat_leaf_rust_Baidu_0004.jpg,data/raw/annotations/train/wheat_leaf_rust_Baidu_0004.png,105,wheat leaf rust,Wheat,6688
+data/raw/images/train/wheat_leaf_rust_Baidu_0009.jpg,data/raw/annotations/train/wheat_leaf_rust_Baidu_0009.png,105,wheat leaf rust,Wheat,6689
+data/raw/images/train/wheat_leaf_rust_Baidu_0013.jpg,data/raw/annotations/train/wheat_leaf_rust_Baidu_0013.png,105,wheat leaf rust,Wheat,6690
+data/raw/images/train/wheat_leaf_rust_Baidu_0017.jpg,data/raw/annotations/train/wheat_leaf_rust_Baidu_0017.png,105,wheat leaf rust,Wheat,6691
+data/raw/images/train/wheat_leaf_rust_Baidu_0019.jpg,data/raw/annotations/train/wheat_leaf_rust_Baidu_0019.png,105,wheat leaf rust,Wheat,6692
+data/raw/images/train/wheat_leaf_rust_Baidu_0027.jpg,data/raw/annotations/train/wheat_leaf_rust_Baidu_0027.png,105,wheat leaf rust,Wheat,6693
+data/raw/images/train/wheat_leaf_rust_Baidu_0030.jpg,data/raw/annotations/train/wheat_leaf_rust_Baidu_0030.png,105,wheat leaf rust,Wheat,6694
+data/raw/images/train/wheat_leaf_rust_Baidu_0032.jpg,data/raw/annotations/train/wheat_leaf_rust_Baidu_0032.png,105,wheat leaf rust,Wheat,6695
+data/raw/images/train/wheat_leaf_rust_Baidu_0051.jpg,data/raw/annotations/train/wheat_leaf_rust_Baidu_0051.png,105,wheat leaf rust,Wheat,6696
+data/raw/images/train/wheat_leaf_rust_Baidu_0053.jpg,data/raw/annotations/train/wheat_leaf_rust_Baidu_0053.png,105,wheat leaf rust,Wheat,6697
+data/raw/images/train/wheat_leaf_rust_Baidu_0080.jpg,data/raw/annotations/train/wheat_leaf_rust_Baidu_0080.png,105,wheat leaf rust,Wheat,6698
+data/raw/images/train/wheat_leaf_rust_Baidu_0081.jpg,data/raw/annotations/train/wheat_leaf_rust_Baidu_0081.png,105,wheat leaf rust,Wheat,6699
+data/raw/images/train/wheat_leaf_rust_Baidu_0112.jpg,data/raw/annotations/train/wheat_leaf_rust_Baidu_0112.png,105,wheat leaf rust,Wheat,6700
+data/raw/images/train/wheat_leaf_rust_Baidu_0151.jpg,data/raw/annotations/train/wheat_leaf_rust_Baidu_0151.png,105,wheat leaf rust,Wheat,6701
+data/raw/images/train/wheat_leaf_rust_Baidu_0197.jpg,data/raw/annotations/train/wheat_leaf_rust_Baidu_0197.png,105,wheat leaf rust,Wheat,6702
+data/raw/images/train/wheat_leaf_rust_Baidu_0207.jpg,data/raw/annotations/train/wheat_leaf_rust_Baidu_0207.png,105,wheat leaf rust,Wheat,6703
+data/raw/images/train/wheat_leaf_rust_Baidu_0216.jpg,data/raw/annotations/train/wheat_leaf_rust_Baidu_0216.png,105,wheat leaf rust,Wheat,6704
+data/raw/images/train/wheat_leaf_rust_Baidu_0233.jpg,data/raw/annotations/train/wheat_leaf_rust_Baidu_0233.png,105,wheat leaf rust,Wheat,6705
+data/raw/images/train/wheat_leaf_rust_Baidu_0266.jpg,data/raw/annotations/train/wheat_leaf_rust_Baidu_0266.png,105,wheat leaf rust,Wheat,6706
+data/raw/images/train/wheat_leaf_rust_Baidu_0320.jpg,data/raw/annotations/train/wheat_leaf_rust_Baidu_0320.png,105,wheat leaf rust,Wheat,6707
+data/raw/images/train/wheat_leaf_rust_Baidu_0360.jpg,data/raw/annotations/train/wheat_leaf_rust_Baidu_0360.png,105,wheat leaf rust,Wheat,6708
+data/raw/images/train/wheat_leaf_rust_Baidu_0487.jpg,data/raw/annotations/train/wheat_leaf_rust_Baidu_0487.png,105,wheat leaf rust,Wheat,6709
+data/raw/images/train/wheat_leaf_rust_Baidu_0499.jpg,data/raw/annotations/train/wheat_leaf_rust_Baidu_0499.png,105,wheat leaf rust,Wheat,6710
+data/raw/images/train/wheat_leaf_rust_Bing_0000.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0000.png,105,wheat leaf rust,Wheat,6711
+data/raw/images/train/wheat_leaf_rust_Bing_0001.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0001.png,105,wheat leaf rust,Wheat,6712
+data/raw/images/train/wheat_leaf_rust_Bing_0002.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0002.png,105,wheat leaf rust,Wheat,6713
+data/raw/images/train/wheat_leaf_rust_Bing_0003.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0003.png,105,wheat leaf rust,Wheat,6714
+data/raw/images/train/wheat_leaf_rust_Bing_0004.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0004.png,105,wheat leaf rust,Wheat,6715
+data/raw/images/train/wheat_leaf_rust_Bing_0006.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0006.png,105,wheat leaf rust,Wheat,6716
+data/raw/images/train/wheat_leaf_rust_Bing_0007.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0007.png,105,wheat leaf rust,Wheat,6717
+data/raw/images/train/wheat_leaf_rust_Bing_0009.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0009.png,105,wheat leaf rust,Wheat,6718
+data/raw/images/train/wheat_leaf_rust_Bing_0010.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0010.png,105,wheat leaf rust,Wheat,6719
+data/raw/images/train/wheat_leaf_rust_Bing_0011.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0011.png,105,wheat leaf rust,Wheat,6720
+data/raw/images/train/wheat_leaf_rust_Bing_0012.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0012.png,105,wheat leaf rust,Wheat,6721
+data/raw/images/train/wheat_leaf_rust_Bing_0013.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0013.png,105,wheat leaf rust,Wheat,6722
+data/raw/images/train/wheat_leaf_rust_Bing_0014.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0014.png,105,wheat leaf rust,Wheat,6723
+data/raw/images/train/wheat_leaf_rust_Bing_0015.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0015.png,105,wheat leaf rust,Wheat,6724
+data/raw/images/train/wheat_leaf_rust_Bing_0016.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0016.png,105,wheat leaf rust,Wheat,6725
+data/raw/images/train/wheat_leaf_rust_Bing_0024.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0024.png,105,wheat leaf rust,Wheat,6726
+data/raw/images/train/wheat_leaf_rust_Bing_0026.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0026.png,105,wheat leaf rust,Wheat,6727
+data/raw/images/train/wheat_leaf_rust_Bing_0027.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0027.png,105,wheat leaf rust,Wheat,6728
+data/raw/images/train/wheat_leaf_rust_Bing_0028.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0028.png,105,wheat leaf rust,Wheat,6729
+data/raw/images/train/wheat_leaf_rust_Bing_0030.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0030.png,105,wheat leaf rust,Wheat,6730
+data/raw/images/train/wheat_leaf_rust_Bing_0039.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0039.png,105,wheat leaf rust,Wheat,6731
+data/raw/images/train/wheat_leaf_rust_Bing_0040.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0040.png,105,wheat leaf rust,Wheat,6732
+data/raw/images/train/wheat_leaf_rust_Bing_0041.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0041.png,105,wheat leaf rust,Wheat,6733
+data/raw/images/train/wheat_leaf_rust_Bing_0043.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0043.png,105,wheat leaf rust,Wheat,6734
+data/raw/images/train/wheat_leaf_rust_Bing_0044.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0044.png,105,wheat leaf rust,Wheat,6735
+data/raw/images/train/wheat_leaf_rust_Bing_0045.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0045.png,105,wheat leaf rust,Wheat,6736
+data/raw/images/train/wheat_leaf_rust_Bing_0048.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0048.png,105,wheat leaf rust,Wheat,6737
+data/raw/images/train/wheat_leaf_rust_Bing_0049.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0049.png,105,wheat leaf rust,Wheat,6738
+data/raw/images/train/wheat_leaf_rust_Bing_0051.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0051.png,105,wheat leaf rust,Wheat,6739
+data/raw/images/train/wheat_leaf_rust_Bing_0053.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0053.png,105,wheat leaf rust,Wheat,6740
+data/raw/images/train/wheat_leaf_rust_Bing_0056.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0056.png,105,wheat leaf rust,Wheat,6741
+data/raw/images/train/wheat_leaf_rust_Bing_0058.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0058.png,105,wheat leaf rust,Wheat,6742
+data/raw/images/train/wheat_leaf_rust_Bing_0059.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0059.png,105,wheat leaf rust,Wheat,6743
+data/raw/images/train/wheat_leaf_rust_Bing_0060.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0060.png,105,wheat leaf rust,Wheat,6744
+data/raw/images/train/wheat_leaf_rust_Bing_0061.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0061.png,105,wheat leaf rust,Wheat,6745
+data/raw/images/train/wheat_leaf_rust_Bing_0062.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0062.png,105,wheat leaf rust,Wheat,6746
+data/raw/images/train/wheat_leaf_rust_Bing_0064.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0064.png,105,wheat leaf rust,Wheat,6747
+data/raw/images/train/wheat_leaf_rust_Bing_0066.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0066.png,105,wheat leaf rust,Wheat,6748
+data/raw/images/train/wheat_leaf_rust_Bing_0067.jpg,data/raw/annotations/train/wheat_leaf_rust_Bing_0067.png,105,wheat leaf rust,Wheat,6749
+data/raw/images/train/wheat_leaf_rust_Google_0003.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0003.png,105,wheat leaf rust,Wheat,6750
+data/raw/images/train/wheat_leaf_rust_Google_0009.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0009.png,105,wheat leaf rust,Wheat,6751
+data/raw/images/train/wheat_leaf_rust_Google_0038.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0038.png,105,wheat leaf rust,Wheat,6752
+data/raw/images/train/wheat_leaf_rust_Google_0044.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0044.png,105,wheat leaf rust,Wheat,6753
+data/raw/images/train/wheat_leaf_rust_Google_0066.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0066.png,105,wheat leaf rust,Wheat,6754
+data/raw/images/train/wheat_leaf_rust_Google_0079.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0079.png,105,wheat leaf rust,Wheat,6755
+data/raw/images/train/wheat_leaf_rust_Google_0098.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0098.png,105,wheat leaf rust,Wheat,6756
+data/raw/images/train/wheat_leaf_rust_Google_0127.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0127.png,105,wheat leaf rust,Wheat,6757
+data/raw/images/train/wheat_leaf_rust_Google_0130.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0130.png,105,wheat leaf rust,Wheat,6758
+data/raw/images/train/wheat_leaf_rust_Google_0139.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0139.png,105,wheat leaf rust,Wheat,6759
+data/raw/images/train/wheat_leaf_rust_Google_0165.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0165.png,105,wheat leaf rust,Wheat,6760
+data/raw/images/train/wheat_leaf_rust_Google_0174.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0174.png,105,wheat leaf rust,Wheat,6761
+data/raw/images/train/wheat_leaf_rust_Google_0186.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0186.png,105,wheat leaf rust,Wheat,6762
+data/raw/images/train/wheat_leaf_rust_Google_0227.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0227.png,105,wheat leaf rust,Wheat,6763
+data/raw/images/train/wheat_leaf_rust_Google_0235.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0235.png,105,wheat leaf rust,Wheat,6764
+data/raw/images/train/wheat_leaf_rust_Google_0244.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0244.png,105,wheat leaf rust,Wheat,6765
+data/raw/images/train/wheat_leaf_rust_Google_0263.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0263.png,105,wheat leaf rust,Wheat,6766
+data/raw/images/train/wheat_leaf_rust_Google_0266.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0266.png,105,wheat leaf rust,Wheat,6767
+data/raw/images/train/wheat_leaf_rust_Google_0288.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0288.png,105,wheat leaf rust,Wheat,6768
+data/raw/images/train/wheat_leaf_rust_Google_0307.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0307.png,105,wheat leaf rust,Wheat,6769
+data/raw/images/train/wheat_leaf_rust_Google_0321.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0321.png,105,wheat leaf rust,Wheat,6770
+data/raw/images/train/wheat_leaf_rust_Google_0329.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0329.png,105,wheat leaf rust,Wheat,6771
+data/raw/images/train/wheat_leaf_rust_Google_0342.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0342.png,105,wheat leaf rust,Wheat,6772
+data/raw/images/train/wheat_leaf_rust_Google_0355.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0355.png,105,wheat leaf rust,Wheat,6773
+data/raw/images/train/wheat_leaf_rust_Google_0366.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0366.png,105,wheat leaf rust,Wheat,6774
+data/raw/images/train/wheat_leaf_rust_Google_0367.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0367.png,105,wheat leaf rust,Wheat,6775
+data/raw/images/train/wheat_leaf_rust_Google_0375.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0375.png,105,wheat leaf rust,Wheat,6776
+data/raw/images/train/wheat_leaf_rust_Google_0382.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0382.png,105,wheat leaf rust,Wheat,6777
+data/raw/images/train/wheat_leaf_rust_Google_0387.jpg,data/raw/annotations/train/wheat_leaf_rust_Google_0387.png,105,wheat leaf rust,Wheat,6778
+data/raw/images/train/wheat_loose_smut_Baidu_0000.jpg,data/raw/annotations/train/wheat_loose_smut_Baidu_0000.png,106,wheat loose smut,Wheat,6779
+data/raw/images/train/wheat_loose_smut_Baidu_0001.jpg,data/raw/annotations/train/wheat_loose_smut_Baidu_0001.png,106,wheat loose smut,Wheat,6780
+data/raw/images/train/wheat_loose_smut_Baidu_0002.jpg,data/raw/annotations/train/wheat_loose_smut_Baidu_0002.png,106,wheat loose smut,Wheat,6781
+data/raw/images/train/wheat_loose_smut_Baidu_0003.jpg,data/raw/annotations/train/wheat_loose_smut_Baidu_0003.png,106,wheat loose smut,Wheat,6782
+data/raw/images/train/wheat_loose_smut_Baidu_0004.jpg,data/raw/annotations/train/wheat_loose_smut_Baidu_0004.png,106,wheat loose smut,Wheat,6783
+data/raw/images/train/wheat_loose_smut_Baidu_0005.jpg,data/raw/annotations/train/wheat_loose_smut_Baidu_0005.png,106,wheat loose smut,Wheat,6784
+data/raw/images/train/wheat_loose_smut_Baidu_0011.jpg,data/raw/annotations/train/wheat_loose_smut_Baidu_0011.png,106,wheat loose smut,Wheat,6785
+data/raw/images/train/wheat_loose_smut_Baidu_0012.jpg,data/raw/annotations/train/wheat_loose_smut_Baidu_0012.png,106,wheat loose smut,Wheat,6786
+data/raw/images/train/wheat_loose_smut_Baidu_0014.jpg,data/raw/annotations/train/wheat_loose_smut_Baidu_0014.png,106,wheat loose smut,Wheat,6787
+data/raw/images/train/wheat_loose_smut_Baidu_0018.jpg,data/raw/annotations/train/wheat_loose_smut_Baidu_0018.png,106,wheat loose smut,Wheat,6788
+data/raw/images/train/wheat_loose_smut_Baidu_0024.jpg,data/raw/annotations/train/wheat_loose_smut_Baidu_0024.png,106,wheat loose smut,Wheat,6789
+data/raw/images/train/wheat_loose_smut_Baidu_0042.jpg,data/raw/annotations/train/wheat_loose_smut_Baidu_0042.png,106,wheat loose smut,Wheat,6790
+data/raw/images/train/wheat_loose_smut_Baidu_0052.jpg,data/raw/annotations/train/wheat_loose_smut_Baidu_0052.png,106,wheat loose smut,Wheat,6791
+data/raw/images/train/wheat_loose_smut_Bing_0001.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0001.png,106,wheat loose smut,Wheat,6792
+data/raw/images/train/wheat_loose_smut_Bing_0006.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0006.png,106,wheat loose smut,Wheat,6793
+data/raw/images/train/wheat_loose_smut_Bing_0013.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0013.png,106,wheat loose smut,Wheat,6794
+data/raw/images/train/wheat_loose_smut_Bing_0015.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0015.png,106,wheat loose smut,Wheat,6795
+data/raw/images/train/wheat_loose_smut_Bing_0017.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0017.png,106,wheat loose smut,Wheat,6796
+data/raw/images/train/wheat_loose_smut_Bing_0019.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0019.png,106,wheat loose smut,Wheat,6797
+data/raw/images/train/wheat_loose_smut_Bing_0021.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0021.png,106,wheat loose smut,Wheat,6798
+data/raw/images/train/wheat_loose_smut_Bing_0023.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0023.png,106,wheat loose smut,Wheat,6799
+data/raw/images/train/wheat_loose_smut_Bing_0024.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0024.png,106,wheat loose smut,Wheat,6800
+data/raw/images/train/wheat_loose_smut_Bing_0025.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0025.png,106,wheat loose smut,Wheat,6801
+data/raw/images/train/wheat_loose_smut_Bing_0031.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0031.png,106,wheat loose smut,Wheat,6802
+data/raw/images/train/wheat_loose_smut_Bing_0032.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0032.png,106,wheat loose smut,Wheat,6803
+data/raw/images/train/wheat_loose_smut_Bing_0033.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0033.png,106,wheat loose smut,Wheat,6804
+data/raw/images/train/wheat_loose_smut_Bing_0034.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0034.png,106,wheat loose smut,Wheat,6805
+data/raw/images/train/wheat_loose_smut_Bing_0047.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0047.png,106,wheat loose smut,Wheat,6806
+data/raw/images/train/wheat_loose_smut_Bing_0048.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0048.png,106,wheat loose smut,Wheat,6807
+data/raw/images/train/wheat_loose_smut_Bing_0049.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0049.png,106,wheat loose smut,Wheat,6808
+data/raw/images/train/wheat_loose_smut_Bing_0054.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0054.png,106,wheat loose smut,Wheat,6809
+data/raw/images/train/wheat_loose_smut_Bing_0056.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0056.png,106,wheat loose smut,Wheat,6810
+data/raw/images/train/wheat_loose_smut_Bing_0067.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0067.png,106,wheat loose smut,Wheat,6811
+data/raw/images/train/wheat_loose_smut_Bing_0070.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0070.png,106,wheat loose smut,Wheat,6812
+data/raw/images/train/wheat_loose_smut_Bing_0072.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0072.png,106,wheat loose smut,Wheat,6813
+data/raw/images/train/wheat_loose_smut_Bing_0075.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0075.png,106,wheat loose smut,Wheat,6814
+data/raw/images/train/wheat_loose_smut_Bing_0076.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0076.png,106,wheat loose smut,Wheat,6815
+data/raw/images/train/wheat_loose_smut_Bing_0077.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0077.png,106,wheat loose smut,Wheat,6816
+data/raw/images/train/wheat_loose_smut_Bing_0078.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0078.png,106,wheat loose smut,Wheat,6817
+data/raw/images/train/wheat_loose_smut_Bing_0079.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0079.png,106,wheat loose smut,Wheat,6818
+data/raw/images/train/wheat_loose_smut_Bing_0083.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0083.png,106,wheat loose smut,Wheat,6819
+data/raw/images/train/wheat_loose_smut_Bing_0090.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0090.png,106,wheat loose smut,Wheat,6820
+data/raw/images/train/wheat_loose_smut_Bing_0091.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0091.png,106,wheat loose smut,Wheat,6821
+data/raw/images/train/wheat_loose_smut_Bing_0092.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0092.png,106,wheat loose smut,Wheat,6822
+data/raw/images/train/wheat_loose_smut_Bing_0093.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0093.png,106,wheat loose smut,Wheat,6823
+data/raw/images/train/wheat_loose_smut_Bing_0096.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0096.png,106,wheat loose smut,Wheat,6824
+data/raw/images/train/wheat_loose_smut_Bing_0100.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0100.png,106,wheat loose smut,Wheat,6825
+data/raw/images/train/wheat_loose_smut_Bing_0103.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0103.png,106,wheat loose smut,Wheat,6826
+data/raw/images/train/wheat_loose_smut_Bing_0104.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0104.png,106,wheat loose smut,Wheat,6827
+data/raw/images/train/wheat_loose_smut_Bing_0105.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0105.png,106,wheat loose smut,Wheat,6828
+data/raw/images/train/wheat_loose_smut_Bing_0111.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0111.png,106,wheat loose smut,Wheat,6829
+data/raw/images/train/wheat_loose_smut_Bing_0112.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0112.png,106,wheat loose smut,Wheat,6830
+data/raw/images/train/wheat_loose_smut_Bing_0115.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0115.png,106,wheat loose smut,Wheat,6831
+data/raw/images/train/wheat_loose_smut_Bing_0120.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0120.png,106,wheat loose smut,Wheat,6832
+data/raw/images/train/wheat_loose_smut_Bing_0121.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0121.png,106,wheat loose smut,Wheat,6833
+data/raw/images/train/wheat_loose_smut_Bing_0124.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0124.png,106,wheat loose smut,Wheat,6834
+data/raw/images/train/wheat_loose_smut_Bing_0126.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0126.png,106,wheat loose smut,Wheat,6835
+data/raw/images/train/wheat_loose_smut_Bing_0127.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0127.png,106,wheat loose smut,Wheat,6836
+data/raw/images/train/wheat_loose_smut_Bing_0128.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0128.png,106,wheat loose smut,Wheat,6837
+data/raw/images/train/wheat_loose_smut_Bing_0129.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0129.png,106,wheat loose smut,Wheat,6838
+data/raw/images/train/wheat_loose_smut_Bing_0133.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0133.png,106,wheat loose smut,Wheat,6839
+data/raw/images/train/wheat_loose_smut_Bing_0134.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0134.png,106,wheat loose smut,Wheat,6840
+data/raw/images/train/wheat_loose_smut_Bing_0139.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0139.png,106,wheat loose smut,Wheat,6841
+data/raw/images/train/wheat_loose_smut_Bing_0140.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0140.png,106,wheat loose smut,Wheat,6842
+data/raw/images/train/wheat_loose_smut_Bing_0141.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0141.png,106,wheat loose smut,Wheat,6843
+data/raw/images/train/wheat_loose_smut_Bing_0142.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0142.png,106,wheat loose smut,Wheat,6844
+data/raw/images/train/wheat_loose_smut_Bing_0143.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0143.png,106,wheat loose smut,Wheat,6845
+data/raw/images/train/wheat_loose_smut_Bing_0145.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0145.png,106,wheat loose smut,Wheat,6846
+data/raw/images/train/wheat_loose_smut_Bing_0146.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0146.png,106,wheat loose smut,Wheat,6847
+data/raw/images/train/wheat_loose_smut_Bing_0149.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0149.png,106,wheat loose smut,Wheat,6848
+data/raw/images/train/wheat_loose_smut_Bing_0155.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0155.png,106,wheat loose smut,Wheat,6849
+data/raw/images/train/wheat_loose_smut_Bing_0156.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0156.png,106,wheat loose smut,Wheat,6850
+data/raw/images/train/wheat_loose_smut_Bing_0158.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0158.png,106,wheat loose smut,Wheat,6851
+data/raw/images/train/wheat_loose_smut_Bing_0159.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0159.png,106,wheat loose smut,Wheat,6852
+data/raw/images/train/wheat_loose_smut_Bing_0163.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0163.png,106,wheat loose smut,Wheat,6853
+data/raw/images/train/wheat_loose_smut_Bing_0164.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0164.png,106,wheat loose smut,Wheat,6854
+data/raw/images/train/wheat_loose_smut_Bing_0165.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0165.png,106,wheat loose smut,Wheat,6855
+data/raw/images/train/wheat_loose_smut_Bing_0169.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0169.png,106,wheat loose smut,Wheat,6856
+data/raw/images/train/wheat_loose_smut_Bing_0171.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0171.png,106,wheat loose smut,Wheat,6857
+data/raw/images/train/wheat_loose_smut_Bing_0172.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0172.png,106,wheat loose smut,Wheat,6858
+data/raw/images/train/wheat_loose_smut_Bing_0173.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0173.png,106,wheat loose smut,Wheat,6859
+data/raw/images/train/wheat_loose_smut_Bing_0184.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0184.png,106,wheat loose smut,Wheat,6860
+data/raw/images/train/wheat_loose_smut_Bing_0185.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0185.png,106,wheat loose smut,Wheat,6861
+data/raw/images/train/wheat_loose_smut_Bing_0191.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0191.png,106,wheat loose smut,Wheat,6862
+data/raw/images/train/wheat_loose_smut_Bing_0192.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0192.png,106,wheat loose smut,Wheat,6863
+data/raw/images/train/wheat_loose_smut_Bing_0197.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0197.png,106,wheat loose smut,Wheat,6864
+data/raw/images/train/wheat_loose_smut_Bing_0200.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0200.png,106,wheat loose smut,Wheat,6865
+data/raw/images/train/wheat_loose_smut_Bing_0206.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0206.png,106,wheat loose smut,Wheat,6866
+data/raw/images/train/wheat_loose_smut_Bing_0217.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0217.png,106,wheat loose smut,Wheat,6867
+data/raw/images/train/wheat_loose_smut_Bing_0224.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0224.png,106,wheat loose smut,Wheat,6868
+data/raw/images/train/wheat_loose_smut_Bing_0228.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0228.png,106,wheat loose smut,Wheat,6869
+data/raw/images/train/wheat_loose_smut_Bing_0236.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0236.png,106,wheat loose smut,Wheat,6870
+data/raw/images/train/wheat_loose_smut_Bing_0265.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0265.png,106,wheat loose smut,Wheat,6871
+data/raw/images/train/wheat_loose_smut_Bing_0268.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0268.png,106,wheat loose smut,Wheat,6872
+data/raw/images/train/wheat_loose_smut_Bing_0270.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0270.png,106,wheat loose smut,Wheat,6873
+data/raw/images/train/wheat_loose_smut_Bing_0282.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0282.png,106,wheat loose smut,Wheat,6874
+data/raw/images/train/wheat_loose_smut_Bing_0287.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0287.png,106,wheat loose smut,Wheat,6875
+data/raw/images/train/wheat_loose_smut_Bing_0291.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0291.png,106,wheat loose smut,Wheat,6876
+data/raw/images/train/wheat_loose_smut_Bing_0296.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0296.png,106,wheat loose smut,Wheat,6877
+data/raw/images/train/wheat_loose_smut_Bing_0297.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0297.png,106,wheat loose smut,Wheat,6878
+data/raw/images/train/wheat_loose_smut_Bing_0310.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0310.png,106,wheat loose smut,Wheat,6879
+data/raw/images/train/wheat_loose_smut_Bing_0321.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0321.png,106,wheat loose smut,Wheat,6880
+data/raw/images/train/wheat_loose_smut_Bing_0322.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0322.png,106,wheat loose smut,Wheat,6881
+data/raw/images/train/wheat_loose_smut_Bing_0323.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0323.png,106,wheat loose smut,Wheat,6882
+data/raw/images/train/wheat_loose_smut_Bing_0329.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0329.png,106,wheat loose smut,Wheat,6883
+data/raw/images/train/wheat_loose_smut_Bing_0332.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0332.png,106,wheat loose smut,Wheat,6884
+data/raw/images/train/wheat_loose_smut_Bing_0336.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0336.png,106,wheat loose smut,Wheat,6885
+data/raw/images/train/wheat_loose_smut_Bing_0351.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0351.png,106,wheat loose smut,Wheat,6886
+data/raw/images/train/wheat_loose_smut_Bing_0353.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0353.png,106,wheat loose smut,Wheat,6887
+data/raw/images/train/wheat_loose_smut_Bing_0355.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0355.png,106,wheat loose smut,Wheat,6888
+data/raw/images/train/wheat_loose_smut_Bing_0364.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0364.png,106,wheat loose smut,Wheat,6889
+data/raw/images/train/wheat_loose_smut_Bing_0368.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0368.png,106,wheat loose smut,Wheat,6890
+data/raw/images/train/wheat_loose_smut_Bing_0384.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0384.png,106,wheat loose smut,Wheat,6891
+data/raw/images/train/wheat_loose_smut_Bing_0389.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0389.png,106,wheat loose smut,Wheat,6892
+data/raw/images/train/wheat_loose_smut_Bing_0391.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0391.png,106,wheat loose smut,Wheat,6893
+data/raw/images/train/wheat_loose_smut_Bing_0392.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0392.png,106,wheat loose smut,Wheat,6894
+data/raw/images/train/wheat_loose_smut_Bing_0395.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0395.png,106,wheat loose smut,Wheat,6895
+data/raw/images/train/wheat_loose_smut_Bing_0405.jpg,data/raw/annotations/train/wheat_loose_smut_Bing_0405.png,106,wheat loose smut,Wheat,6896
+data/raw/images/train/wheat_loose_smut_Google_0000.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0000.png,106,wheat loose smut,Wheat,6897
+data/raw/images/train/wheat_loose_smut_Google_0004.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0004.png,106,wheat loose smut,Wheat,6898
+data/raw/images/train/wheat_loose_smut_Google_0007.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0007.png,106,wheat loose smut,Wheat,6899
+data/raw/images/train/wheat_loose_smut_Google_0012.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0012.png,106,wheat loose smut,Wheat,6900
+data/raw/images/train/wheat_loose_smut_Google_0016.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0016.png,106,wheat loose smut,Wheat,6901
+data/raw/images/train/wheat_loose_smut_Google_0035.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0035.png,106,wheat loose smut,Wheat,6902
+data/raw/images/train/wheat_loose_smut_Google_0037.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0037.png,106,wheat loose smut,Wheat,6903
+data/raw/images/train/wheat_loose_smut_Google_0038.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0038.png,106,wheat loose smut,Wheat,6904
+data/raw/images/train/wheat_loose_smut_Google_0040.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0040.png,106,wheat loose smut,Wheat,6905
+data/raw/images/train/wheat_loose_smut_Google_0041.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0041.png,106,wheat loose smut,Wheat,6906
+data/raw/images/train/wheat_loose_smut_Google_0059.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0059.png,106,wheat loose smut,Wheat,6907
+data/raw/images/train/wheat_loose_smut_Google_0062.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0062.png,106,wheat loose smut,Wheat,6908
+data/raw/images/train/wheat_loose_smut_Google_0088.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0088.png,106,wheat loose smut,Wheat,6909
+data/raw/images/train/wheat_loose_smut_Google_0104.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0104.png,106,wheat loose smut,Wheat,6910
+data/raw/images/train/wheat_loose_smut_Google_0114.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0114.png,106,wheat loose smut,Wheat,6911
+data/raw/images/train/wheat_loose_smut_Google_0132.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0132.png,106,wheat loose smut,Wheat,6912
+data/raw/images/train/wheat_loose_smut_Google_0137.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0137.png,106,wheat loose smut,Wheat,6913
+data/raw/images/train/wheat_loose_smut_Google_0146.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0146.png,106,wheat loose smut,Wheat,6914
+data/raw/images/train/wheat_loose_smut_Google_0152.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0152.png,106,wheat loose smut,Wheat,6915
+data/raw/images/train/wheat_loose_smut_Google_0159.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0159.png,106,wheat loose smut,Wheat,6916
+data/raw/images/train/wheat_loose_smut_Google_0206.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0206.png,106,wheat loose smut,Wheat,6917
+data/raw/images/train/wheat_loose_smut_Google_0216.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0216.png,106,wheat loose smut,Wheat,6918
+data/raw/images/train/wheat_loose_smut_Google_0223.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0223.png,106,wheat loose smut,Wheat,6919
+data/raw/images/train/wheat_loose_smut_Google_0243.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0243.png,106,wheat loose smut,Wheat,6920
+data/raw/images/train/wheat_loose_smut_Google_0282.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0282.png,106,wheat loose smut,Wheat,6921
+data/raw/images/train/wheat_loose_smut_Google_0311.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0311.png,106,wheat loose smut,Wheat,6922
+data/raw/images/train/wheat_loose_smut_Google_0340.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0340.png,106,wheat loose smut,Wheat,6923
+data/raw/images/train/wheat_loose_smut_Google_0345.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0345.png,106,wheat loose smut,Wheat,6924
+data/raw/images/train/wheat_loose_smut_Google_0377.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0377.png,106,wheat loose smut,Wheat,6925
+data/raw/images/train/wheat_loose_smut_Google_0390.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0390.png,106,wheat loose smut,Wheat,6926
+data/raw/images/train/wheat_loose_smut_Google_0393.jpg,data/raw/annotations/train/wheat_loose_smut_Google_0393.png,106,wheat loose smut,Wheat,6927
+data/raw/images/train/wheat_powdery_mildew_Baidu_0002.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0002.png,107,wheat powdery mildew,Wheat,6928
+data/raw/images/train/wheat_powdery_mildew_Baidu_0003.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0003.png,107,wheat powdery mildew,Wheat,6929
+data/raw/images/train/wheat_powdery_mildew_Baidu_0004.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0004.png,107,wheat powdery mildew,Wheat,6930
+data/raw/images/train/wheat_powdery_mildew_Baidu_0005.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0005.png,107,wheat powdery mildew,Wheat,6931
+data/raw/images/train/wheat_powdery_mildew_Baidu_0006.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0006.png,107,wheat powdery mildew,Wheat,6932
+data/raw/images/train/wheat_powdery_mildew_Baidu_0008.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0008.png,107,wheat powdery mildew,Wheat,6933
+data/raw/images/train/wheat_powdery_mildew_Baidu_0010.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0010.png,107,wheat powdery mildew,Wheat,6934
+data/raw/images/train/wheat_powdery_mildew_Baidu_0013.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0013.png,107,wheat powdery mildew,Wheat,6935
+data/raw/images/train/wheat_powdery_mildew_Baidu_0016.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0016.png,107,wheat powdery mildew,Wheat,6936
+data/raw/images/train/wheat_powdery_mildew_Baidu_0018.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0018.png,107,wheat powdery mildew,Wheat,6937
+data/raw/images/train/wheat_powdery_mildew_Baidu_0020.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0020.png,107,wheat powdery mildew,Wheat,6938
+data/raw/images/train/wheat_powdery_mildew_Baidu_0023.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0023.png,107,wheat powdery mildew,Wheat,6939
+data/raw/images/train/wheat_powdery_mildew_Baidu_0024.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0024.png,107,wheat powdery mildew,Wheat,6940
+data/raw/images/train/wheat_powdery_mildew_Baidu_0026.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0026.png,107,wheat powdery mildew,Wheat,6941
+data/raw/images/train/wheat_powdery_mildew_Baidu_0027.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0027.png,107,wheat powdery mildew,Wheat,6942
+data/raw/images/train/wheat_powdery_mildew_Baidu_0028.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0028.png,107,wheat powdery mildew,Wheat,6943
+data/raw/images/train/wheat_powdery_mildew_Baidu_0030.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0030.png,107,wheat powdery mildew,Wheat,6944
+data/raw/images/train/wheat_powdery_mildew_Baidu_0032.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0032.png,107,wheat powdery mildew,Wheat,6945
+data/raw/images/train/wheat_powdery_mildew_Baidu_0033.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0033.png,107,wheat powdery mildew,Wheat,6946
+data/raw/images/train/wheat_powdery_mildew_Baidu_0035.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0035.png,107,wheat powdery mildew,Wheat,6947
+data/raw/images/train/wheat_powdery_mildew_Baidu_0039.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0039.png,107,wheat powdery mildew,Wheat,6948
+data/raw/images/train/wheat_powdery_mildew_Baidu_0046.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0046.png,107,wheat powdery mildew,Wheat,6949
+data/raw/images/train/wheat_powdery_mildew_Baidu_0050.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0050.png,107,wheat powdery mildew,Wheat,6950
+data/raw/images/train/wheat_powdery_mildew_Baidu_0052.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0052.png,107,wheat powdery mildew,Wheat,6951
+data/raw/images/train/wheat_powdery_mildew_Baidu_0053.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0053.png,107,wheat powdery mildew,Wheat,6952
+data/raw/images/train/wheat_powdery_mildew_Baidu_0058.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0058.png,107,wheat powdery mildew,Wheat,6953
+data/raw/images/train/wheat_powdery_mildew_Baidu_0059.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0059.png,107,wheat powdery mildew,Wheat,6954
+data/raw/images/train/wheat_powdery_mildew_Baidu_0067.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0067.png,107,wheat powdery mildew,Wheat,6955
+data/raw/images/train/wheat_powdery_mildew_Baidu_0076.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0076.png,107,wheat powdery mildew,Wheat,6956
+data/raw/images/train/wheat_powdery_mildew_Baidu_0085.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0085.png,107,wheat powdery mildew,Wheat,6957
+data/raw/images/train/wheat_powdery_mildew_Baidu_0092.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0092.png,107,wheat powdery mildew,Wheat,6958
+data/raw/images/train/wheat_powdery_mildew_Baidu_0094.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0094.png,107,wheat powdery mildew,Wheat,6959
+data/raw/images/train/wheat_powdery_mildew_Baidu_0099.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0099.png,107,wheat powdery mildew,Wheat,6960
+data/raw/images/train/wheat_powdery_mildew_Baidu_0102.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0102.png,107,wheat powdery mildew,Wheat,6961
+data/raw/images/train/wheat_powdery_mildew_Baidu_0107.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0107.png,107,wheat powdery mildew,Wheat,6962
+data/raw/images/train/wheat_powdery_mildew_Baidu_0118.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0118.png,107,wheat powdery mildew,Wheat,6963
+data/raw/images/train/wheat_powdery_mildew_Baidu_0126.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0126.png,107,wheat powdery mildew,Wheat,6964
+data/raw/images/train/wheat_powdery_mildew_Baidu_0128.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0128.png,107,wheat powdery mildew,Wheat,6965
+data/raw/images/train/wheat_powdery_mildew_Baidu_0169.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0169.png,107,wheat powdery mildew,Wheat,6966
+data/raw/images/train/wheat_powdery_mildew_Baidu_0175.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0175.png,107,wheat powdery mildew,Wheat,6967
+data/raw/images/train/wheat_powdery_mildew_Baidu_0176.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0176.png,107,wheat powdery mildew,Wheat,6968
+data/raw/images/train/wheat_powdery_mildew_Baidu_0178.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0178.png,107,wheat powdery mildew,Wheat,6969
+data/raw/images/train/wheat_powdery_mildew_Baidu_0180.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0180.png,107,wheat powdery mildew,Wheat,6970
+data/raw/images/train/wheat_powdery_mildew_Baidu_0182.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0182.png,107,wheat powdery mildew,Wheat,6971
+data/raw/images/train/wheat_powdery_mildew_Baidu_0184.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0184.png,107,wheat powdery mildew,Wheat,6972
+data/raw/images/train/wheat_powdery_mildew_Baidu_0185.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0185.png,107,wheat powdery mildew,Wheat,6973
+data/raw/images/train/wheat_powdery_mildew_Baidu_0186.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0186.png,107,wheat powdery mildew,Wheat,6974
+data/raw/images/train/wheat_powdery_mildew_Baidu_0187.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0187.png,107,wheat powdery mildew,Wheat,6975
+data/raw/images/train/wheat_powdery_mildew_Baidu_0190.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0190.png,107,wheat powdery mildew,Wheat,6976
+data/raw/images/train/wheat_powdery_mildew_Baidu_0191.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0191.png,107,wheat powdery mildew,Wheat,6977
+data/raw/images/train/wheat_powdery_mildew_Baidu_0192.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0192.png,107,wheat powdery mildew,Wheat,6978
+data/raw/images/train/wheat_powdery_mildew_Baidu_0194.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0194.png,107,wheat powdery mildew,Wheat,6979
+data/raw/images/train/wheat_powdery_mildew_Baidu_0195.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0195.png,107,wheat powdery mildew,Wheat,6980
+data/raw/images/train/wheat_powdery_mildew_Baidu_0198.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0198.png,107,wheat powdery mildew,Wheat,6981
+data/raw/images/train/wheat_powdery_mildew_Baidu_0199.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0199.png,107,wheat powdery mildew,Wheat,6982
+data/raw/images/train/wheat_powdery_mildew_Baidu_0204.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0204.png,107,wheat powdery mildew,Wheat,6983
+data/raw/images/train/wheat_powdery_mildew_Baidu_0205.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0205.png,107,wheat powdery mildew,Wheat,6984
+data/raw/images/train/wheat_powdery_mildew_Baidu_0208.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0208.png,107,wheat powdery mildew,Wheat,6985
+data/raw/images/train/wheat_powdery_mildew_Baidu_0213.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0213.png,107,wheat powdery mildew,Wheat,6986
+data/raw/images/train/wheat_powdery_mildew_Baidu_0214.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0214.png,107,wheat powdery mildew,Wheat,6987
+data/raw/images/train/wheat_powdery_mildew_Baidu_0215.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0215.png,107,wheat powdery mildew,Wheat,6988
+data/raw/images/train/wheat_powdery_mildew_Baidu_0216.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0216.png,107,wheat powdery mildew,Wheat,6989
+data/raw/images/train/wheat_powdery_mildew_Baidu_0217.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0217.png,107,wheat powdery mildew,Wheat,6990
+data/raw/images/train/wheat_powdery_mildew_Baidu_0219.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0219.png,107,wheat powdery mildew,Wheat,6991
+data/raw/images/train/wheat_powdery_mildew_Baidu_0223.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0223.png,107,wheat powdery mildew,Wheat,6992
+data/raw/images/train/wheat_powdery_mildew_Baidu_0228.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0228.png,107,wheat powdery mildew,Wheat,6993
+data/raw/images/train/wheat_powdery_mildew_Baidu_0233.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0233.png,107,wheat powdery mildew,Wheat,6994
+data/raw/images/train/wheat_powdery_mildew_Baidu_0238.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0238.png,107,wheat powdery mildew,Wheat,6995
+data/raw/images/train/wheat_powdery_mildew_Baidu_0243.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0243.png,107,wheat powdery mildew,Wheat,6996
+data/raw/images/train/wheat_powdery_mildew_Baidu_0264.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0264.png,107,wheat powdery mildew,Wheat,6997
+data/raw/images/train/wheat_powdery_mildew_Baidu_0269.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0269.png,107,wheat powdery mildew,Wheat,6998
+data/raw/images/train/wheat_powdery_mildew_Baidu_0272.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0272.png,107,wheat powdery mildew,Wheat,6999
+data/raw/images/train/wheat_powdery_mildew_Baidu_0276.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0276.png,107,wheat powdery mildew,Wheat,7000
+data/raw/images/train/wheat_powdery_mildew_Baidu_0280.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0280.png,107,wheat powdery mildew,Wheat,7001
+data/raw/images/train/wheat_powdery_mildew_Baidu_0282.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0282.png,107,wheat powdery mildew,Wheat,7002
+data/raw/images/train/wheat_powdery_mildew_Baidu_0284.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0284.png,107,wheat powdery mildew,Wheat,7003
+data/raw/images/train/wheat_powdery_mildew_Baidu_0294.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0294.png,107,wheat powdery mildew,Wheat,7004
+data/raw/images/train/wheat_powdery_mildew_Baidu_0462.jpg,data/raw/annotations/train/wheat_powdery_mildew_Baidu_0462.png,107,wheat powdery mildew,Wheat,7005
+data/raw/images/train/wheat_powdery_mildew_Bing_0000.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0000.png,107,wheat powdery mildew,Wheat,7006
+data/raw/images/train/wheat_powdery_mildew_Bing_0001.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0001.png,107,wheat powdery mildew,Wheat,7007
+data/raw/images/train/wheat_powdery_mildew_Bing_0002.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0002.png,107,wheat powdery mildew,Wheat,7008
+data/raw/images/train/wheat_powdery_mildew_Bing_0003.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0003.png,107,wheat powdery mildew,Wheat,7009
+data/raw/images/train/wheat_powdery_mildew_Bing_0006.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0006.png,107,wheat powdery mildew,Wheat,7010
+data/raw/images/train/wheat_powdery_mildew_Bing_0007.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0007.png,107,wheat powdery mildew,Wheat,7011
+data/raw/images/train/wheat_powdery_mildew_Bing_0009.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0009.png,107,wheat powdery mildew,Wheat,7012
+data/raw/images/train/wheat_powdery_mildew_Bing_0010.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0010.png,107,wheat powdery mildew,Wheat,7013
+data/raw/images/train/wheat_powdery_mildew_Bing_0011.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0011.png,107,wheat powdery mildew,Wheat,7014
+data/raw/images/train/wheat_powdery_mildew_Bing_0012.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0012.png,107,wheat powdery mildew,Wheat,7015
+data/raw/images/train/wheat_powdery_mildew_Bing_0013.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0013.png,107,wheat powdery mildew,Wheat,7016
+data/raw/images/train/wheat_powdery_mildew_Bing_0015.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0015.png,107,wheat powdery mildew,Wheat,7017
+data/raw/images/train/wheat_powdery_mildew_Bing_0017.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0017.png,107,wheat powdery mildew,Wheat,7018
+data/raw/images/train/wheat_powdery_mildew_Bing_0018.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0018.png,107,wheat powdery mildew,Wheat,7019
+data/raw/images/train/wheat_powdery_mildew_Bing_0020.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0020.png,107,wheat powdery mildew,Wheat,7020
+data/raw/images/train/wheat_powdery_mildew_Bing_0021.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0021.png,107,wheat powdery mildew,Wheat,7021
+data/raw/images/train/wheat_powdery_mildew_Bing_0022.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0022.png,107,wheat powdery mildew,Wheat,7022
+data/raw/images/train/wheat_powdery_mildew_Bing_0025.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0025.png,107,wheat powdery mildew,Wheat,7023
+data/raw/images/train/wheat_powdery_mildew_Bing_0027.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0027.png,107,wheat powdery mildew,Wheat,7024
+data/raw/images/train/wheat_powdery_mildew_Bing_0028.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0028.png,107,wheat powdery mildew,Wheat,7025
+data/raw/images/train/wheat_powdery_mildew_Bing_0030.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0030.png,107,wheat powdery mildew,Wheat,7026
+data/raw/images/train/wheat_powdery_mildew_Bing_0033.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0033.png,107,wheat powdery mildew,Wheat,7027
+data/raw/images/train/wheat_powdery_mildew_Bing_0034.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0034.png,107,wheat powdery mildew,Wheat,7028
+data/raw/images/train/wheat_powdery_mildew_Bing_0035.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0035.png,107,wheat powdery mildew,Wheat,7029
+data/raw/images/train/wheat_powdery_mildew_Bing_0036.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0036.png,107,wheat powdery mildew,Wheat,7030
+data/raw/images/train/wheat_powdery_mildew_Bing_0039.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0039.png,107,wheat powdery mildew,Wheat,7031
+data/raw/images/train/wheat_powdery_mildew_Bing_0040.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0040.png,107,wheat powdery mildew,Wheat,7032
+data/raw/images/train/wheat_powdery_mildew_Bing_0047.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0047.png,107,wheat powdery mildew,Wheat,7033
+data/raw/images/train/wheat_powdery_mildew_Bing_0048.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0048.png,107,wheat powdery mildew,Wheat,7034
+data/raw/images/train/wheat_powdery_mildew_Bing_0052.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0052.png,107,wheat powdery mildew,Wheat,7035
+data/raw/images/train/wheat_powdery_mildew_Bing_0053.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0053.png,107,wheat powdery mildew,Wheat,7036
+data/raw/images/train/wheat_powdery_mildew_Bing_0056.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0056.png,107,wheat powdery mildew,Wheat,7037
+data/raw/images/train/wheat_powdery_mildew_Bing_0059.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0059.png,107,wheat powdery mildew,Wheat,7038
+data/raw/images/train/wheat_powdery_mildew_Bing_0066.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0066.png,107,wheat powdery mildew,Wheat,7039
+data/raw/images/train/wheat_powdery_mildew_Bing_0069.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0069.png,107,wheat powdery mildew,Wheat,7040
+data/raw/images/train/wheat_powdery_mildew_Bing_0070.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0070.png,107,wheat powdery mildew,Wheat,7041
+data/raw/images/train/wheat_powdery_mildew_Bing_0071.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0071.png,107,wheat powdery mildew,Wheat,7042
+data/raw/images/train/wheat_powdery_mildew_Bing_0072.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0072.png,107,wheat powdery mildew,Wheat,7043
+data/raw/images/train/wheat_powdery_mildew_Bing_0074.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0074.png,107,wheat powdery mildew,Wheat,7044
+data/raw/images/train/wheat_powdery_mildew_Bing_0078.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0078.png,107,wheat powdery mildew,Wheat,7045
+data/raw/images/train/wheat_powdery_mildew_Bing_0081.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0081.png,107,wheat powdery mildew,Wheat,7046
+data/raw/images/train/wheat_powdery_mildew_Bing_0082.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0082.png,107,wheat powdery mildew,Wheat,7047
+data/raw/images/train/wheat_powdery_mildew_Bing_0083.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0083.png,107,wheat powdery mildew,Wheat,7048
+data/raw/images/train/wheat_powdery_mildew_Bing_0084.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0084.png,107,wheat powdery mildew,Wheat,7049
+data/raw/images/train/wheat_powdery_mildew_Bing_0087.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0087.png,107,wheat powdery mildew,Wheat,7050
+data/raw/images/train/wheat_powdery_mildew_Bing_0090.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0090.png,107,wheat powdery mildew,Wheat,7051
+data/raw/images/train/wheat_powdery_mildew_Bing_0095.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0095.png,107,wheat powdery mildew,Wheat,7052
+data/raw/images/train/wheat_powdery_mildew_Bing_0098.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0098.png,107,wheat powdery mildew,Wheat,7053
+data/raw/images/train/wheat_powdery_mildew_Bing_0099.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0099.png,107,wheat powdery mildew,Wheat,7054
+data/raw/images/train/wheat_powdery_mildew_Bing_0101.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0101.png,107,wheat powdery mildew,Wheat,7055
+data/raw/images/train/wheat_powdery_mildew_Bing_0102.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0102.png,107,wheat powdery mildew,Wheat,7056
+data/raw/images/train/wheat_powdery_mildew_Bing_0104.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0104.png,107,wheat powdery mildew,Wheat,7057
+data/raw/images/train/wheat_powdery_mildew_Bing_0106.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0106.png,107,wheat powdery mildew,Wheat,7058
+data/raw/images/train/wheat_powdery_mildew_Bing_0107.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0107.png,107,wheat powdery mildew,Wheat,7059
+data/raw/images/train/wheat_powdery_mildew_Bing_0109.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0109.png,107,wheat powdery mildew,Wheat,7060
+data/raw/images/train/wheat_powdery_mildew_Bing_0110.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0110.png,107,wheat powdery mildew,Wheat,7061
+data/raw/images/train/wheat_powdery_mildew_Bing_0111.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0111.png,107,wheat powdery mildew,Wheat,7062
+data/raw/images/train/wheat_powdery_mildew_Bing_0112.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0112.png,107,wheat powdery mildew,Wheat,7063
+data/raw/images/train/wheat_powdery_mildew_Bing_0113.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0113.png,107,wheat powdery mildew,Wheat,7064
+data/raw/images/train/wheat_powdery_mildew_Bing_0119.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0119.png,107,wheat powdery mildew,Wheat,7065
+data/raw/images/train/wheat_powdery_mildew_Bing_0123.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0123.png,107,wheat powdery mildew,Wheat,7066
+data/raw/images/train/wheat_powdery_mildew_Bing_0127.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0127.png,107,wheat powdery mildew,Wheat,7067
+data/raw/images/train/wheat_powdery_mildew_Bing_0134.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0134.png,107,wheat powdery mildew,Wheat,7068
+data/raw/images/train/wheat_powdery_mildew_Bing_0136.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0136.png,107,wheat powdery mildew,Wheat,7069
+data/raw/images/train/wheat_powdery_mildew_Bing_0140.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0140.png,107,wheat powdery mildew,Wheat,7070
+data/raw/images/train/wheat_powdery_mildew_Bing_0141.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0141.png,107,wheat powdery mildew,Wheat,7071
+data/raw/images/train/wheat_powdery_mildew_Bing_0152.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0152.png,107,wheat powdery mildew,Wheat,7072
+data/raw/images/train/wheat_powdery_mildew_Bing_0158.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0158.png,107,wheat powdery mildew,Wheat,7073
+data/raw/images/train/wheat_powdery_mildew_Bing_0174.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0174.png,107,wheat powdery mildew,Wheat,7074
+data/raw/images/train/wheat_powdery_mildew_Bing_0187.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0187.png,107,wheat powdery mildew,Wheat,7075
+data/raw/images/train/wheat_powdery_mildew_Bing_0195.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0195.png,107,wheat powdery mildew,Wheat,7076
+data/raw/images/train/wheat_powdery_mildew_Bing_0205.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0205.png,107,wheat powdery mildew,Wheat,7077
+data/raw/images/train/wheat_powdery_mildew_Bing_0206.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0206.png,107,wheat powdery mildew,Wheat,7078
+data/raw/images/train/wheat_powdery_mildew_Bing_0224.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0224.png,107,wheat powdery mildew,Wheat,7079
+data/raw/images/train/wheat_powdery_mildew_Bing_0225.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0225.png,107,wheat powdery mildew,Wheat,7080
+data/raw/images/train/wheat_powdery_mildew_Bing_0226.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0226.png,107,wheat powdery mildew,Wheat,7081
+data/raw/images/train/wheat_powdery_mildew_Bing_0227.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0227.png,107,wheat powdery mildew,Wheat,7082
+data/raw/images/train/wheat_powdery_mildew_Bing_0234.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0234.png,107,wheat powdery mildew,Wheat,7083
+data/raw/images/train/wheat_powdery_mildew_Bing_0241.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0241.png,107,wheat powdery mildew,Wheat,7084
+data/raw/images/train/wheat_powdery_mildew_Bing_0270.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0270.png,107,wheat powdery mildew,Wheat,7085
+data/raw/images/train/wheat_powdery_mildew_Bing_0271.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0271.png,107,wheat powdery mildew,Wheat,7086
+data/raw/images/train/wheat_powdery_mildew_Bing_0292.jpg,data/raw/annotations/train/wheat_powdery_mildew_Bing_0292.png,107,wheat powdery mildew,Wheat,7087
+data/raw/images/train/wheat_powdery_mildew_Google_0009.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0009.png,107,wheat powdery mildew,Wheat,7088
+data/raw/images/train/wheat_powdery_mildew_Google_0012.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0012.png,107,wheat powdery mildew,Wheat,7089
+data/raw/images/train/wheat_powdery_mildew_Google_0016.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0016.png,107,wheat powdery mildew,Wheat,7090
+data/raw/images/train/wheat_powdery_mildew_Google_0019.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0019.png,107,wheat powdery mildew,Wheat,7091
+data/raw/images/train/wheat_powdery_mildew_Google_0042.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0042.png,107,wheat powdery mildew,Wheat,7092
+data/raw/images/train/wheat_powdery_mildew_Google_0062.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0062.png,107,wheat powdery mildew,Wheat,7093
+data/raw/images/train/wheat_powdery_mildew_Google_0066.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0066.png,107,wheat powdery mildew,Wheat,7094
+data/raw/images/train/wheat_powdery_mildew_Google_0084.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0084.png,107,wheat powdery mildew,Wheat,7095
+data/raw/images/train/wheat_powdery_mildew_Google_0093.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0093.png,107,wheat powdery mildew,Wheat,7096
+data/raw/images/train/wheat_powdery_mildew_Google_0102.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0102.png,107,wheat powdery mildew,Wheat,7097
+data/raw/images/train/wheat_powdery_mildew_Google_0143.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0143.png,107,wheat powdery mildew,Wheat,7098
+data/raw/images/train/wheat_powdery_mildew_Google_0144.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0144.png,107,wheat powdery mildew,Wheat,7099
+data/raw/images/train/wheat_powdery_mildew_Google_0158.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0158.png,107,wheat powdery mildew,Wheat,7100
+data/raw/images/train/wheat_powdery_mildew_Google_0163.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0163.png,107,wheat powdery mildew,Wheat,7101
+data/raw/images/train/wheat_powdery_mildew_Google_0169.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0169.png,107,wheat powdery mildew,Wheat,7102
+data/raw/images/train/wheat_powdery_mildew_Google_0178.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0178.png,107,wheat powdery mildew,Wheat,7103
+data/raw/images/train/wheat_powdery_mildew_Google_0197.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0197.png,107,wheat powdery mildew,Wheat,7104
+data/raw/images/train/wheat_powdery_mildew_Google_0209.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0209.png,107,wheat powdery mildew,Wheat,7105
+data/raw/images/train/wheat_powdery_mildew_Google_0214.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0214.png,107,wheat powdery mildew,Wheat,7106
+data/raw/images/train/wheat_powdery_mildew_Google_0299.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0299.png,107,wheat powdery mildew,Wheat,7107
+data/raw/images/train/wheat_powdery_mildew_Google_0306.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0306.png,107,wheat powdery mildew,Wheat,7108
+data/raw/images/train/wheat_powdery_mildew_Google_0307.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0307.png,107,wheat powdery mildew,Wheat,7109
+data/raw/images/train/wheat_powdery_mildew_Google_0309.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0309.png,107,wheat powdery mildew,Wheat,7110
+data/raw/images/train/wheat_powdery_mildew_Google_0320.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0320.png,107,wheat powdery mildew,Wheat,7111
+data/raw/images/train/wheat_powdery_mildew_Google_0339.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0339.png,107,wheat powdery mildew,Wheat,7112
+data/raw/images/train/wheat_powdery_mildew_Google_0345.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0345.png,107,wheat powdery mildew,Wheat,7113
+data/raw/images/train/wheat_powdery_mildew_Google_0381.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0381.png,107,wheat powdery mildew,Wheat,7114
+data/raw/images/train/wheat_powdery_mildew_Google_0390.jpg,data/raw/annotations/train/wheat_powdery_mildew_Google_0390.png,107,wheat powdery mildew,Wheat,7115
+data/raw/images/train/wheat_septoria_blotch_Baidu_0002.jpg,data/raw/annotations/train/wheat_septoria_blotch_Baidu_0002.png,108,wheat septoria blotch,Wheat,7116
+data/raw/images/train/wheat_septoria_blotch_Baidu_0003.jpg,data/raw/annotations/train/wheat_septoria_blotch_Baidu_0003.png,108,wheat septoria blotch,Wheat,7117
+data/raw/images/train/wheat_septoria_blotch_Baidu_0030.jpg,data/raw/annotations/train/wheat_septoria_blotch_Baidu_0030.png,108,wheat septoria blotch,Wheat,7118
+data/raw/images/train/wheat_septoria_blotch_Baidu_0034.jpg,data/raw/annotations/train/wheat_septoria_blotch_Baidu_0034.png,108,wheat septoria blotch,Wheat,7119
+data/raw/images/train/wheat_septoria_blotch_Baidu_0035.jpg,data/raw/annotations/train/wheat_septoria_blotch_Baidu_0035.png,108,wheat septoria blotch,Wheat,7120
+data/raw/images/train/wheat_septoria_blotch_Baidu_0049.jpg,data/raw/annotations/train/wheat_septoria_blotch_Baidu_0049.png,108,wheat septoria blotch,Wheat,7121
+data/raw/images/train/wheat_septoria_blotch_Baidu_0070.jpg,data/raw/annotations/train/wheat_septoria_blotch_Baidu_0070.png,108,wheat septoria blotch,Wheat,7122
+data/raw/images/train/wheat_septoria_blotch_Baidu_0075.jpg,data/raw/annotations/train/wheat_septoria_blotch_Baidu_0075.png,108,wheat septoria blotch,Wheat,7123
+data/raw/images/train/wheat_septoria_blotch_Baidu_0089.jpg,data/raw/annotations/train/wheat_septoria_blotch_Baidu_0089.png,108,wheat septoria blotch,Wheat,7124
+data/raw/images/train/wheat_septoria_blotch_Baidu_0092.jpg,data/raw/annotations/train/wheat_septoria_blotch_Baidu_0092.png,108,wheat septoria blotch,Wheat,7125
+data/raw/images/train/wheat_septoria_blotch_Baidu_0152.jpg,data/raw/annotations/train/wheat_septoria_blotch_Baidu_0152.png,108,wheat septoria blotch,Wheat,7126
+data/raw/images/train/wheat_septoria_blotch_Bing_0000.jpg,data/raw/annotations/train/wheat_septoria_blotch_Bing_0000.png,108,wheat septoria blotch,Wheat,7127
+data/raw/images/train/wheat_septoria_blotch_Bing_0003.jpg,data/raw/annotations/train/wheat_septoria_blotch_Bing_0003.png,108,wheat septoria blotch,Wheat,7128
+data/raw/images/train/wheat_septoria_blotch_Bing_0004.jpg,data/raw/annotations/train/wheat_septoria_blotch_Bing_0004.png,108,wheat septoria blotch,Wheat,7129
+data/raw/images/train/wheat_septoria_blotch_Bing_0006.jpg,data/raw/annotations/train/wheat_septoria_blotch_Bing_0006.png,108,wheat septoria blotch,Wheat,7130
+data/raw/images/train/wheat_septoria_blotch_Bing_0009.jpg,data/raw/annotations/train/wheat_septoria_blotch_Bing_0009.png,108,wheat septoria blotch,Wheat,7131
+data/raw/images/train/wheat_septoria_blotch_Bing_0010.jpg,data/raw/annotations/train/wheat_septoria_blotch_Bing_0010.png,108,wheat septoria blotch,Wheat,7132
+data/raw/images/train/wheat_septoria_blotch_Bing_0011.jpg,data/raw/annotations/train/wheat_septoria_blotch_Bing_0011.png,108,wheat septoria blotch,Wheat,7133
+data/raw/images/train/wheat_septoria_blotch_Bing_0014.jpg,data/raw/annotations/train/wheat_septoria_blotch_Bing_0014.png,108,wheat septoria blotch,Wheat,7134
+data/raw/images/train/wheat_septoria_blotch_Bing_0015.jpg,data/raw/annotations/train/wheat_septoria_blotch_Bing_0015.png,108,wheat septoria blotch,Wheat,7135
+data/raw/images/train/wheat_septoria_blotch_Bing_0016.jpg,data/raw/annotations/train/wheat_septoria_blotch_Bing_0016.png,108,wheat septoria blotch,Wheat,7136
+data/raw/images/train/wheat_septoria_blotch_Bing_0017.jpg,data/raw/annotations/train/wheat_septoria_blotch_Bing_0017.png,108,wheat septoria blotch,Wheat,7137
+data/raw/images/train/wheat_septoria_blotch_Bing_0018.jpg,data/raw/annotations/train/wheat_septoria_blotch_Bing_0018.png,108,wheat septoria blotch,Wheat,7138
+data/raw/images/train/wheat_septoria_blotch_Bing_0025.jpg,data/raw/annotations/train/wheat_septoria_blotch_Bing_0025.png,108,wheat septoria blotch,Wheat,7139
+data/raw/images/train/wheat_septoria_blotch_Bing_0027.jpg,data/raw/annotations/train/wheat_septoria_blotch_Bing_0027.png,108,wheat septoria blotch,Wheat,7140
+data/raw/images/train/wheat_septoria_blotch_Bing_0031.jpg,data/raw/annotations/train/wheat_septoria_blotch_Bing_0031.png,108,wheat septoria blotch,Wheat,7141
+data/raw/images/train/wheat_septoria_blotch_Bing_0035.jpg,data/raw/annotations/train/wheat_septoria_blotch_Bing_0035.png,108,wheat septoria blotch,Wheat,7142
+data/raw/images/train/wheat_septoria_blotch_Bing_0042.jpg,data/raw/annotations/train/wheat_septoria_blotch_Bing_0042.png,108,wheat septoria blotch,Wheat,7143
+data/raw/images/train/wheat_septoria_blotch_Bing_0043.jpg,data/raw/annotations/train/wheat_septoria_blotch_Bing_0043.png,108,wheat septoria blotch,Wheat,7144
+data/raw/images/train/wheat_septoria_blotch_Bing_0047.jpg,data/raw/annotations/train/wheat_septoria_blotch_Bing_0047.png,108,wheat septoria blotch,Wheat,7145
+data/raw/images/train/wheat_septoria_blotch_Bing_0061.jpg,data/raw/annotations/train/wheat_septoria_blotch_Bing_0061.png,108,wheat septoria blotch,Wheat,7146
+data/raw/images/train/wheat_septoria_blotch_Bing_0063.jpg,data/raw/annotations/train/wheat_septoria_blotch_Bing_0063.png,108,wheat septoria blotch,Wheat,7147
+data/raw/images/train/wheat_septoria_blotch_Bing_0064.jpg,data/raw/annotations/train/wheat_septoria_blotch_Bing_0064.png,108,wheat septoria blotch,Wheat,7148
+data/raw/images/train/wheat_septoria_blotch_Bing_0069.jpg,data/raw/annotations/train/wheat_septoria_blotch_Bing_0069.png,108,wheat septoria blotch,Wheat,7149
+data/raw/images/train/wheat_septoria_blotch_Google_0005.jpg,data/raw/annotations/train/wheat_septoria_blotch_Google_0005.png,108,wheat septoria blotch,Wheat,7150
+data/raw/images/train/wheat_septoria_blotch_Google_0031.jpg,data/raw/annotations/train/wheat_septoria_blotch_Google_0031.png,108,wheat septoria blotch,Wheat,7151
+data/raw/images/train/wheat_septoria_blotch_Google_0034.jpg,data/raw/annotations/train/wheat_septoria_blotch_Google_0034.png,108,wheat septoria blotch,Wheat,7152
+data/raw/images/train/wheat_septoria_blotch_Google_0040.jpg,data/raw/annotations/train/wheat_septoria_blotch_Google_0040.png,108,wheat septoria blotch,Wheat,7153
+data/raw/images/train/wheat_septoria_blotch_Google_0051.jpg,data/raw/annotations/train/wheat_septoria_blotch_Google_0051.png,108,wheat septoria blotch,Wheat,7154
+data/raw/images/train/wheat_septoria_blotch_Google_0101.jpg,data/raw/annotations/train/wheat_septoria_blotch_Google_0101.png,108,wheat septoria blotch,Wheat,7155
+data/raw/images/train/wheat_septoria_blotch_Google_0142.jpg,data/raw/annotations/train/wheat_septoria_blotch_Google_0142.png,108,wheat septoria blotch,Wheat,7156
+data/raw/images/train/wheat_septoria_blotch_Google_0144.jpg,data/raw/annotations/train/wheat_septoria_blotch_Google_0144.png,108,wheat septoria blotch,Wheat,7157
+data/raw/images/train/wheat_septoria_blotch_Google_0150.jpg,data/raw/annotations/train/wheat_septoria_blotch_Google_0150.png,108,wheat septoria blotch,Wheat,7158
+data/raw/images/train/wheat_septoria_blotch_Google_0178.jpg,data/raw/annotations/train/wheat_septoria_blotch_Google_0178.png,108,wheat septoria blotch,Wheat,7159
+data/raw/images/train/wheat_septoria_blotch_Google_0183.jpg,data/raw/annotations/train/wheat_septoria_blotch_Google_0183.png,108,wheat septoria blotch,Wheat,7160
+data/raw/images/train/wheat_septoria_blotch_Google_0197.jpg,data/raw/annotations/train/wheat_septoria_blotch_Google_0197.png,108,wheat septoria blotch,Wheat,7161
+data/raw/images/train/wheat_septoria_blotch_Google_0221.jpg,data/raw/annotations/train/wheat_septoria_blotch_Google_0221.png,108,wheat septoria blotch,Wheat,7162
+data/raw/images/train/wheat_septoria_blotch_Google_0235.jpg,data/raw/annotations/train/wheat_septoria_blotch_Google_0235.png,108,wheat septoria blotch,Wheat,7163
+data/raw/images/train/wheat_septoria_blotch_Google_0253.jpg,data/raw/annotations/train/wheat_septoria_blotch_Google_0253.png,108,wheat septoria blotch,Wheat,7164
+data/raw/images/train/wheat_septoria_blotch_Google_0272.jpg,data/raw/annotations/train/wheat_septoria_blotch_Google_0272.png,108,wheat septoria blotch,Wheat,7165
+data/raw/images/train/wheat_septoria_blotch_Google_0280.jpg,data/raw/annotations/train/wheat_septoria_blotch_Google_0280.png,108,wheat septoria blotch,Wheat,7166
+data/raw/images/train/wheat_septoria_blotch_Google_0296.jpg,data/raw/annotations/train/wheat_septoria_blotch_Google_0296.png,108,wheat septoria blotch,Wheat,7167
+data/raw/images/train/wheat_septoria_blotch_Google_0336.jpg,data/raw/annotations/train/wheat_septoria_blotch_Google_0336.png,108,wheat septoria blotch,Wheat,7168
+data/raw/images/train/wheat_septoria_blotch_Google_0338.jpg,data/raw/annotations/train/wheat_septoria_blotch_Google_0338.png,108,wheat septoria blotch,Wheat,7169
+data/raw/images/train/wheat_septoria_blotch_Google_0340.jpg,data/raw/annotations/train/wheat_septoria_blotch_Google_0340.png,108,wheat septoria blotch,Wheat,7170
+data/raw/images/train/wheat_septoria_blotch_Google_0368.jpg,data/raw/annotations/train/wheat_septoria_blotch_Google_0368.png,108,wheat septoria blotch,Wheat,7171
+data/raw/images/train/wheat_septoria_blotch_Google_0371.jpg,data/raw/annotations/train/wheat_septoria_blotch_Google_0371.png,108,wheat septoria blotch,Wheat,7172
+data/raw/images/train/wheat_septoria_blotch_Google_0382.jpg,data/raw/annotations/train/wheat_septoria_blotch_Google_0382.png,108,wheat septoria blotch,Wheat,7173
+data/raw/images/train/wheat_septoria_blotch_Google_0391.jpg,data/raw/annotations/train/wheat_septoria_blotch_Google_0391.png,108,wheat septoria blotch,Wheat,7174
+data/raw/images/train/wheat_septoria_blotch_blotch (1).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (1).png,108,wheat septoria blotch,Wheat,7175
+data/raw/images/train/wheat_septoria_blotch_blotch (100).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (100).png,108,wheat septoria blotch,Wheat,7176
+data/raw/images/train/wheat_septoria_blotch_blotch (102).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (102).png,108,wheat septoria blotch,Wheat,7177
+data/raw/images/train/wheat_septoria_blotch_blotch (103).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (103).png,108,wheat septoria blotch,Wheat,7178
+data/raw/images/train/wheat_septoria_blotch_blotch (106).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (106).png,108,wheat septoria blotch,Wheat,7179
+data/raw/images/train/wheat_septoria_blotch_blotch (107).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (107).png,108,wheat septoria blotch,Wheat,7180
+data/raw/images/train/wheat_septoria_blotch_blotch (108).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (108).png,108,wheat septoria blotch,Wheat,7181
+data/raw/images/train/wheat_septoria_blotch_blotch (109).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (109).png,108,wheat septoria blotch,Wheat,7182
+data/raw/images/train/wheat_septoria_blotch_blotch (11).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (11).png,108,wheat septoria blotch,Wheat,7183
+data/raw/images/train/wheat_septoria_blotch_blotch (110).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (110).png,108,wheat septoria blotch,Wheat,7184
+data/raw/images/train/wheat_septoria_blotch_blotch (112).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (112).png,108,wheat septoria blotch,Wheat,7185
+data/raw/images/train/wheat_septoria_blotch_blotch (114).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (114).png,108,wheat septoria blotch,Wheat,7186
+data/raw/images/train/wheat_septoria_blotch_blotch (115).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (115).png,108,wheat septoria blotch,Wheat,7187
+data/raw/images/train/wheat_septoria_blotch_blotch (116).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (116).png,108,wheat septoria blotch,Wheat,7188
+data/raw/images/train/wheat_septoria_blotch_blotch (117).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (117).png,108,wheat septoria blotch,Wheat,7189
+data/raw/images/train/wheat_septoria_blotch_blotch (118).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (118).png,108,wheat septoria blotch,Wheat,7190
+data/raw/images/train/wheat_septoria_blotch_blotch (119).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (119).png,108,wheat septoria blotch,Wheat,7191
+data/raw/images/train/wheat_septoria_blotch_blotch (121).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (121).png,108,wheat septoria blotch,Wheat,7192
+data/raw/images/train/wheat_septoria_blotch_blotch (122).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (122).png,108,wheat septoria blotch,Wheat,7193
+data/raw/images/train/wheat_septoria_blotch_blotch (126).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (126).png,108,wheat septoria blotch,Wheat,7194
+data/raw/images/train/wheat_septoria_blotch_blotch (127).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (127).png,108,wheat septoria blotch,Wheat,7195
+data/raw/images/train/wheat_septoria_blotch_blotch (13).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (13).png,108,wheat septoria blotch,Wheat,7196
+data/raw/images/train/wheat_septoria_blotch_blotch (14).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (14).png,108,wheat septoria blotch,Wheat,7197
+data/raw/images/train/wheat_septoria_blotch_blotch (15).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (15).png,108,wheat septoria blotch,Wheat,7198
+data/raw/images/train/wheat_septoria_blotch_blotch (17).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (17).png,108,wheat septoria blotch,Wheat,7199
+data/raw/images/train/wheat_septoria_blotch_blotch (23).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (23).png,108,wheat septoria blotch,Wheat,7200
+data/raw/images/train/wheat_septoria_blotch_blotch (25).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (25).png,108,wheat septoria blotch,Wheat,7201
+data/raw/images/train/wheat_septoria_blotch_blotch (26).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (26).png,108,wheat septoria blotch,Wheat,7202
+data/raw/images/train/wheat_septoria_blotch_blotch (28).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (28).png,108,wheat septoria blotch,Wheat,7203
+data/raw/images/train/wheat_septoria_blotch_blotch (3).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (3).png,108,wheat septoria blotch,Wheat,7204
+data/raw/images/train/wheat_septoria_blotch_blotch (30).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (30).png,108,wheat septoria blotch,Wheat,7205
+data/raw/images/train/wheat_septoria_blotch_blotch (31).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (31).png,108,wheat septoria blotch,Wheat,7206
+data/raw/images/train/wheat_septoria_blotch_blotch (32).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (32).png,108,wheat septoria blotch,Wheat,7207
+data/raw/images/train/wheat_septoria_blotch_blotch (33).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (33).png,108,wheat septoria blotch,Wheat,7208
+data/raw/images/train/wheat_septoria_blotch_blotch (36).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (36).png,108,wheat septoria blotch,Wheat,7209
+data/raw/images/train/wheat_septoria_blotch_blotch (38).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (38).png,108,wheat septoria blotch,Wheat,7210
+data/raw/images/train/wheat_septoria_blotch_blotch (4).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (4).png,108,wheat septoria blotch,Wheat,7211
+data/raw/images/train/wheat_septoria_blotch_blotch (40).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (40).png,108,wheat septoria blotch,Wheat,7212
+data/raw/images/train/wheat_septoria_blotch_blotch (41).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (41).png,108,wheat septoria blotch,Wheat,7213
+data/raw/images/train/wheat_septoria_blotch_blotch (42).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (42).png,108,wheat septoria blotch,Wheat,7214
+data/raw/images/train/wheat_septoria_blotch_blotch (43).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (43).png,108,wheat septoria blotch,Wheat,7215
+data/raw/images/train/wheat_septoria_blotch_blotch (44).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (44).png,108,wheat septoria blotch,Wheat,7216
+data/raw/images/train/wheat_septoria_blotch_blotch (45).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (45).png,108,wheat septoria blotch,Wheat,7217
+data/raw/images/train/wheat_septoria_blotch_blotch (46).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (46).png,108,wheat septoria blotch,Wheat,7218
+data/raw/images/train/wheat_septoria_blotch_blotch (47).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (47).png,108,wheat septoria blotch,Wheat,7219
+data/raw/images/train/wheat_septoria_blotch_blotch (48).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (48).png,108,wheat septoria blotch,Wheat,7220
+data/raw/images/train/wheat_septoria_blotch_blotch (49).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (49).png,108,wheat septoria blotch,Wheat,7221
+data/raw/images/train/wheat_septoria_blotch_blotch (5).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (5).png,108,wheat septoria blotch,Wheat,7222
+data/raw/images/train/wheat_septoria_blotch_blotch (51).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (51).png,108,wheat septoria blotch,Wheat,7223
+data/raw/images/train/wheat_septoria_blotch_blotch (52).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (52).png,108,wheat septoria blotch,Wheat,7224
+data/raw/images/train/wheat_septoria_blotch_blotch (53).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (53).png,108,wheat septoria blotch,Wheat,7225
+data/raw/images/train/wheat_septoria_blotch_blotch (54).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (54).png,108,wheat septoria blotch,Wheat,7226
+data/raw/images/train/wheat_septoria_blotch_blotch (56).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (56).png,108,wheat septoria blotch,Wheat,7227
+data/raw/images/train/wheat_septoria_blotch_blotch (57).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (57).png,108,wheat septoria blotch,Wheat,7228
+data/raw/images/train/wheat_septoria_blotch_blotch (6).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (6).png,108,wheat septoria blotch,Wheat,7229
+data/raw/images/train/wheat_septoria_blotch_blotch (61).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (61).png,108,wheat septoria blotch,Wheat,7230
+data/raw/images/train/wheat_septoria_blotch_blotch (62).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (62).png,108,wheat septoria blotch,Wheat,7231
+data/raw/images/train/wheat_septoria_blotch_blotch (65).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (65).png,108,wheat septoria blotch,Wheat,7232
+data/raw/images/train/wheat_septoria_blotch_blotch (66).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (66).png,108,wheat septoria blotch,Wheat,7233
+data/raw/images/train/wheat_septoria_blotch_blotch (67).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (67).png,108,wheat septoria blotch,Wheat,7234
+data/raw/images/train/wheat_septoria_blotch_blotch (68).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (68).png,108,wheat septoria blotch,Wheat,7235
+data/raw/images/train/wheat_septoria_blotch_blotch (7).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (7).png,108,wheat septoria blotch,Wheat,7236
+data/raw/images/train/wheat_septoria_blotch_blotch (70).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (70).png,108,wheat septoria blotch,Wheat,7237
+data/raw/images/train/wheat_septoria_blotch_blotch (71).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (71).png,108,wheat septoria blotch,Wheat,7238
+data/raw/images/train/wheat_septoria_blotch_blotch (72).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (72).png,108,wheat septoria blotch,Wheat,7239
+data/raw/images/train/wheat_septoria_blotch_blotch (73).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (73).png,108,wheat septoria blotch,Wheat,7240
+data/raw/images/train/wheat_septoria_blotch_blotch (75).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (75).png,108,wheat septoria blotch,Wheat,7241
+data/raw/images/train/wheat_septoria_blotch_blotch (76).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (76).png,108,wheat septoria blotch,Wheat,7242
+data/raw/images/train/wheat_septoria_blotch_blotch (77).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (77).png,108,wheat septoria blotch,Wheat,7243
+data/raw/images/train/wheat_septoria_blotch_blotch (78).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (78).png,108,wheat septoria blotch,Wheat,7244
+data/raw/images/train/wheat_septoria_blotch_blotch (8).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (8).png,108,wheat septoria blotch,Wheat,7245
+data/raw/images/train/wheat_septoria_blotch_blotch (80).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (80).png,108,wheat septoria blotch,Wheat,7246
+data/raw/images/train/wheat_septoria_blotch_blotch (81).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (81).png,108,wheat septoria blotch,Wheat,7247
+data/raw/images/train/wheat_septoria_blotch_blotch (82).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (82).png,108,wheat septoria blotch,Wheat,7248
+data/raw/images/train/wheat_septoria_blotch_blotch (83).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (83).png,108,wheat septoria blotch,Wheat,7249
+data/raw/images/train/wheat_septoria_blotch_blotch (84).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (84).png,108,wheat septoria blotch,Wheat,7250
+data/raw/images/train/wheat_septoria_blotch_blotch (85).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (85).png,108,wheat septoria blotch,Wheat,7251
+data/raw/images/train/wheat_septoria_blotch_blotch (86).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (86).png,108,wheat septoria blotch,Wheat,7252
+data/raw/images/train/wheat_septoria_blotch_blotch (88).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (88).png,108,wheat septoria blotch,Wheat,7253
+data/raw/images/train/wheat_septoria_blotch_blotch (89).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (89).png,108,wheat septoria blotch,Wheat,7254
+data/raw/images/train/wheat_septoria_blotch_blotch (9).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (9).png,108,wheat septoria blotch,Wheat,7255
+data/raw/images/train/wheat_septoria_blotch_blotch (92).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (92).png,108,wheat septoria blotch,Wheat,7256
+data/raw/images/train/wheat_septoria_blotch_blotch (93).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (93).png,108,wheat septoria blotch,Wheat,7257
+data/raw/images/train/wheat_septoria_blotch_blotch (94).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (94).png,108,wheat septoria blotch,Wheat,7258
+data/raw/images/train/wheat_septoria_blotch_blotch (95).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (95).png,108,wheat septoria blotch,Wheat,7259
+data/raw/images/train/wheat_septoria_blotch_blotch (96).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (96).png,108,wheat septoria blotch,Wheat,7260
+data/raw/images/train/wheat_septoria_blotch_blotch (97).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (97).png,108,wheat septoria blotch,Wheat,7261
+data/raw/images/train/wheat_septoria_blotch_blotch (98).jpg,data/raw/annotations/train/wheat_septoria_blotch_blotch (98).png,108,wheat septoria blotch,Wheat,7262
+data/raw/images/train/wheat_septoria_blotch_google_septoria (1).jpg,data/raw/annotations/train/wheat_septoria_blotch_google_septoria (1).png,108,wheat septoria blotch,Wheat,7263
+data/raw/images/train/wheat_septoria_blotch_google_septoria (10).jpg,data/raw/annotations/train/wheat_septoria_blotch_google_septoria (10).png,108,wheat septoria blotch,Wheat,7264
+data/raw/images/train/wheat_septoria_blotch_google_septoria (12).jpg,data/raw/annotations/train/wheat_septoria_blotch_google_septoria (12).png,108,wheat septoria blotch,Wheat,7265
+data/raw/images/train/wheat_septoria_blotch_google_septoria (13).jpg,data/raw/annotations/train/wheat_septoria_blotch_google_septoria (13).png,108,wheat septoria blotch,Wheat,7266
+data/raw/images/train/wheat_septoria_blotch_google_septoria (14).jpg,data/raw/annotations/train/wheat_septoria_blotch_google_septoria (14).png,108,wheat septoria blotch,Wheat,7267
+data/raw/images/train/wheat_septoria_blotch_google_septoria (17).jpg,data/raw/annotations/train/wheat_septoria_blotch_google_septoria (17).png,108,wheat septoria blotch,Wheat,7268
+data/raw/images/train/wheat_septoria_blotch_google_septoria (20).jpg,data/raw/annotations/train/wheat_septoria_blotch_google_septoria (20).png,108,wheat septoria blotch,Wheat,7269
+data/raw/images/train/wheat_septoria_blotch_google_septoria (21).jpg,data/raw/annotations/train/wheat_septoria_blotch_google_septoria (21).png,108,wheat septoria blotch,Wheat,7270
+data/raw/images/train/wheat_septoria_blotch_google_septoria (22).jpg,data/raw/annotations/train/wheat_septoria_blotch_google_septoria (22).png,108,wheat septoria blotch,Wheat,7271
+data/raw/images/train/wheat_septoria_blotch_google_septoria (24).jpg,data/raw/annotations/train/wheat_septoria_blotch_google_septoria (24).png,108,wheat septoria blotch,Wheat,7272
+data/raw/images/train/wheat_septoria_blotch_google_septoria (26).jpg,data/raw/annotations/train/wheat_septoria_blotch_google_septoria (26).png,108,wheat septoria blotch,Wheat,7273
+data/raw/images/train/wheat_septoria_blotch_google_septoria (4).jpg,data/raw/annotations/train/wheat_septoria_blotch_google_septoria (4).png,108,wheat septoria blotch,Wheat,7274
+data/raw/images/train/wheat_septoria_blotch_google_septoria (6).jpg,data/raw/annotations/train/wheat_septoria_blotch_google_septoria (6).png,108,wheat septoria blotch,Wheat,7275
+data/raw/images/train/wheat_septoria_blotch_google_septoria (7).jpg,data/raw/annotations/train/wheat_septoria_blotch_google_septoria (7).png,108,wheat septoria blotch,Wheat,7276
+data/raw/images/train/wheat_stem_rust_Baidu_0002.jpg,data/raw/annotations/train/wheat_stem_rust_Baidu_0002.png,109,wheat stem rust,Wheat,7277
+data/raw/images/train/wheat_stem_rust_Baidu_0101.jpg,data/raw/annotations/train/wheat_stem_rust_Baidu_0101.png,109,wheat stem rust,Wheat,7278
+data/raw/images/train/wheat_stem_rust_Baidu_0109.jpg,data/raw/annotations/train/wheat_stem_rust_Baidu_0109.png,109,wheat stem rust,Wheat,7279
+data/raw/images/train/wheat_stem_rust_Baidu_0124.jpg,data/raw/annotations/train/wheat_stem_rust_Baidu_0124.png,109,wheat stem rust,Wheat,7280
+data/raw/images/train/wheat_stem_rust_Baidu_0210.jpg,data/raw/annotations/train/wheat_stem_rust_Baidu_0210.png,109,wheat stem rust,Wheat,7281
+data/raw/images/train/wheat_stem_rust_Baidu_0252.jpg,data/raw/annotations/train/wheat_stem_rust_Baidu_0252.png,109,wheat stem rust,Wheat,7282
+data/raw/images/train/wheat_stem_rust_Baidu_0259.jpg,data/raw/annotations/train/wheat_stem_rust_Baidu_0259.png,109,wheat stem rust,Wheat,7283
+data/raw/images/train/wheat_stem_rust_Bing_0000.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0000.png,109,wheat stem rust,Wheat,7284
+data/raw/images/train/wheat_stem_rust_Bing_0001.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0001.png,109,wheat stem rust,Wheat,7285
+data/raw/images/train/wheat_stem_rust_Bing_0004.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0004.png,109,wheat stem rust,Wheat,7286
+data/raw/images/train/wheat_stem_rust_Bing_0009.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0009.png,109,wheat stem rust,Wheat,7287
+data/raw/images/train/wheat_stem_rust_Bing_0012.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0012.png,109,wheat stem rust,Wheat,7288
+data/raw/images/train/wheat_stem_rust_Bing_0013.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0013.png,109,wheat stem rust,Wheat,7289
+data/raw/images/train/wheat_stem_rust_Bing_0014.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0014.png,109,wheat stem rust,Wheat,7290
+data/raw/images/train/wheat_stem_rust_Bing_0020.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0020.png,109,wheat stem rust,Wheat,7291
+data/raw/images/train/wheat_stem_rust_Bing_0027.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0027.png,109,wheat stem rust,Wheat,7292
+data/raw/images/train/wheat_stem_rust_Bing_0028.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0028.png,109,wheat stem rust,Wheat,7293
+data/raw/images/train/wheat_stem_rust_Bing_0031.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0031.png,109,wheat stem rust,Wheat,7294
+data/raw/images/train/wheat_stem_rust_Bing_0035.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0035.png,109,wheat stem rust,Wheat,7295
+data/raw/images/train/wheat_stem_rust_Bing_0037.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0037.png,109,wheat stem rust,Wheat,7296
+data/raw/images/train/wheat_stem_rust_Bing_0038.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0038.png,109,wheat stem rust,Wheat,7297
+data/raw/images/train/wheat_stem_rust_Bing_0046.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0046.png,109,wheat stem rust,Wheat,7298
+data/raw/images/train/wheat_stem_rust_Bing_0050.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0050.png,109,wheat stem rust,Wheat,7299
+data/raw/images/train/wheat_stem_rust_Bing_0059.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0059.png,109,wheat stem rust,Wheat,7300
+data/raw/images/train/wheat_stem_rust_Bing_0065.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0065.png,109,wheat stem rust,Wheat,7301
+data/raw/images/train/wheat_stem_rust_Bing_0068.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0068.png,109,wheat stem rust,Wheat,7302
+data/raw/images/train/wheat_stem_rust_Bing_0069.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0069.png,109,wheat stem rust,Wheat,7303
+data/raw/images/train/wheat_stem_rust_Bing_0071.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0071.png,109,wheat stem rust,Wheat,7304
+data/raw/images/train/wheat_stem_rust_Bing_0072.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0072.png,109,wheat stem rust,Wheat,7305
+data/raw/images/train/wheat_stem_rust_Bing_0074.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0074.png,109,wheat stem rust,Wheat,7306
+data/raw/images/train/wheat_stem_rust_Bing_0077.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0077.png,109,wheat stem rust,Wheat,7307
+data/raw/images/train/wheat_stem_rust_Bing_0078.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0078.png,109,wheat stem rust,Wheat,7308
+data/raw/images/train/wheat_stem_rust_Bing_0079.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0079.png,109,wheat stem rust,Wheat,7309
+data/raw/images/train/wheat_stem_rust_Bing_0080.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0080.png,109,wheat stem rust,Wheat,7310
+data/raw/images/train/wheat_stem_rust_Bing_0081.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0081.png,109,wheat stem rust,Wheat,7311
+data/raw/images/train/wheat_stem_rust_Bing_0083.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0083.png,109,wheat stem rust,Wheat,7312
+data/raw/images/train/wheat_stem_rust_Bing_0085.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0085.png,109,wheat stem rust,Wheat,7313
+data/raw/images/train/wheat_stem_rust_Bing_0089.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0089.png,109,wheat stem rust,Wheat,7314
+data/raw/images/train/wheat_stem_rust_Bing_0101.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0101.png,109,wheat stem rust,Wheat,7315
+data/raw/images/train/wheat_stem_rust_Bing_0102.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0102.png,109,wheat stem rust,Wheat,7316
+data/raw/images/train/wheat_stem_rust_Bing_0104.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0104.png,109,wheat stem rust,Wheat,7317
+data/raw/images/train/wheat_stem_rust_Bing_0111.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0111.png,109,wheat stem rust,Wheat,7318
+data/raw/images/train/wheat_stem_rust_Bing_0115.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0115.png,109,wheat stem rust,Wheat,7319
+data/raw/images/train/wheat_stem_rust_Bing_0136.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0136.png,109,wheat stem rust,Wheat,7320
+data/raw/images/train/wheat_stem_rust_Bing_0137.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0137.png,109,wheat stem rust,Wheat,7321
+data/raw/images/train/wheat_stem_rust_Bing_0139.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0139.png,109,wheat stem rust,Wheat,7322
+data/raw/images/train/wheat_stem_rust_Bing_0144.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0144.png,109,wheat stem rust,Wheat,7323
+data/raw/images/train/wheat_stem_rust_Bing_0148.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0148.png,109,wheat stem rust,Wheat,7324
+data/raw/images/train/wheat_stem_rust_Bing_0152.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0152.png,109,wheat stem rust,Wheat,7325
+data/raw/images/train/wheat_stem_rust_Bing_0157.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0157.png,109,wheat stem rust,Wheat,7326
+data/raw/images/train/wheat_stem_rust_Bing_0167.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0167.png,109,wheat stem rust,Wheat,7327
+data/raw/images/train/wheat_stem_rust_Bing_0168.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0168.png,109,wheat stem rust,Wheat,7328
+data/raw/images/train/wheat_stem_rust_Bing_0169.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0169.png,109,wheat stem rust,Wheat,7329
+data/raw/images/train/wheat_stem_rust_Bing_0170.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0170.png,109,wheat stem rust,Wheat,7330
+data/raw/images/train/wheat_stem_rust_Bing_0171.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0171.png,109,wheat stem rust,Wheat,7331
+data/raw/images/train/wheat_stem_rust_Bing_0173.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0173.png,109,wheat stem rust,Wheat,7332
+data/raw/images/train/wheat_stem_rust_Bing_0180.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0180.png,109,wheat stem rust,Wheat,7333
+data/raw/images/train/wheat_stem_rust_Bing_0184.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0184.png,109,wheat stem rust,Wheat,7334
+data/raw/images/train/wheat_stem_rust_Bing_0185.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0185.png,109,wheat stem rust,Wheat,7335
+data/raw/images/train/wheat_stem_rust_Bing_0190.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0190.png,109,wheat stem rust,Wheat,7336
+data/raw/images/train/wheat_stem_rust_Bing_0197.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0197.png,109,wheat stem rust,Wheat,7337
+data/raw/images/train/wheat_stem_rust_Bing_0199.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0199.png,109,wheat stem rust,Wheat,7338
+data/raw/images/train/wheat_stem_rust_Bing_0202.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0202.png,109,wheat stem rust,Wheat,7339
+data/raw/images/train/wheat_stem_rust_Bing_0204.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0204.png,109,wheat stem rust,Wheat,7340
+data/raw/images/train/wheat_stem_rust_Bing_0210.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0210.png,109,wheat stem rust,Wheat,7341
+data/raw/images/train/wheat_stem_rust_Bing_0211.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0211.png,109,wheat stem rust,Wheat,7342
+data/raw/images/train/wheat_stem_rust_Bing_0216.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0216.png,109,wheat stem rust,Wheat,7343
+data/raw/images/train/wheat_stem_rust_Bing_0218.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0218.png,109,wheat stem rust,Wheat,7344
+data/raw/images/train/wheat_stem_rust_Bing_0221.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0221.png,109,wheat stem rust,Wheat,7345
+data/raw/images/train/wheat_stem_rust_Bing_0227.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0227.png,109,wheat stem rust,Wheat,7346
+data/raw/images/train/wheat_stem_rust_Bing_0231.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0231.png,109,wheat stem rust,Wheat,7347
+data/raw/images/train/wheat_stem_rust_Bing_0236.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0236.png,109,wheat stem rust,Wheat,7348
+data/raw/images/train/wheat_stem_rust_Bing_0238.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0238.png,109,wheat stem rust,Wheat,7349
+data/raw/images/train/wheat_stem_rust_Bing_0257.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0257.png,109,wheat stem rust,Wheat,7350
+data/raw/images/train/wheat_stem_rust_Bing_0258.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0258.png,109,wheat stem rust,Wheat,7351
+data/raw/images/train/wheat_stem_rust_Bing_0259.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0259.png,109,wheat stem rust,Wheat,7352
+data/raw/images/train/wheat_stem_rust_Bing_0264.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0264.png,109,wheat stem rust,Wheat,7353
+data/raw/images/train/wheat_stem_rust_Bing_0266.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0266.png,109,wheat stem rust,Wheat,7354
+data/raw/images/train/wheat_stem_rust_Bing_0271.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0271.png,109,wheat stem rust,Wheat,7355
+data/raw/images/train/wheat_stem_rust_Bing_0272.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0272.png,109,wheat stem rust,Wheat,7356
+data/raw/images/train/wheat_stem_rust_Bing_0274.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0274.png,109,wheat stem rust,Wheat,7357
+data/raw/images/train/wheat_stem_rust_Bing_0281.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0281.png,109,wheat stem rust,Wheat,7358
+data/raw/images/train/wheat_stem_rust_Bing_0283.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0283.png,109,wheat stem rust,Wheat,7359
+data/raw/images/train/wheat_stem_rust_Bing_0288.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0288.png,109,wheat stem rust,Wheat,7360
+data/raw/images/train/wheat_stem_rust_Bing_0292.jpg,data/raw/annotations/train/wheat_stem_rust_Bing_0292.png,109,wheat stem rust,Wheat,7361
+data/raw/images/train/wheat_stem_rust_Google_0010.jpg,data/raw/annotations/train/wheat_stem_rust_Google_0010.png,109,wheat stem rust,Wheat,7362
+data/raw/images/train/wheat_stem_rust_Google_0016.jpg,data/raw/annotations/train/wheat_stem_rust_Google_0016.png,109,wheat stem rust,Wheat,7363
+data/raw/images/train/wheat_stem_rust_Google_0028.jpg,data/raw/annotations/train/wheat_stem_rust_Google_0028.png,109,wheat stem rust,Wheat,7364
+data/raw/images/train/wheat_stem_rust_Google_0029.jpg,data/raw/annotations/train/wheat_stem_rust_Google_0029.png,109,wheat stem rust,Wheat,7365
+data/raw/images/train/wheat_stem_rust_Google_0035.jpg,data/raw/annotations/train/wheat_stem_rust_Google_0035.png,109,wheat stem rust,Wheat,7366
+data/raw/images/train/wheat_stem_rust_Google_0052.jpg,data/raw/annotations/train/wheat_stem_rust_Google_0052.png,109,wheat stem rust,Wheat,7367
+data/raw/images/train/wheat_stem_rust_Google_0119.jpg,data/raw/annotations/train/wheat_stem_rust_Google_0119.png,109,wheat stem rust,Wheat,7368
+data/raw/images/train/wheat_stem_rust_Google_0133.jpg,data/raw/annotations/train/wheat_stem_rust_Google_0133.png,109,wheat stem rust,Wheat,7369
+data/raw/images/train/wheat_stem_rust_Google_0143.jpg,data/raw/annotations/train/wheat_stem_rust_Google_0143.png,109,wheat stem rust,Wheat,7370
+data/raw/images/train/wheat_stem_rust_Google_0178.jpg,data/raw/annotations/train/wheat_stem_rust_Google_0178.png,109,wheat stem rust,Wheat,7371
+data/raw/images/train/wheat_stem_rust_Google_0213.jpg,data/raw/annotations/train/wheat_stem_rust_Google_0213.png,109,wheat stem rust,Wheat,7372
+data/raw/images/train/wheat_stem_rust_Google_0244.jpg,data/raw/annotations/train/wheat_stem_rust_Google_0244.png,109,wheat stem rust,Wheat,7373
+data/raw/images/train/wheat_stem_rust_Google_0272.jpg,data/raw/annotations/train/wheat_stem_rust_Google_0272.png,109,wheat stem rust,Wheat,7374
+data/raw/images/train/wheat_stem_rust_Google_0306.jpg,data/raw/annotations/train/wheat_stem_rust_Google_0306.png,109,wheat stem rust,Wheat,7375
+data/raw/images/train/wheat_stem_rust_Google_0312.jpg,data/raw/annotations/train/wheat_stem_rust_Google_0312.png,109,wheat stem rust,Wheat,7376
+data/raw/images/train/wheat_stem_rust_Google_0357.jpg,data/raw/annotations/train/wheat_stem_rust_Google_0357.png,109,wheat stem rust,Wheat,7377
+data/raw/images/train/wheat_stem_rust_Google_0385.jpg,data/raw/annotations/train/wheat_stem_rust_Google_0385.png,109,wheat stem rust,Wheat,7378
+data/raw/images/train/wheat_stripe_rust_Baidu_0000.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0000.png,110,wheat stripe rust,Wheat,7379
+data/raw/images/train/wheat_stripe_rust_Baidu_0002.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0002.png,110,wheat stripe rust,Wheat,7380
+data/raw/images/train/wheat_stripe_rust_Baidu_0003.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0003.png,110,wheat stripe rust,Wheat,7381
+data/raw/images/train/wheat_stripe_rust_Baidu_0004.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0004.png,110,wheat stripe rust,Wheat,7382
+data/raw/images/train/wheat_stripe_rust_Baidu_0007.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0007.png,110,wheat stripe rust,Wheat,7383
+data/raw/images/train/wheat_stripe_rust_Baidu_0008.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0008.png,110,wheat stripe rust,Wheat,7384
+data/raw/images/train/wheat_stripe_rust_Baidu_0009.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0009.png,110,wheat stripe rust,Wheat,7385
+data/raw/images/train/wheat_stripe_rust_Baidu_0010.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0010.png,110,wheat stripe rust,Wheat,7386
+data/raw/images/train/wheat_stripe_rust_Baidu_0012.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0012.png,110,wheat stripe rust,Wheat,7387
+data/raw/images/train/wheat_stripe_rust_Baidu_0013.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0013.png,110,wheat stripe rust,Wheat,7388
+data/raw/images/train/wheat_stripe_rust_Baidu_0017.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0017.png,110,wheat stripe rust,Wheat,7389
+data/raw/images/train/wheat_stripe_rust_Baidu_0026.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0026.png,110,wheat stripe rust,Wheat,7390
+data/raw/images/train/wheat_stripe_rust_Baidu_0027.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0027.png,110,wheat stripe rust,Wheat,7391
+data/raw/images/train/wheat_stripe_rust_Baidu_0028.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0028.png,110,wheat stripe rust,Wheat,7392
+data/raw/images/train/wheat_stripe_rust_Baidu_0038.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0038.png,110,wheat stripe rust,Wheat,7393
+data/raw/images/train/wheat_stripe_rust_Baidu_0039.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0039.png,110,wheat stripe rust,Wheat,7394
+data/raw/images/train/wheat_stripe_rust_Baidu_0042.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0042.png,110,wheat stripe rust,Wheat,7395
+data/raw/images/train/wheat_stripe_rust_Baidu_0046.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0046.png,110,wheat stripe rust,Wheat,7396
+data/raw/images/train/wheat_stripe_rust_Baidu_0048.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0048.png,110,wheat stripe rust,Wheat,7397
+data/raw/images/train/wheat_stripe_rust_Baidu_0054.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0054.png,110,wheat stripe rust,Wheat,7398
+data/raw/images/train/wheat_stripe_rust_Baidu_0056.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0056.png,110,wheat stripe rust,Wheat,7399
+data/raw/images/train/wheat_stripe_rust_Baidu_0059.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0059.png,110,wheat stripe rust,Wheat,7400
+data/raw/images/train/wheat_stripe_rust_Baidu_0064.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0064.png,110,wheat stripe rust,Wheat,7401
+data/raw/images/train/wheat_stripe_rust_Baidu_0065.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0065.png,110,wheat stripe rust,Wheat,7402
+data/raw/images/train/wheat_stripe_rust_Baidu_0071.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0071.png,110,wheat stripe rust,Wheat,7403
+data/raw/images/train/wheat_stripe_rust_Baidu_0080.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0080.png,110,wheat stripe rust,Wheat,7404
+data/raw/images/train/wheat_stripe_rust_Baidu_0086.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0086.png,110,wheat stripe rust,Wheat,7405
+data/raw/images/train/wheat_stripe_rust_Baidu_0087.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0087.png,110,wheat stripe rust,Wheat,7406
+data/raw/images/train/wheat_stripe_rust_Baidu_0092.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0092.png,110,wheat stripe rust,Wheat,7407
+data/raw/images/train/wheat_stripe_rust_Baidu_0094.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0094.png,110,wheat stripe rust,Wheat,7408
+data/raw/images/train/wheat_stripe_rust_Baidu_0097.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0097.png,110,wheat stripe rust,Wheat,7409
+data/raw/images/train/wheat_stripe_rust_Baidu_0108.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0108.png,110,wheat stripe rust,Wheat,7410
+data/raw/images/train/wheat_stripe_rust_Baidu_0109.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0109.png,110,wheat stripe rust,Wheat,7411
+data/raw/images/train/wheat_stripe_rust_Baidu_0129.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0129.png,110,wheat stripe rust,Wheat,7412
+data/raw/images/train/wheat_stripe_rust_Baidu_0133.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0133.png,110,wheat stripe rust,Wheat,7413
+data/raw/images/train/wheat_stripe_rust_Baidu_0142.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0142.png,110,wheat stripe rust,Wheat,7414
+data/raw/images/train/wheat_stripe_rust_Baidu_0149.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0149.png,110,wheat stripe rust,Wheat,7415
+data/raw/images/train/wheat_stripe_rust_Baidu_0154.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0154.png,110,wheat stripe rust,Wheat,7416
+data/raw/images/train/wheat_stripe_rust_Baidu_0165.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0165.png,110,wheat stripe rust,Wheat,7417
+data/raw/images/train/wheat_stripe_rust_Baidu_0185.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0185.png,110,wheat stripe rust,Wheat,7418
+data/raw/images/train/wheat_stripe_rust_Baidu_0186.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0186.png,110,wheat stripe rust,Wheat,7419
+data/raw/images/train/wheat_stripe_rust_Baidu_0187.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0187.png,110,wheat stripe rust,Wheat,7420
+data/raw/images/train/wheat_stripe_rust_Baidu_0196.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0196.png,110,wheat stripe rust,Wheat,7421
+data/raw/images/train/wheat_stripe_rust_Baidu_0202.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0202.png,110,wheat stripe rust,Wheat,7422
+data/raw/images/train/wheat_stripe_rust_Baidu_0203.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0203.png,110,wheat stripe rust,Wheat,7423
+data/raw/images/train/wheat_stripe_rust_Baidu_0213.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0213.png,110,wheat stripe rust,Wheat,7424
+data/raw/images/train/wheat_stripe_rust_Baidu_0215.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0215.png,110,wheat stripe rust,Wheat,7425
+data/raw/images/train/wheat_stripe_rust_Baidu_0216.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0216.png,110,wheat stripe rust,Wheat,7426
+data/raw/images/train/wheat_stripe_rust_Baidu_0217.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0217.png,110,wheat stripe rust,Wheat,7427
+data/raw/images/train/wheat_stripe_rust_Baidu_0219.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0219.png,110,wheat stripe rust,Wheat,7428
+data/raw/images/train/wheat_stripe_rust_Baidu_0224.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0224.png,110,wheat stripe rust,Wheat,7429
+data/raw/images/train/wheat_stripe_rust_Baidu_0234.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0234.png,110,wheat stripe rust,Wheat,7430
+data/raw/images/train/wheat_stripe_rust_Baidu_0242.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0242.png,110,wheat stripe rust,Wheat,7431
+data/raw/images/train/wheat_stripe_rust_Baidu_0245.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0245.png,110,wheat stripe rust,Wheat,7432
+data/raw/images/train/wheat_stripe_rust_Baidu_0246.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0246.png,110,wheat stripe rust,Wheat,7433
+data/raw/images/train/wheat_stripe_rust_Baidu_0248.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0248.png,110,wheat stripe rust,Wheat,7434
+data/raw/images/train/wheat_stripe_rust_Baidu_0250.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0250.png,110,wheat stripe rust,Wheat,7435
+data/raw/images/train/wheat_stripe_rust_Baidu_0256.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0256.png,110,wheat stripe rust,Wheat,7436
+data/raw/images/train/wheat_stripe_rust_Baidu_0262.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0262.png,110,wheat stripe rust,Wheat,7437
+data/raw/images/train/wheat_stripe_rust_Baidu_0264.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0264.png,110,wheat stripe rust,Wheat,7438
+data/raw/images/train/wheat_stripe_rust_Baidu_0269.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0269.png,110,wheat stripe rust,Wheat,7439
+data/raw/images/train/wheat_stripe_rust_Baidu_0280.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0280.png,110,wheat stripe rust,Wheat,7440
+data/raw/images/train/wheat_stripe_rust_Baidu_0285.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0285.png,110,wheat stripe rust,Wheat,7441
+data/raw/images/train/wheat_stripe_rust_Baidu_0289.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0289.png,110,wheat stripe rust,Wheat,7442
+data/raw/images/train/wheat_stripe_rust_Baidu_0297.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0297.png,110,wheat stripe rust,Wheat,7443
+data/raw/images/train/wheat_stripe_rust_Baidu_0307.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0307.png,110,wheat stripe rust,Wheat,7444
+data/raw/images/train/wheat_stripe_rust_Baidu_0310.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0310.png,110,wheat stripe rust,Wheat,7445
+data/raw/images/train/wheat_stripe_rust_Baidu_0311.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0311.png,110,wheat stripe rust,Wheat,7446
+data/raw/images/train/wheat_stripe_rust_Baidu_0316.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0316.png,110,wheat stripe rust,Wheat,7447
+data/raw/images/train/wheat_stripe_rust_Baidu_0321.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0321.png,110,wheat stripe rust,Wheat,7448
+data/raw/images/train/wheat_stripe_rust_Baidu_0322.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0322.png,110,wheat stripe rust,Wheat,7449
+data/raw/images/train/wheat_stripe_rust_Baidu_0324.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0324.png,110,wheat stripe rust,Wheat,7450
+data/raw/images/train/wheat_stripe_rust_Baidu_0329.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0329.png,110,wheat stripe rust,Wheat,7451
+data/raw/images/train/wheat_stripe_rust_Baidu_0330.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0330.png,110,wheat stripe rust,Wheat,7452
+data/raw/images/train/wheat_stripe_rust_Baidu_0353.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0353.png,110,wheat stripe rust,Wheat,7453
+data/raw/images/train/wheat_stripe_rust_Baidu_0359.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0359.png,110,wheat stripe rust,Wheat,7454
+data/raw/images/train/wheat_stripe_rust_Baidu_0363.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0363.png,110,wheat stripe rust,Wheat,7455
+data/raw/images/train/wheat_stripe_rust_Baidu_0364.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0364.png,110,wheat stripe rust,Wheat,7456
+data/raw/images/train/wheat_stripe_rust_Baidu_0365.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0365.png,110,wheat stripe rust,Wheat,7457
+data/raw/images/train/wheat_stripe_rust_Baidu_0366.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0366.png,110,wheat stripe rust,Wheat,7458
+data/raw/images/train/wheat_stripe_rust_Baidu_0368.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0368.png,110,wheat stripe rust,Wheat,7459
+data/raw/images/train/wheat_stripe_rust_Baidu_0375.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0375.png,110,wheat stripe rust,Wheat,7460
+data/raw/images/train/wheat_stripe_rust_Baidu_0376.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0376.png,110,wheat stripe rust,Wheat,7461
+data/raw/images/train/wheat_stripe_rust_Baidu_0378.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0378.png,110,wheat stripe rust,Wheat,7462
+data/raw/images/train/wheat_stripe_rust_Baidu_0397.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0397.png,110,wheat stripe rust,Wheat,7463
+data/raw/images/train/wheat_stripe_rust_Baidu_0404.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0404.png,110,wheat stripe rust,Wheat,7464
+data/raw/images/train/wheat_stripe_rust_Baidu_0407.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0407.png,110,wheat stripe rust,Wheat,7465
+data/raw/images/train/wheat_stripe_rust_Baidu_0408.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0408.png,110,wheat stripe rust,Wheat,7466
+data/raw/images/train/wheat_stripe_rust_Baidu_0409.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0409.png,110,wheat stripe rust,Wheat,7467
+data/raw/images/train/wheat_stripe_rust_Baidu_0411.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0411.png,110,wheat stripe rust,Wheat,7468
+data/raw/images/train/wheat_stripe_rust_Baidu_0415.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0415.png,110,wheat stripe rust,Wheat,7469
+data/raw/images/train/wheat_stripe_rust_Baidu_0421.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0421.png,110,wheat stripe rust,Wheat,7470
+data/raw/images/train/wheat_stripe_rust_Baidu_0422.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0422.png,110,wheat stripe rust,Wheat,7471
+data/raw/images/train/wheat_stripe_rust_Baidu_0423.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0423.png,110,wheat stripe rust,Wheat,7472
+data/raw/images/train/wheat_stripe_rust_Baidu_0433.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0433.png,110,wheat stripe rust,Wheat,7473
+data/raw/images/train/wheat_stripe_rust_Baidu_0441.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0441.png,110,wheat stripe rust,Wheat,7474
+data/raw/images/train/wheat_stripe_rust_Baidu_0442.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0442.png,110,wheat stripe rust,Wheat,7475
+data/raw/images/train/wheat_stripe_rust_Baidu_0447.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0447.png,110,wheat stripe rust,Wheat,7476
+data/raw/images/train/wheat_stripe_rust_Baidu_0449.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0449.png,110,wheat stripe rust,Wheat,7477
+data/raw/images/train/wheat_stripe_rust_Baidu_0451.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0451.png,110,wheat stripe rust,Wheat,7478
+data/raw/images/train/wheat_stripe_rust_Baidu_0455.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0455.png,110,wheat stripe rust,Wheat,7479
+data/raw/images/train/wheat_stripe_rust_Baidu_0456.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0456.png,110,wheat stripe rust,Wheat,7480
+data/raw/images/train/wheat_stripe_rust_Baidu_0459.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0459.png,110,wheat stripe rust,Wheat,7481
+data/raw/images/train/wheat_stripe_rust_Baidu_0466.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0466.png,110,wheat stripe rust,Wheat,7482
+data/raw/images/train/wheat_stripe_rust_Baidu_0468.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0468.png,110,wheat stripe rust,Wheat,7483
+data/raw/images/train/wheat_stripe_rust_Baidu_0472.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0472.png,110,wheat stripe rust,Wheat,7484
+data/raw/images/train/wheat_stripe_rust_Baidu_0474.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0474.png,110,wheat stripe rust,Wheat,7485
+data/raw/images/train/wheat_stripe_rust_Baidu_0485.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0485.png,110,wheat stripe rust,Wheat,7486
+data/raw/images/train/wheat_stripe_rust_Baidu_0487.jpg,data/raw/annotations/train/wheat_stripe_rust_Baidu_0487.png,110,wheat stripe rust,Wheat,7487
+data/raw/images/train/wheat_stripe_rust_Bing_0000.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0000.png,110,wheat stripe rust,Wheat,7488
+data/raw/images/train/wheat_stripe_rust_Bing_0001.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0001.png,110,wheat stripe rust,Wheat,7489
+data/raw/images/train/wheat_stripe_rust_Bing_0003.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0003.png,110,wheat stripe rust,Wheat,7490
+data/raw/images/train/wheat_stripe_rust_Bing_0006.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0006.png,110,wheat stripe rust,Wheat,7491
+data/raw/images/train/wheat_stripe_rust_Bing_0012.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0012.png,110,wheat stripe rust,Wheat,7492
+data/raw/images/train/wheat_stripe_rust_Bing_0014.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0014.png,110,wheat stripe rust,Wheat,7493
+data/raw/images/train/wheat_stripe_rust_Bing_0016.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0016.png,110,wheat stripe rust,Wheat,7494
+data/raw/images/train/wheat_stripe_rust_Bing_0019.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0019.png,110,wheat stripe rust,Wheat,7495
+data/raw/images/train/wheat_stripe_rust_Bing_0020.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0020.png,110,wheat stripe rust,Wheat,7496
+data/raw/images/train/wheat_stripe_rust_Bing_0023.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0023.png,110,wheat stripe rust,Wheat,7497
+data/raw/images/train/wheat_stripe_rust_Bing_0025.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0025.png,110,wheat stripe rust,Wheat,7498
+data/raw/images/train/wheat_stripe_rust_Bing_0027.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0027.png,110,wheat stripe rust,Wheat,7499
+data/raw/images/train/wheat_stripe_rust_Bing_0028.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0028.png,110,wheat stripe rust,Wheat,7500
+data/raw/images/train/wheat_stripe_rust_Bing_0029.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0029.png,110,wheat stripe rust,Wheat,7501
+data/raw/images/train/wheat_stripe_rust_Bing_0031.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0031.png,110,wheat stripe rust,Wheat,7502
+data/raw/images/train/wheat_stripe_rust_Bing_0033.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0033.png,110,wheat stripe rust,Wheat,7503
+data/raw/images/train/wheat_stripe_rust_Bing_0038.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0038.png,110,wheat stripe rust,Wheat,7504
+data/raw/images/train/wheat_stripe_rust_Bing_0039.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0039.png,110,wheat stripe rust,Wheat,7505
+data/raw/images/train/wheat_stripe_rust_Bing_0041.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0041.png,110,wheat stripe rust,Wheat,7506
+data/raw/images/train/wheat_stripe_rust_Bing_0044.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0044.png,110,wheat stripe rust,Wheat,7507
+data/raw/images/train/wheat_stripe_rust_Bing_0048.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0048.png,110,wheat stripe rust,Wheat,7508
+data/raw/images/train/wheat_stripe_rust_Bing_0049.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0049.png,110,wheat stripe rust,Wheat,7509
+data/raw/images/train/wheat_stripe_rust_Bing_0052.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0052.png,110,wheat stripe rust,Wheat,7510
+data/raw/images/train/wheat_stripe_rust_Bing_0055.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0055.png,110,wheat stripe rust,Wheat,7511
+data/raw/images/train/wheat_stripe_rust_Bing_0058.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0058.png,110,wheat stripe rust,Wheat,7512
+data/raw/images/train/wheat_stripe_rust_Bing_0068.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0068.png,110,wheat stripe rust,Wheat,7513
+data/raw/images/train/wheat_stripe_rust_Bing_0073.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0073.png,110,wheat stripe rust,Wheat,7514
+data/raw/images/train/wheat_stripe_rust_Bing_0074.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0074.png,110,wheat stripe rust,Wheat,7515
+data/raw/images/train/wheat_stripe_rust_Bing_0075.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0075.png,110,wheat stripe rust,Wheat,7516
+data/raw/images/train/wheat_stripe_rust_Bing_0076.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0076.png,110,wheat stripe rust,Wheat,7517
+data/raw/images/train/wheat_stripe_rust_Bing_0077.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0077.png,110,wheat stripe rust,Wheat,7518
+data/raw/images/train/wheat_stripe_rust_Bing_0078.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0078.png,110,wheat stripe rust,Wheat,7519
+data/raw/images/train/wheat_stripe_rust_Bing_0079.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0079.png,110,wheat stripe rust,Wheat,7520
+data/raw/images/train/wheat_stripe_rust_Bing_0081.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0081.png,110,wheat stripe rust,Wheat,7521
+data/raw/images/train/wheat_stripe_rust_Bing_0085.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0085.png,110,wheat stripe rust,Wheat,7522
+data/raw/images/train/wheat_stripe_rust_Bing_0086.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0086.png,110,wheat stripe rust,Wheat,7523
+data/raw/images/train/wheat_stripe_rust_Bing_0088.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0088.png,110,wheat stripe rust,Wheat,7524
+data/raw/images/train/wheat_stripe_rust_Bing_0089.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0089.png,110,wheat stripe rust,Wheat,7525
+data/raw/images/train/wheat_stripe_rust_Bing_0095.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0095.png,110,wheat stripe rust,Wheat,7526
+data/raw/images/train/wheat_stripe_rust_Bing_0096.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0096.png,110,wheat stripe rust,Wheat,7527
+data/raw/images/train/wheat_stripe_rust_Bing_0102.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0102.png,110,wheat stripe rust,Wheat,7528
+data/raw/images/train/wheat_stripe_rust_Bing_0114.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0114.png,110,wheat stripe rust,Wheat,7529
+data/raw/images/train/wheat_stripe_rust_Bing_0117.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0117.png,110,wheat stripe rust,Wheat,7530
+data/raw/images/train/wheat_stripe_rust_Bing_0122.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0122.png,110,wheat stripe rust,Wheat,7531
+data/raw/images/train/wheat_stripe_rust_Bing_0123.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0123.png,110,wheat stripe rust,Wheat,7532
+data/raw/images/train/wheat_stripe_rust_Bing_0125.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0125.png,110,wheat stripe rust,Wheat,7533
+data/raw/images/train/wheat_stripe_rust_Bing_0126.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0126.png,110,wheat stripe rust,Wheat,7534
+data/raw/images/train/wheat_stripe_rust_Bing_0130.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0130.png,110,wheat stripe rust,Wheat,7535
+data/raw/images/train/wheat_stripe_rust_Bing_0133.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0133.png,110,wheat stripe rust,Wheat,7536
+data/raw/images/train/wheat_stripe_rust_Bing_0136.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0136.png,110,wheat stripe rust,Wheat,7537
+data/raw/images/train/wheat_stripe_rust_Bing_0139.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0139.png,110,wheat stripe rust,Wheat,7538
+data/raw/images/train/wheat_stripe_rust_Bing_0144.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0144.png,110,wheat stripe rust,Wheat,7539
+data/raw/images/train/wheat_stripe_rust_Bing_0145.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0145.png,110,wheat stripe rust,Wheat,7540
+data/raw/images/train/wheat_stripe_rust_Bing_0149.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0149.png,110,wheat stripe rust,Wheat,7541
+data/raw/images/train/wheat_stripe_rust_Bing_0151.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0151.png,110,wheat stripe rust,Wheat,7542
+data/raw/images/train/wheat_stripe_rust_Bing_0153.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0153.png,110,wheat stripe rust,Wheat,7543
+data/raw/images/train/wheat_stripe_rust_Bing_0155.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0155.png,110,wheat stripe rust,Wheat,7544
+data/raw/images/train/wheat_stripe_rust_Bing_0156.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0156.png,110,wheat stripe rust,Wheat,7545
+data/raw/images/train/wheat_stripe_rust_Bing_0162.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0162.png,110,wheat stripe rust,Wheat,7546
+data/raw/images/train/wheat_stripe_rust_Bing_0163.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0163.png,110,wheat stripe rust,Wheat,7547
+data/raw/images/train/wheat_stripe_rust_Bing_0167.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0167.png,110,wheat stripe rust,Wheat,7548
+data/raw/images/train/wheat_stripe_rust_Bing_0170.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0170.png,110,wheat stripe rust,Wheat,7549
+data/raw/images/train/wheat_stripe_rust_Bing_0171.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0171.png,110,wheat stripe rust,Wheat,7550
+data/raw/images/train/wheat_stripe_rust_Bing_0184.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0184.png,110,wheat stripe rust,Wheat,7551
+data/raw/images/train/wheat_stripe_rust_Bing_0185.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0185.png,110,wheat stripe rust,Wheat,7552
+data/raw/images/train/wheat_stripe_rust_Bing_0187.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0187.png,110,wheat stripe rust,Wheat,7553
+data/raw/images/train/wheat_stripe_rust_Bing_0189.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0189.png,110,wheat stripe rust,Wheat,7554
+data/raw/images/train/wheat_stripe_rust_Bing_0190.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0190.png,110,wheat stripe rust,Wheat,7555
+data/raw/images/train/wheat_stripe_rust_Bing_0192.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0192.png,110,wheat stripe rust,Wheat,7556
+data/raw/images/train/wheat_stripe_rust_Bing_0194.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0194.png,110,wheat stripe rust,Wheat,7557
+data/raw/images/train/wheat_stripe_rust_Bing_0198.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0198.png,110,wheat stripe rust,Wheat,7558
+data/raw/images/train/wheat_stripe_rust_Bing_0199.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0199.png,110,wheat stripe rust,Wheat,7559
+data/raw/images/train/wheat_stripe_rust_Bing_0201.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0201.png,110,wheat stripe rust,Wheat,7560
+data/raw/images/train/wheat_stripe_rust_Bing_0202.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0202.png,110,wheat stripe rust,Wheat,7561
+data/raw/images/train/wheat_stripe_rust_Bing_0203.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0203.png,110,wheat stripe rust,Wheat,7562
+data/raw/images/train/wheat_stripe_rust_Bing_0204.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0204.png,110,wheat stripe rust,Wheat,7563
+data/raw/images/train/wheat_stripe_rust_Bing_0205.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0205.png,110,wheat stripe rust,Wheat,7564
+data/raw/images/train/wheat_stripe_rust_Bing_0206.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0206.png,110,wheat stripe rust,Wheat,7565
+data/raw/images/train/wheat_stripe_rust_Bing_0214.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0214.png,110,wheat stripe rust,Wheat,7566
+data/raw/images/train/wheat_stripe_rust_Bing_0220.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0220.png,110,wheat stripe rust,Wheat,7567
+data/raw/images/train/wheat_stripe_rust_Bing_0229.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0229.png,110,wheat stripe rust,Wheat,7568
+data/raw/images/train/wheat_stripe_rust_Bing_0231.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0231.png,110,wheat stripe rust,Wheat,7569
+data/raw/images/train/wheat_stripe_rust_Bing_0237.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0237.png,110,wheat stripe rust,Wheat,7570
+data/raw/images/train/wheat_stripe_rust_Bing_0240.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0240.png,110,wheat stripe rust,Wheat,7571
+data/raw/images/train/wheat_stripe_rust_Bing_0243.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0243.png,110,wheat stripe rust,Wheat,7572
+data/raw/images/train/wheat_stripe_rust_Bing_0254.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0254.png,110,wheat stripe rust,Wheat,7573
+data/raw/images/train/wheat_stripe_rust_Bing_0258.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0258.png,110,wheat stripe rust,Wheat,7574
+data/raw/images/train/wheat_stripe_rust_Bing_0259.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0259.png,110,wheat stripe rust,Wheat,7575
+data/raw/images/train/wheat_stripe_rust_Bing_0263.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0263.png,110,wheat stripe rust,Wheat,7576
+data/raw/images/train/wheat_stripe_rust_Bing_0264.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0264.png,110,wheat stripe rust,Wheat,7577
+data/raw/images/train/wheat_stripe_rust_Bing_0266.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0266.png,110,wheat stripe rust,Wheat,7578
+data/raw/images/train/wheat_stripe_rust_Bing_0267.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0267.png,110,wheat stripe rust,Wheat,7579
+data/raw/images/train/wheat_stripe_rust_Bing_0272.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0272.png,110,wheat stripe rust,Wheat,7580
+data/raw/images/train/wheat_stripe_rust_Bing_0295.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0295.png,110,wheat stripe rust,Wheat,7581
+data/raw/images/train/wheat_stripe_rust_Bing_0312.jpg,data/raw/annotations/train/wheat_stripe_rust_Bing_0312.png,110,wheat stripe rust,Wheat,7582
+data/raw/images/train/wheat_stripe_rust_Google_0004.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0004.png,110,wheat stripe rust,Wheat,7583
+data/raw/images/train/wheat_stripe_rust_Google_0009.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0009.png,110,wheat stripe rust,Wheat,7584
+data/raw/images/train/wheat_stripe_rust_Google_0010.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0010.png,110,wheat stripe rust,Wheat,7585
+data/raw/images/train/wheat_stripe_rust_Google_0021.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0021.png,110,wheat stripe rust,Wheat,7586
+data/raw/images/train/wheat_stripe_rust_Google_0022.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0022.png,110,wheat stripe rust,Wheat,7587
+data/raw/images/train/wheat_stripe_rust_Google_0026.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0026.png,110,wheat stripe rust,Wheat,7588
+data/raw/images/train/wheat_stripe_rust_Google_0027.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0027.png,110,wheat stripe rust,Wheat,7589
+data/raw/images/train/wheat_stripe_rust_Google_0034.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0034.png,110,wheat stripe rust,Wheat,7590
+data/raw/images/train/wheat_stripe_rust_Google_0035.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0035.png,110,wheat stripe rust,Wheat,7591
+data/raw/images/train/wheat_stripe_rust_Google_0048.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0048.png,110,wheat stripe rust,Wheat,7592
+data/raw/images/train/wheat_stripe_rust_Google_0055.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0055.png,110,wheat stripe rust,Wheat,7593
+data/raw/images/train/wheat_stripe_rust_Google_0085.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0085.png,110,wheat stripe rust,Wheat,7594
+data/raw/images/train/wheat_stripe_rust_Google_0109.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0109.png,110,wheat stripe rust,Wheat,7595
+data/raw/images/train/wheat_stripe_rust_Google_0122.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0122.png,110,wheat stripe rust,Wheat,7596
+data/raw/images/train/wheat_stripe_rust_Google_0123.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0123.png,110,wheat stripe rust,Wheat,7597
+data/raw/images/train/wheat_stripe_rust_Google_0131.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0131.png,110,wheat stripe rust,Wheat,7598
+data/raw/images/train/wheat_stripe_rust_Google_0143.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0143.png,110,wheat stripe rust,Wheat,7599
+data/raw/images/train/wheat_stripe_rust_Google_0147.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0147.png,110,wheat stripe rust,Wheat,7600
+data/raw/images/train/wheat_stripe_rust_Google_0149.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0149.png,110,wheat stripe rust,Wheat,7601
+data/raw/images/train/wheat_stripe_rust_Google_0154.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0154.png,110,wheat stripe rust,Wheat,7602
+data/raw/images/train/wheat_stripe_rust_Google_0171.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0171.png,110,wheat stripe rust,Wheat,7603
+data/raw/images/train/wheat_stripe_rust_Google_0172.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0172.png,110,wheat stripe rust,Wheat,7604
+data/raw/images/train/wheat_stripe_rust_Google_0180.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0180.png,110,wheat stripe rust,Wheat,7605
+data/raw/images/train/wheat_stripe_rust_Google_0181.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0181.png,110,wheat stripe rust,Wheat,7606
+data/raw/images/train/wheat_stripe_rust_Google_0182.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0182.png,110,wheat stripe rust,Wheat,7607
+data/raw/images/train/wheat_stripe_rust_Google_0190.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0190.png,110,wheat stripe rust,Wheat,7608
+data/raw/images/train/wheat_stripe_rust_Google_0212.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0212.png,110,wheat stripe rust,Wheat,7609
+data/raw/images/train/wheat_stripe_rust_Google_0213.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0213.png,110,wheat stripe rust,Wheat,7610
+data/raw/images/train/wheat_stripe_rust_Google_0215.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0215.png,110,wheat stripe rust,Wheat,7611
+data/raw/images/train/wheat_stripe_rust_Google_0236.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0236.png,110,wheat stripe rust,Wheat,7612
+data/raw/images/train/wheat_stripe_rust_Google_0238.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0238.png,110,wheat stripe rust,Wheat,7613
+data/raw/images/train/wheat_stripe_rust_Google_0244.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0244.png,110,wheat stripe rust,Wheat,7614
+data/raw/images/train/wheat_stripe_rust_Google_0247.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0247.png,110,wheat stripe rust,Wheat,7615
+data/raw/images/train/wheat_stripe_rust_Google_0255.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0255.png,110,wheat stripe rust,Wheat,7616
+data/raw/images/train/wheat_stripe_rust_Google_0300.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0300.png,110,wheat stripe rust,Wheat,7617
+data/raw/images/train/wheat_stripe_rust_Google_0307.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0307.png,110,wheat stripe rust,Wheat,7618
+data/raw/images/train/wheat_stripe_rust_Google_0311.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0311.png,110,wheat stripe rust,Wheat,7619
+data/raw/images/train/wheat_stripe_rust_Google_0316.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0316.png,110,wheat stripe rust,Wheat,7620
+data/raw/images/train/wheat_stripe_rust_Google_0335.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0335.png,110,wheat stripe rust,Wheat,7621
+data/raw/images/train/wheat_stripe_rust_Google_0345.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0345.png,110,wheat stripe rust,Wheat,7622
+data/raw/images/train/wheat_stripe_rust_Google_0358.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0358.png,110,wheat stripe rust,Wheat,7623
+data/raw/images/train/wheat_stripe_rust_Google_0374.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0374.png,110,wheat stripe rust,Wheat,7624
+data/raw/images/train/wheat_stripe_rust_Google_0380.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0380.png,110,wheat stripe rust,Wheat,7625
+data/raw/images/train/wheat_stripe_rust_Google_0399.jpg,data/raw/annotations/train/wheat_stripe_rust_Google_0399.png,110,wheat stripe rust,Wheat,7626

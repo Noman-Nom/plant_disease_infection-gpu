@@ -1,0 +1,40 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/test/garlic_leaf_blight_140.jpg,data/raw/annotations/test/garlic_leaf_blight_140.png,54,garlic leaf blight,Garlic,959
+data/raw/images/test/garlic_leaf_blight_163.jpg,data/raw/annotations/test/garlic_leaf_blight_163.png,54,garlic leaf blight,Garlic,960
+data/raw/images/test/garlic_leaf_blight_19.jpg,data/raw/annotations/test/garlic_leaf_blight_19.png,54,garlic leaf blight,Garlic,961
+data/raw/images/test/garlic_leaf_blight_3.jpg,data/raw/annotations/test/garlic_leaf_blight_3.png,54,garlic leaf blight,Garlic,962
+data/raw/images/test/garlic_leaf_blight_35.jpg,data/raw/annotations/test/garlic_leaf_blight_35.png,54,garlic leaf blight,Garlic,963
+data/raw/images/test/garlic_leaf_blight_38.jpg,data/raw/annotations/test/garlic_leaf_blight_38.png,54,garlic leaf blight,Garlic,964
+data/raw/images/test/garlic_leaf_blight_46.jpg,data/raw/annotations/test/garlic_leaf_blight_46.png,54,garlic leaf blight,Garlic,965
+data/raw/images/test/garlic_leaf_blight_55.jpg,data/raw/annotations/test/garlic_leaf_blight_55.png,54,garlic leaf blight,Garlic,966
+data/raw/images/test/garlic_leaf_blight_58.jpg,data/raw/annotations/test/garlic_leaf_blight_58.png,54,garlic leaf blight,Garlic,967
+data/raw/images/test/garlic_leaf_blight_google_0004.jpg,data/raw/annotations/test/garlic_leaf_blight_google_0004.png,54,garlic leaf blight,Garlic,968
+data/raw/images/test/garlic_leaf_blight_google_0005.jpg,data/raw/annotations/test/garlic_leaf_blight_google_0005.png,54,garlic leaf blight,Garlic,969
+data/raw/images/test/garlic_leaf_blight_google_0081.jpg,data/raw/annotations/test/garlic_leaf_blight_google_0081.png,54,garlic leaf blight,Garlic,970
+data/raw/images/test/garlic_leaf_blight_google_0103.jpg,data/raw/annotations/test/garlic_leaf_blight_google_0103.png,54,garlic leaf blight,Garlic,971
+data/raw/images/test/garlic_leaf_blight_google_0159.jpg,data/raw/annotations/test/garlic_leaf_blight_google_0159.png,54,garlic leaf blight,Garlic,972
+data/raw/images/test/garlic_leaf_blight_google_0210.jpg,data/raw/annotations/test/garlic_leaf_blight_google_0210.png,54,garlic leaf blight,Garlic,973
+data/raw/images/test/garlic_leaf_blight_google_0226.jpg,data/raw/annotations/test/garlic_leaf_blight_google_0226.png,54,garlic leaf blight,Garlic,974
+data/raw/images/test/garlic_leaf_blight_google_0295.jpg,data/raw/annotations/test/garlic_leaf_blight_google_0295.png,54,garlic leaf blight,Garlic,975
+data/raw/images/test/garlic_leaf_blight_google_0302.jpg,data/raw/annotations/test/garlic_leaf_blight_google_0302.png,54,garlic leaf blight,Garlic,976
+data/raw/images/test/garlic_rust_159.jpg,data/raw/annotations/test/garlic_rust_159.png,55,garlic rust,Garlic,977
+data/raw/images/test/garlic_rust_18.jpg,data/raw/annotations/test/garlic_rust_18.png,55,garlic rust,Garlic,978
+data/raw/images/test/garlic_rust_184.jpg,data/raw/annotations/test/garlic_rust_184.png,55,garlic rust,Garlic,979
+data/raw/images/test/garlic_rust_185.jpg,data/raw/annotations/test/garlic_rust_185.png,55,garlic rust,Garlic,980
+data/raw/images/test/garlic_rust_194.jpg,data/raw/annotations/test/garlic_rust_194.png,55,garlic rust,Garlic,981
+data/raw/images/test/garlic_rust_20.jpg,data/raw/annotations/test/garlic_rust_20.png,55,garlic rust,Garlic,982
+data/raw/images/test/garlic_rust_261.jpg,data/raw/annotations/test/garlic_rust_261.png,55,garlic rust,Garlic,983
+data/raw/images/test/garlic_rust_29.jpg,data/raw/annotations/test/garlic_rust_29.png,55,garlic rust,Garlic,984
+data/raw/images/test/garlic_rust_30.jpg,data/raw/annotations/test/garlic_rust_30.png,55,garlic rust,Garlic,985
+data/raw/images/test/garlic_rust_310.jpg,data/raw/annotations/test/garlic_rust_310.png,55,garlic rust,Garlic,986
+data/raw/images/test/garlic_rust_43.jpg,data/raw/annotations/test/garlic_rust_43.png,55,garlic rust,Garlic,987
+data/raw/images/test/garlic_rust_53.jpg,data/raw/annotations/test/garlic_rust_53.png,55,garlic rust,Garlic,988
+data/raw/images/test/garlic_rust_56.jpg,data/raw/annotations/test/garlic_rust_56.png,55,garlic rust,Garlic,989
+data/raw/images/test/garlic_rust_69.jpg,data/raw/annotations/test/garlic_rust_69.png,55,garlic rust,Garlic,990
+data/raw/images/test/garlic_rust_80.jpg,data/raw/annotations/test/garlic_rust_80.png,55,garlic rust,Garlic,991
+data/raw/images/test/garlic_rust_83.jpg,data/raw/annotations/test/garlic_rust_83.png,55,garlic rust,Garlic,992
+data/raw/images/test/garlic_rust_89.jpg,data/raw/annotations/test/garlic_rust_89.png,55,garlic rust,Garlic,993
+data/raw/images/test/garlic_rust_98.jpg,data/raw/annotations/test/garlic_rust_98.png,55,garlic rust,Garlic,994
+data/raw/images/test/garlic_rust_google_0015.jpg,data/raw/annotations/test/garlic_rust_google_0015.png,55,garlic rust,Garlic,995
+data/raw/images/test/garlic_rust_google_0049.jpg,data/raw/annotations/test/garlic_rust_google_0049.png,55,garlic rust,Garlic,996
+data/raw/images/test/garlic_rust_google_0318.jpg,data/raw/annotations/test/garlic_rust_google_0318.png,55,garlic rust,Garlic,997

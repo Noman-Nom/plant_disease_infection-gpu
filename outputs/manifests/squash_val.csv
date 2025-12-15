@@ -1,0 +1,20 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/val/squash_powdery_mildew_16.jpg,data/raw/annotations/val/squash_powdery_mildew_16.png,89,squash powdery mildew,Squash,861
+data/raw/images/val/squash_powdery_mildew_33.jpg,data/raw/annotations/val/squash_powdery_mildew_33.png,89,squash powdery mildew,Squash,862
+data/raw/images/val/squash_powdery_mildew_56.jpg,data/raw/annotations/val/squash_powdery_mildew_56.png,89,squash powdery mildew,Squash,863
+data/raw/images/val/squash_powdery_mildew_58.jpg,data/raw/annotations/val/squash_powdery_mildew_58.png,89,squash powdery mildew,Squash,864
+data/raw/images/val/squash_powdery_mildew_61.jpg,data/raw/annotations/val/squash_powdery_mildew_61.png,89,squash powdery mildew,Squash,865
+data/raw/images/val/squash_powdery_mildew_8.jpg,data/raw/annotations/val/squash_powdery_mildew_8.png,89,squash powdery mildew,Squash,866
+data/raw/images/val/squash_powdery_mildew_google_0002.jpg,data/raw/annotations/val/squash_powdery_mildew_google_0002.png,89,squash powdery mildew,Squash,867
+data/raw/images/val/squash_powdery_mildew_google_0014.jpg,data/raw/annotations/val/squash_powdery_mildew_google_0014.png,89,squash powdery mildew,Squash,868
+data/raw/images/val/squash_powdery_mildew_google_0060.jpg,data/raw/annotations/val/squash_powdery_mildew_google_0060.png,89,squash powdery mildew,Squash,869
+data/raw/images/val/squash_powdery_mildew_google_0061.jpg,data/raw/annotations/val/squash_powdery_mildew_google_0061.png,89,squash powdery mildew,Squash,870
+data/raw/images/val/squash_powdery_mildew_google_0081.jpg,data/raw/annotations/val/squash_powdery_mildew_google_0081.png,89,squash powdery mildew,Squash,871
+data/raw/images/val/squash_powdery_mildew_google_0083.jpg,data/raw/annotations/val/squash_powdery_mildew_google_0083.png,89,squash powdery mildew,Squash,872
+data/raw/images/val/squash_powdery_mildew_google_0099.jpg,data/raw/annotations/val/squash_powdery_mildew_google_0099.png,89,squash powdery mildew,Squash,873
+data/raw/images/val/squash_powdery_mildew_google_0112.jpg,data/raw/annotations/val/squash_powdery_mildew_google_0112.png,89,squash powdery mildew,Squash,874
+data/raw/images/val/squash_powdery_mildew_google_0155.jpg,data/raw/annotations/val/squash_powdery_mildew_google_0155.png,89,squash powdery mildew,Squash,875
+data/raw/images/val/squash_powdery_mildew_google_0193.jpg,data/raw/annotations/val/squash_powdery_mildew_google_0193.png,89,squash powdery mildew,Squash,876
+data/raw/images/val/squash_powdery_mildew_google_0198.jpg,data/raw/annotations/val/squash_powdery_mildew_google_0198.png,89,squash powdery mildew,Squash,877
+data/raw/images/val/squash_powdery_mildew_google_0286.jpg,data/raw/annotations/val/squash_powdery_mildew_google_0286.png,89,squash powdery mildew,Squash,878
+data/raw/images/val/squash_powdery_mildew_google_0363.jpg,data/raw/annotations/val/squash_powdery_mildew_google_0363.png,89,squash powdery mildew,Squash,879

@@ -1,0 +1,17 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/val/cherry_leaf_spot_38.jpg,data/raw/annotations/val/cherry_leaf_spot_38.png,36,cherry leaf spot,Cherry,283
+data/raw/images/val/cherry_leaf_spot_4.jpg,data/raw/annotations/val/cherry_leaf_spot_4.png,36,cherry leaf spot,Cherry,284
+data/raw/images/val/cherry_leaf_spot_44.jpg,data/raw/annotations/val/cherry_leaf_spot_44.png,36,cherry leaf spot,Cherry,285
+data/raw/images/val/cherry_leaf_spot_5.jpg,data/raw/annotations/val/cherry_leaf_spot_5.png,36,cherry leaf spot,Cherry,286
+data/raw/images/val/cherry_leaf_spot_google_0013.jpg,data/raw/annotations/val/cherry_leaf_spot_google_0013.png,36,cherry leaf spot,Cherry,287
+data/raw/images/val/cherry_leaf_spot_google_0060.jpg,data/raw/annotations/val/cherry_leaf_spot_google_0060.png,36,cherry leaf spot,Cherry,288
+data/raw/images/val/cherry_leaf_spot_google_0071.jpg,data/raw/annotations/val/cherry_leaf_spot_google_0071.png,36,cherry leaf spot,Cherry,289
+data/raw/images/val/cherry_leaf_spot_google_0081.jpg,data/raw/annotations/val/cherry_leaf_spot_google_0081.png,36,cherry leaf spot,Cherry,290
+data/raw/images/val/cherry_leaf_spot_google_0102.jpg,data/raw/annotations/val/cherry_leaf_spot_google_0102.png,36,cherry leaf spot,Cherry,291
+data/raw/images/val/cherry_leaf_spot_google_0122.jpg,data/raw/annotations/val/cherry_leaf_spot_google_0122.png,36,cherry leaf spot,Cherry,292
+data/raw/images/val/cherry_leaf_spot_google_0234.jpg,data/raw/annotations/val/cherry_leaf_spot_google_0234.png,36,cherry leaf spot,Cherry,293
+data/raw/images/val/cherry_leaf_spot_google_0285.jpg,data/raw/annotations/val/cherry_leaf_spot_google_0285.png,36,cherry leaf spot,Cherry,294
+data/raw/images/val/cherry_powdery_mildew_22.jpg,data/raw/annotations/val/cherry_powdery_mildew_22.png,37,cherry powdery mildew,Cherry,295
+data/raw/images/val/cherry_powdery_mildew_25.jpg,data/raw/annotations/val/cherry_powdery_mildew_25.png,37,cherry powdery mildew,Cherry,296
+data/raw/images/val/cherry_powdery_mildew_64.jpg,data/raw/annotations/val/cherry_powdery_mildew_64.png,37,cherry powdery mildew,Cherry,297
+data/raw/images/val/cherry_powdery_mildew_86.jpg,data/raw/annotations/val/cherry_powdery_mildew_86.png,37,cherry powdery mildew,Cherry,298

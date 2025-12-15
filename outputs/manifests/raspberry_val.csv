@@ -1,0 +1,16 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/val/raspberry_fire_blight_Bing_0000.jpg,data/raw/annotations/val/raspberry_fire_blight_Bing_0000.png,77,raspberry fire blight,Raspberry,744
+data/raw/images/val/raspberry_fire_blight_Bing_0017.jpg,data/raw/annotations/val/raspberry_fire_blight_Bing_0017.png,77,raspberry fire blight,Raspberry,745
+data/raw/images/val/raspberry_fire_blight_Bing_0063.jpg,data/raw/annotations/val/raspberry_fire_blight_Bing_0063.png,77,raspberry fire blight,Raspberry,746
+data/raw/images/val/raspberry_fire_blight_Google_0004.jpg,data/raw/annotations/val/raspberry_fire_blight_Google_0004.png,77,raspberry fire blight,Raspberry,747
+data/raw/images/val/raspberry_gray_mold_Bing_0015.jpg,data/raw/annotations/val/raspberry_gray_mold_Bing_0015.png,78,raspberry gray mold,Raspberry,748
+data/raw/images/val/raspberry_gray_mold_Bing_0035.jpg,data/raw/annotations/val/raspberry_gray_mold_Bing_0035.png,78,raspberry gray mold,Raspberry,749
+data/raw/images/val/raspberry_gray_mold_Bing_0044.jpg,data/raw/annotations/val/raspberry_gray_mold_Bing_0044.png,78,raspberry gray mold,Raspberry,750
+data/raw/images/val/raspberry_gray_mold_Bing_0192.jpg,data/raw/annotations/val/raspberry_gray_mold_Bing_0192.png,78,raspberry gray mold,Raspberry,751
+data/raw/images/val/raspberry_gray_mold_Google_0011.jpg,data/raw/annotations/val/raspberry_gray_mold_Google_0011.png,78,raspberry gray mold,Raspberry,752
+data/raw/images/val/raspberry_leaf_spot_Bing_0002.jpg,data/raw/annotations/val/raspberry_leaf_spot_Bing_0002.png,79,raspberry leaf spot,Raspberry,753
+data/raw/images/val/raspberry_leaf_spot_Bing_0044.jpg,data/raw/annotations/val/raspberry_leaf_spot_Bing_0044.png,79,raspberry leaf spot,Raspberry,754
+data/raw/images/val/raspberry_yellow_rust_Bing_0004.jpg,data/raw/annotations/val/raspberry_yellow_rust_Bing_0004.png,80,raspberry yellow rust,Raspberry,755
+data/raw/images/val/raspberry_yellow_rust_Bing_0012.jpg,data/raw/annotations/val/raspberry_yellow_rust_Bing_0012.png,80,raspberry yellow rust,Raspberry,756
+data/raw/images/val/raspberry_yellow_rust_Bing_0022.jpg,data/raw/annotations/val/raspberry_yellow_rust_Bing_0022.png,80,raspberry yellow rust,Raspberry,757
+data/raw/images/val/raspberry_yellow_rust_Bing_0109.jpg,data/raw/annotations/val/raspberry_yellow_rust_Bing_0109.png,80,raspberry yellow rust,Raspberry,758

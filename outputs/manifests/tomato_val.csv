@@ -1,0 +1,98 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/val/tomato_bacterial_leaf_spot_12.jpg,data/raw/annotations/val/tomato_bacterial_leaf_spot_12.png,96,tomato bacterial leaf spot,Tomato,913
+data/raw/images/val/tomato_bacterial_leaf_spot_177.jpg,data/raw/annotations/val/tomato_bacterial_leaf_spot_177.png,96,tomato bacterial leaf spot,Tomato,914
+data/raw/images/val/tomato_bacterial_leaf_spot_20.jpg,data/raw/annotations/val/tomato_bacterial_leaf_spot_20.png,96,tomato bacterial leaf spot,Tomato,915
+data/raw/images/val/tomato_bacterial_leaf_spot_22.jpg,data/raw/annotations/val/tomato_bacterial_leaf_spot_22.png,96,tomato bacterial leaf spot,Tomato,916
+data/raw/images/val/tomato_bacterial_leaf_spot_28.jpg,data/raw/annotations/val/tomato_bacterial_leaf_spot_28.png,96,tomato bacterial leaf spot,Tomato,917
+data/raw/images/val/tomato_bacterial_leaf_spot_3.jpg,data/raw/annotations/val/tomato_bacterial_leaf_spot_3.png,96,tomato bacterial leaf spot,Tomato,918
+data/raw/images/val/tomato_bacterial_leaf_spot_30.jpg,data/raw/annotations/val/tomato_bacterial_leaf_spot_30.png,96,tomato bacterial leaf spot,Tomato,919
+data/raw/images/val/tomato_bacterial_leaf_spot_79.jpg,data/raw/annotations/val/tomato_bacterial_leaf_spot_79.png,96,tomato bacterial leaf spot,Tomato,920
+data/raw/images/val/tomato_bacterial_leaf_spot_google_0065.jpg,data/raw/annotations/val/tomato_bacterial_leaf_spot_google_0065.png,96,tomato bacterial leaf spot,Tomato,921
+data/raw/images/val/tomato_bacterial_leaf_spot_google_0066.jpg,data/raw/annotations/val/tomato_bacterial_leaf_spot_google_0066.png,96,tomato bacterial leaf spot,Tomato,922
+data/raw/images/val/tomato_bacterial_leaf_spot_google_0188.jpg,data/raw/annotations/val/tomato_bacterial_leaf_spot_google_0188.png,96,tomato bacterial leaf spot,Tomato,923
+data/raw/images/val/tomato_bacterial_leaf_spot_google_0351.jpg,data/raw/annotations/val/tomato_bacterial_leaf_spot_google_0351.png,96,tomato bacterial leaf spot,Tomato,924
+data/raw/images/val/tomato_early_blight_1.jpg,data/raw/annotations/val/tomato_early_blight_1.png,97,tomato early blight,Tomato,925
+data/raw/images/val/tomato_early_blight_143.jpg,data/raw/annotations/val/tomato_early_blight_143.png,97,tomato early blight,Tomato,926
+data/raw/images/val/tomato_early_blight_177.jpg,data/raw/annotations/val/tomato_early_blight_177.png,97,tomato early blight,Tomato,927
+data/raw/images/val/tomato_early_blight_28.jpg,data/raw/annotations/val/tomato_early_blight_28.png,97,tomato early blight,Tomato,928
+data/raw/images/val/tomato_early_blight_3.jpg,data/raw/annotations/val/tomato_early_blight_3.png,97,tomato early blight,Tomato,929
+data/raw/images/val/tomato_early_blight_47.jpg,data/raw/annotations/val/tomato_early_blight_47.png,97,tomato early blight,Tomato,930
+data/raw/images/val/tomato_early_blight_89.jpg,data/raw/annotations/val/tomato_early_blight_89.png,97,tomato early blight,Tomato,931
+data/raw/images/val/tomato_early_blight_google_0005.jpg,data/raw/annotations/val/tomato_early_blight_google_0005.png,97,tomato early blight,Tomato,932
+data/raw/images/val/tomato_early_blight_google_0048.jpg,data/raw/annotations/val/tomato_early_blight_google_0048.png,97,tomato early blight,Tomato,933
+data/raw/images/val/tomato_early_blight_google_0052.jpg,data/raw/annotations/val/tomato_early_blight_google_0052.png,97,tomato early blight,Tomato,934
+data/raw/images/val/tomato_early_blight_google_0080.jpg,data/raw/annotations/val/tomato_early_blight_google_0080.png,97,tomato early blight,Tomato,935
+data/raw/images/val/tomato_early_blight_google_0088.jpg,data/raw/annotations/val/tomato_early_blight_google_0088.png,97,tomato early blight,Tomato,936
+data/raw/images/val/tomato_early_blight_google_0091.jpg,data/raw/annotations/val/tomato_early_blight_google_0091.png,97,tomato early blight,Tomato,937
+data/raw/images/val/tomato_early_blight_google_0160.jpg,data/raw/annotations/val/tomato_early_blight_google_0160.png,97,tomato early blight,Tomato,938
+data/raw/images/val/tomato_early_blight_google_0230.jpg,data/raw/annotations/val/tomato_early_blight_google_0230.png,97,tomato early blight,Tomato,939
+data/raw/images/val/tomato_early_blight_google_0250.jpg,data/raw/annotations/val/tomato_early_blight_google_0250.png,97,tomato early blight,Tomato,940
+data/raw/images/val/tomato_early_blight_google_0290.jpg,data/raw/annotations/val/tomato_early_blight_google_0290.png,97,tomato early blight,Tomato,941
+data/raw/images/val/tomato_early_blight_google_0310.jpg,data/raw/annotations/val/tomato_early_blight_google_0310.png,97,tomato early blight,Tomato,942
+data/raw/images/val/tomato_early_blight_google_0383.jpg,data/raw/annotations/val/tomato_early_blight_google_0383.png,97,tomato early blight,Tomato,943
+data/raw/images/val/tomato_early_blight_google_0406.jpg,data/raw/annotations/val/tomato_early_blight_google_0406.png,97,tomato early blight,Tomato,944
+data/raw/images/val/tomato_late_blight_104.jpg,data/raw/annotations/val/tomato_late_blight_104.png,98,tomato late blight,Tomato,945
+data/raw/images/val/tomato_late_blight_33.jpg,data/raw/annotations/val/tomato_late_blight_33.png,98,tomato late blight,Tomato,946
+data/raw/images/val/tomato_late_blight_41.jpg,data/raw/annotations/val/tomato_late_blight_41.png,98,tomato late blight,Tomato,947
+data/raw/images/val/tomato_late_blight_69.jpg,data/raw/annotations/val/tomato_late_blight_69.png,98,tomato late blight,Tomato,948
+data/raw/images/val/tomato_late_blight_79.jpg,data/raw/annotations/val/tomato_late_blight_79.png,98,tomato late blight,Tomato,949
+data/raw/images/val/tomato_late_blight_google_0007.jpg,data/raw/annotations/val/tomato_late_blight_google_0007.png,98,tomato late blight,Tomato,950
+data/raw/images/val/tomato_late_blight_google_0032.jpg,data/raw/annotations/val/tomato_late_blight_google_0032.png,98,tomato late blight,Tomato,951
+data/raw/images/val/tomato_late_blight_google_0048.jpg,data/raw/annotations/val/tomato_late_blight_google_0048.png,98,tomato late blight,Tomato,952
+data/raw/images/val/tomato_late_blight_google_0087.jpg,data/raw/annotations/val/tomato_late_blight_google_0087.png,98,tomato late blight,Tomato,953
+data/raw/images/val/tomato_late_blight_google_0100.jpg,data/raw/annotations/val/tomato_late_blight_google_0100.png,98,tomato late blight,Tomato,954
+data/raw/images/val/tomato_late_blight_google_0120.jpg,data/raw/annotations/val/tomato_late_blight_google_0120.png,98,tomato late blight,Tomato,955
+data/raw/images/val/tomato_late_blight_google_0124.jpg,data/raw/annotations/val/tomato_late_blight_google_0124.png,98,tomato late blight,Tomato,956
+data/raw/images/val/tomato_late_blight_google_0133.jpg,data/raw/annotations/val/tomato_late_blight_google_0133.png,98,tomato late blight,Tomato,957
+data/raw/images/val/tomato_late_blight_google_0140.jpg,data/raw/annotations/val/tomato_late_blight_google_0140.png,98,tomato late blight,Tomato,958
+data/raw/images/val/tomato_late_blight_google_0150.jpg,data/raw/annotations/val/tomato_late_blight_google_0150.png,98,tomato late blight,Tomato,959
+data/raw/images/val/tomato_late_blight_google_0219.jpg,data/raw/annotations/val/tomato_late_blight_google_0219.png,98,tomato late blight,Tomato,960
+data/raw/images/val/tomato_late_blight_google_0240.jpg,data/raw/annotations/val/tomato_late_blight_google_0240.png,98,tomato late blight,Tomato,961
+data/raw/images/val/tomato_leaf_mold_16.jpg,data/raw/annotations/val/tomato_leaf_mold_16.png,99,tomato leaf mold,Tomato,962
+data/raw/images/val/tomato_leaf_mold_167.jpg,data/raw/annotations/val/tomato_leaf_mold_167.png,99,tomato leaf mold,Tomato,963
+data/raw/images/val/tomato_leaf_mold_183.jpg,data/raw/annotations/val/tomato_leaf_mold_183.png,99,tomato leaf mold,Tomato,964
+data/raw/images/val/tomato_leaf_mold_19.jpg,data/raw/annotations/val/tomato_leaf_mold_19.png,99,tomato leaf mold,Tomato,965
+data/raw/images/val/tomato_leaf_mold_278.jpg,data/raw/annotations/val/tomato_leaf_mold_278.png,99,tomato leaf mold,Tomato,966
+data/raw/images/val/tomato_leaf_mold_28.jpg,data/raw/annotations/val/tomato_leaf_mold_28.png,99,tomato leaf mold,Tomato,967
+data/raw/images/val/tomato_leaf_mold_3.jpg,data/raw/annotations/val/tomato_leaf_mold_3.png,99,tomato leaf mold,Tomato,968
+data/raw/images/val/tomato_leaf_mold_34.jpg,data/raw/annotations/val/tomato_leaf_mold_34.png,99,tomato leaf mold,Tomato,969
+data/raw/images/val/tomato_leaf_mold_46.jpg,data/raw/annotations/val/tomato_leaf_mold_46.png,99,tomato leaf mold,Tomato,970
+data/raw/images/val/tomato_leaf_mold_66.jpg,data/raw/annotations/val/tomato_leaf_mold_66.png,99,tomato leaf mold,Tomato,971
+data/raw/images/val/tomato_leaf_mold_87.jpg,data/raw/annotations/val/tomato_leaf_mold_87.png,99,tomato leaf mold,Tomato,972
+data/raw/images/val/tomato_leaf_mold_google_0001.jpg,data/raw/annotations/val/tomato_leaf_mold_google_0001.png,99,tomato leaf mold,Tomato,973
+data/raw/images/val/tomato_leaf_mold_google_0017.jpg,data/raw/annotations/val/tomato_leaf_mold_google_0017.png,99,tomato leaf mold,Tomato,974
+data/raw/images/val/tomato_leaf_mold_google_0038.jpg,data/raw/annotations/val/tomato_leaf_mold_google_0038.png,99,tomato leaf mold,Tomato,975
+data/raw/images/val/tomato_leaf_mold_google_0056.jpg,data/raw/annotations/val/tomato_leaf_mold_google_0056.png,99,tomato leaf mold,Tomato,976
+data/raw/images/val/tomato_leaf_mold_google_0246.jpg,data/raw/annotations/val/tomato_leaf_mold_google_0246.png,99,tomato leaf mold,Tomato,977
+data/raw/images/val/tomato_leaf_mold_google_0306.jpg,data/raw/annotations/val/tomato_leaf_mold_google_0306.png,99,tomato leaf mold,Tomato,978
+data/raw/images/val/tomato_mosaic_virus_1.jpg,data/raw/annotations/val/tomato_mosaic_virus_1.png,100,tomato mosaic virus,Tomato,979
+data/raw/images/val/tomato_mosaic_virus_19.jpg,data/raw/annotations/val/tomato_mosaic_virus_19.png,100,tomato mosaic virus,Tomato,980
+data/raw/images/val/tomato_mosaic_virus_3.jpg,data/raw/annotations/val/tomato_mosaic_virus_3.png,100,tomato mosaic virus,Tomato,981
+data/raw/images/val/tomato_mosaic_virus_google_0020.jpg,data/raw/annotations/val/tomato_mosaic_virus_google_0020.png,100,tomato mosaic virus,Tomato,982
+data/raw/images/val/tomato_mosaic_virus_google_0024.jpg,data/raw/annotations/val/tomato_mosaic_virus_google_0024.png,100,tomato mosaic virus,Tomato,983
+data/raw/images/val/tomato_mosaic_virus_google_0053.jpg,data/raw/annotations/val/tomato_mosaic_virus_google_0053.png,100,tomato mosaic virus,Tomato,984
+data/raw/images/val/tomato_mosaic_virus_google_0204.jpg,data/raw/annotations/val/tomato_mosaic_virus_google_0204.png,100,tomato mosaic virus,Tomato,985
+data/raw/images/val/tomato_septoria_leaf_spot_1.jpg,data/raw/annotations/val/tomato_septoria_leaf_spot_1.png,101,tomato septoria leaf spot,Tomato,986
+data/raw/images/val/tomato_septoria_leaf_spot_148.jpg,data/raw/annotations/val/tomato_septoria_leaf_spot_148.png,101,tomato septoria leaf spot,Tomato,987
+data/raw/images/val/tomato_septoria_leaf_spot_162.jpg,data/raw/annotations/val/tomato_septoria_leaf_spot_162.png,101,tomato septoria leaf spot,Tomato,988
+data/raw/images/val/tomato_septoria_leaf_spot_195.jpg,data/raw/annotations/val/tomato_septoria_leaf_spot_195.png,101,tomato septoria leaf spot,Tomato,989
+data/raw/images/val/tomato_septoria_leaf_spot_196.jpg,data/raw/annotations/val/tomato_septoria_leaf_spot_196.png,101,tomato septoria leaf spot,Tomato,990
+data/raw/images/val/tomato_septoria_leaf_spot_64.jpg,data/raw/annotations/val/tomato_septoria_leaf_spot_64.png,101,tomato septoria leaf spot,Tomato,991
+data/raw/images/val/tomato_septoria_leaf_spot_google_0003.jpg,data/raw/annotations/val/tomato_septoria_leaf_spot_google_0003.png,101,tomato septoria leaf spot,Tomato,992
+data/raw/images/val/tomato_septoria_leaf_spot_google_0029.jpg,data/raw/annotations/val/tomato_septoria_leaf_spot_google_0029.png,101,tomato septoria leaf spot,Tomato,993
+data/raw/images/val/tomato_septoria_leaf_spot_google_0032.jpg,data/raw/annotations/val/tomato_septoria_leaf_spot_google_0032.png,101,tomato septoria leaf spot,Tomato,994
+data/raw/images/val/tomato_septoria_leaf_spot_google_0060.jpg,data/raw/annotations/val/tomato_septoria_leaf_spot_google_0060.png,101,tomato septoria leaf spot,Tomato,995
+data/raw/images/val/tomato_septoria_leaf_spot_google_0115.jpg,data/raw/annotations/val/tomato_septoria_leaf_spot_google_0115.png,101,tomato septoria leaf spot,Tomato,996
+data/raw/images/val/tomato_septoria_leaf_spot_google_0175.jpg,data/raw/annotations/val/tomato_septoria_leaf_spot_google_0175.png,101,tomato septoria leaf spot,Tomato,997
+data/raw/images/val/tomato_septoria_leaf_spot_google_0188.jpg,data/raw/annotations/val/tomato_septoria_leaf_spot_google_0188.png,101,tomato septoria leaf spot,Tomato,998
+data/raw/images/val/tomato_septoria_leaf_spot_google_0255.jpg,data/raw/annotations/val/tomato_septoria_leaf_spot_google_0255.png,101,tomato septoria leaf spot,Tomato,999
+data/raw/images/val/tomato_yellow_leaf_curl_virus_151.jpg,data/raw/annotations/val/tomato_yellow_leaf_curl_virus_151.png,102,tomato yellow leaf curl virus,Tomato,1000
+data/raw/images/val/tomato_yellow_leaf_curl_virus_50.jpg,data/raw/annotations/val/tomato_yellow_leaf_curl_virus_50.png,102,tomato yellow leaf curl virus,Tomato,1001
+data/raw/images/val/tomato_yellow_leaf_curl_virus_6.jpg,data/raw/annotations/val/tomato_yellow_leaf_curl_virus_6.png,102,tomato yellow leaf curl virus,Tomato,1002
+data/raw/images/val/tomato_yellow_leaf_curl_virus_64.jpg,data/raw/annotations/val/tomato_yellow_leaf_curl_virus_64.png,102,tomato yellow leaf curl virus,Tomato,1003
+data/raw/images/val/tomato_yellow_leaf_curl_virus_google_0007.jpg,data/raw/annotations/val/tomato_yellow_leaf_curl_virus_google_0007.png,102,tomato yellow leaf curl virus,Tomato,1004
+data/raw/images/val/tomato_yellow_leaf_curl_virus_google_0029.jpg,data/raw/annotations/val/tomato_yellow_leaf_curl_virus_google_0029.png,102,tomato yellow leaf curl virus,Tomato,1005
+data/raw/images/val/tomato_yellow_leaf_curl_virus_google_0062.jpg,data/raw/annotations/val/tomato_yellow_leaf_curl_virus_google_0062.png,102,tomato yellow leaf curl virus,Tomato,1006
+data/raw/images/val/tomato_yellow_leaf_curl_virus_google_0067.jpg,data/raw/annotations/val/tomato_yellow_leaf_curl_virus_google_0067.png,102,tomato yellow leaf curl virus,Tomato,1007
+data/raw/images/val/tomato_yellow_leaf_curl_virus_google_0080.jpg,data/raw/annotations/val/tomato_yellow_leaf_curl_virus_google_0080.png,102,tomato yellow leaf curl virus,Tomato,1008
+data/raw/images/val/tomato_yellow_leaf_curl_virus_google_0171.jpg,data/raw/annotations/val/tomato_yellow_leaf_curl_virus_google_0171.png,102,tomato yellow leaf curl virus,Tomato,1009

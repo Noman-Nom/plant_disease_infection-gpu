@@ -1,0 +1,96 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/train/eggplant_cercospora_leaf_spot_1.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_1.png,51,eggplant cercospora leaf spot,Eggplant,3209
+data/raw/images/train/eggplant_cercospora_leaf_spot_11.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_11.png,51,eggplant cercospora leaf spot,Eggplant,3210
+data/raw/images/train/eggplant_cercospora_leaf_spot_15.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_15.png,51,eggplant cercospora leaf spot,Eggplant,3211
+data/raw/images/train/eggplant_cercospora_leaf_spot_16.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_16.png,51,eggplant cercospora leaf spot,Eggplant,3212
+data/raw/images/train/eggplant_cercospora_leaf_spot_17.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_17.png,51,eggplant cercospora leaf spot,Eggplant,3213
+data/raw/images/train/eggplant_cercospora_leaf_spot_182.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_182.png,51,eggplant cercospora leaf spot,Eggplant,3214
+data/raw/images/train/eggplant_cercospora_leaf_spot_183.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_183.png,51,eggplant cercospora leaf spot,Eggplant,3215
+data/raw/images/train/eggplant_cercospora_leaf_spot_187.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_187.png,51,eggplant cercospora leaf spot,Eggplant,3216
+data/raw/images/train/eggplant_cercospora_leaf_spot_199.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_199.png,51,eggplant cercospora leaf spot,Eggplant,3217
+data/raw/images/train/eggplant_cercospora_leaf_spot_22.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_22.png,51,eggplant cercospora leaf spot,Eggplant,3218
+data/raw/images/train/eggplant_cercospora_leaf_spot_29.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_29.png,51,eggplant cercospora leaf spot,Eggplant,3219
+data/raw/images/train/eggplant_cercospora_leaf_spot_3.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_3.png,51,eggplant cercospora leaf spot,Eggplant,3220
+data/raw/images/train/eggplant_cercospora_leaf_spot_30.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_30.png,51,eggplant cercospora leaf spot,Eggplant,3221
+data/raw/images/train/eggplant_cercospora_leaf_spot_42.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_42.png,51,eggplant cercospora leaf spot,Eggplant,3222
+data/raw/images/train/eggplant_cercospora_leaf_spot_5.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_5.png,51,eggplant cercospora leaf spot,Eggplant,3223
+data/raw/images/train/eggplant_cercospora_leaf_spot_50.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_50.png,51,eggplant cercospora leaf spot,Eggplant,3224
+data/raw/images/train/eggplant_cercospora_leaf_spot_54.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_54.png,51,eggplant cercospora leaf spot,Eggplant,3225
+data/raw/images/train/eggplant_cercospora_leaf_spot_7.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_7.png,51,eggplant cercospora leaf spot,Eggplant,3226
+data/raw/images/train/eggplant_cercospora_leaf_spot_8.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_8.png,51,eggplant cercospora leaf spot,Eggplant,3227
+data/raw/images/train/eggplant_cercospora_leaf_spot_google_0000.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_google_0000.png,51,eggplant cercospora leaf spot,Eggplant,3228
+data/raw/images/train/eggplant_cercospora_leaf_spot_google_0001.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_google_0001.png,51,eggplant cercospora leaf spot,Eggplant,3229
+data/raw/images/train/eggplant_cercospora_leaf_spot_google_0002.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_google_0002.png,51,eggplant cercospora leaf spot,Eggplant,3230
+data/raw/images/train/eggplant_cercospora_leaf_spot_google_0003.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_google_0003.png,51,eggplant cercospora leaf spot,Eggplant,3231
+data/raw/images/train/eggplant_cercospora_leaf_spot_google_0004.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_google_0004.png,51,eggplant cercospora leaf spot,Eggplant,3232
+data/raw/images/train/eggplant_cercospora_leaf_spot_google_0005.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_google_0005.png,51,eggplant cercospora leaf spot,Eggplant,3233
+data/raw/images/train/eggplant_cercospora_leaf_spot_google_0006.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_google_0006.png,51,eggplant cercospora leaf spot,Eggplant,3234
+data/raw/images/train/eggplant_cercospora_leaf_spot_google_0008.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_google_0008.png,51,eggplant cercospora leaf spot,Eggplant,3235
+data/raw/images/train/eggplant_cercospora_leaf_spot_google_0014.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_google_0014.png,51,eggplant cercospora leaf spot,Eggplant,3236
+data/raw/images/train/eggplant_cercospora_leaf_spot_google_0019.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_google_0019.png,51,eggplant cercospora leaf spot,Eggplant,3237
+data/raw/images/train/eggplant_cercospora_leaf_spot_google_0028.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_google_0028.png,51,eggplant cercospora leaf spot,Eggplant,3238
+data/raw/images/train/eggplant_cercospora_leaf_spot_google_0032.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_google_0032.png,51,eggplant cercospora leaf spot,Eggplant,3239
+data/raw/images/train/eggplant_cercospora_leaf_spot_google_0047.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_google_0047.png,51,eggplant cercospora leaf spot,Eggplant,3240
+data/raw/images/train/eggplant_cercospora_leaf_spot_google_0053.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_google_0053.png,51,eggplant cercospora leaf spot,Eggplant,3241
+data/raw/images/train/eggplant_cercospora_leaf_spot_google_0058.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_google_0058.png,51,eggplant cercospora leaf spot,Eggplant,3242
+data/raw/images/train/eggplant_cercospora_leaf_spot_google_0062.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_google_0062.png,51,eggplant cercospora leaf spot,Eggplant,3243
+data/raw/images/train/eggplant_cercospora_leaf_spot_google_0071.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_google_0071.png,51,eggplant cercospora leaf spot,Eggplant,3244
+data/raw/images/train/eggplant_cercospora_leaf_spot_google_0082.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_google_0082.png,51,eggplant cercospora leaf spot,Eggplant,3245
+data/raw/images/train/eggplant_cercospora_leaf_spot_google_0095.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_google_0095.png,51,eggplant cercospora leaf spot,Eggplant,3246
+data/raw/images/train/eggplant_cercospora_leaf_spot_google_0120.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_google_0120.png,51,eggplant cercospora leaf spot,Eggplant,3247
+data/raw/images/train/eggplant_cercospora_leaf_spot_google_0131.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_google_0131.png,51,eggplant cercospora leaf spot,Eggplant,3248
+data/raw/images/train/eggplant_cercospora_leaf_spot_google_0139.jpg,data/raw/annotations/train/eggplant_cercospora_leaf_spot_google_0139.png,51,eggplant cercospora leaf spot,Eggplant,3249
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Bing_0001.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Bing_0001.png,52,eggplant phomopsis fruit rot,Eggplant,3250
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Bing_0002.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Bing_0002.png,52,eggplant phomopsis fruit rot,Eggplant,3251
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Bing_0005.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Bing_0005.png,52,eggplant phomopsis fruit rot,Eggplant,3252
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Bing_0009.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Bing_0009.png,52,eggplant phomopsis fruit rot,Eggplant,3253
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Bing_0012.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Bing_0012.png,52,eggplant phomopsis fruit rot,Eggplant,3254
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Bing_0015.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Bing_0015.png,53,eggplant phomopsis fruit rot,Eggplant,3255
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Bing_0020.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Bing_0020.png,52,eggplant phomopsis fruit rot,Eggplant,3256
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Bing_0036.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Bing_0036.png,52,eggplant phomopsis fruit rot,Eggplant,3257
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Bing_0040.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Bing_0040.png,52,eggplant phomopsis fruit rot,Eggplant,3258
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Bing_0041.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Bing_0041.png,52,eggplant phomopsis fruit rot,Eggplant,3259
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Bing_0049.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Bing_0049.png,52,eggplant phomopsis fruit rot,Eggplant,3260
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Bing_0054.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Bing_0054.png,52,eggplant phomopsis fruit rot,Eggplant,3261
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Bing_0057.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Bing_0057.png,52,eggplant phomopsis fruit rot,Eggplant,3262
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Bing_0064.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Bing_0064.png,52,eggplant phomopsis fruit rot,Eggplant,3263
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Bing_0078.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Bing_0078.png,52,eggplant phomopsis fruit rot,Eggplant,3264
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Bing_0087.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Bing_0087.png,52,eggplant phomopsis fruit rot,Eggplant,3265
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Bing_0090.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Bing_0090.png,52,eggplant phomopsis fruit rot,Eggplant,3266
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Bing_0103.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Bing_0103.png,52,eggplant phomopsis fruit rot,Eggplant,3267
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Bing_0113.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Bing_0113.png,53,eggplant phomopsis fruit rot,Eggplant,3268
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Bing_0142.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Bing_0142.png,52,eggplant phomopsis fruit rot,Eggplant,3269
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Bing_0146.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Bing_0146.png,52,eggplant phomopsis fruit rot,Eggplant,3270
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Bing_0150.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Bing_0150.png,52,eggplant phomopsis fruit rot,Eggplant,3271
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Bing_0191.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Bing_0191.png,52,eggplant phomopsis fruit rot,Eggplant,3272
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Google_0000.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Google_0000.png,52,eggplant phomopsis fruit rot,Eggplant,3273
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Google_0002.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Google_0002.png,52,eggplant phomopsis fruit rot,Eggplant,3274
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Google_0009.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Google_0009.png,52,eggplant phomopsis fruit rot,Eggplant,3275
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Google_0031.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Google_0031.png,52,eggplant phomopsis fruit rot,Eggplant,3276
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Google_0039.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Google_0039.png,52,eggplant phomopsis fruit rot,Eggplant,3277
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Google_0061.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Google_0061.png,52,eggplant phomopsis fruit rot,Eggplant,3278
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Google_0148.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Google_0148.png,52,eggplant phomopsis fruit rot,Eggplant,3279
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Google_0187.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Google_0187.png,52,eggplant phomopsis fruit rot,Eggplant,3280
+data/raw/images/train/eggplant_phomopsis_fruit_rot_Google_0206.jpg,data/raw/annotations/train/eggplant_phomopsis_fruit_rot_Google_0206.png,52,eggplant phomopsis fruit rot,Eggplant,3281
+data/raw/images/train/eggplant_phytophthora_blight_Bing_0001.jpg,data/raw/annotations/train/eggplant_phytophthora_blight_Bing_0001.png,53,eggplant phytophthora blight,Eggplant,3282
+data/raw/images/train/eggplant_phytophthora_blight_Bing_0003.jpg,data/raw/annotations/train/eggplant_phytophthora_blight_Bing_0003.png,53,eggplant phytophthora blight,Eggplant,3283
+data/raw/images/train/eggplant_phytophthora_blight_Bing_0004.jpg,data/raw/annotations/train/eggplant_phytophthora_blight_Bing_0004.png,53,eggplant phytophthora blight,Eggplant,3284
+data/raw/images/train/eggplant_phytophthora_blight_Bing_0006.jpg,data/raw/annotations/train/eggplant_phytophthora_blight_Bing_0006.png,53,eggplant phytophthora blight,Eggplant,3285
+data/raw/images/train/eggplant_phytophthora_blight_Bing_0008.jpg,data/raw/annotations/train/eggplant_phytophthora_blight_Bing_0008.png,53,eggplant phytophthora blight,Eggplant,3286
+data/raw/images/train/eggplant_phytophthora_blight_Bing_0009.jpg,data/raw/annotations/train/eggplant_phytophthora_blight_Bing_0009.png,53,eggplant phytophthora blight,Eggplant,3287
+data/raw/images/train/eggplant_phytophthora_blight_Bing_0010.jpg,data/raw/annotations/train/eggplant_phytophthora_blight_Bing_0010.png,53,eggplant phytophthora blight,Eggplant,3288
+data/raw/images/train/eggplant_phytophthora_blight_Bing_0016.jpg,data/raw/annotations/train/eggplant_phytophthora_blight_Bing_0016.png,53,eggplant phytophthora blight,Eggplant,3289
+data/raw/images/train/eggplant_phytophthora_blight_Bing_0023.jpg,data/raw/annotations/train/eggplant_phytophthora_blight_Bing_0023.png,53,eggplant phytophthora blight,Eggplant,3290
+data/raw/images/train/eggplant_phytophthora_blight_Bing_0036.jpg,data/raw/annotations/train/eggplant_phytophthora_blight_Bing_0036.png,53,eggplant phytophthora blight,Eggplant,3291
+data/raw/images/train/eggplant_phytophthora_blight_Bing_0039.jpg,data/raw/annotations/train/eggplant_phytophthora_blight_Bing_0039.png,53,eggplant phytophthora blight,Eggplant,3292
+data/raw/images/train/eggplant_phytophthora_blight_Bing_0050.jpg,data/raw/annotations/train/eggplant_phytophthora_blight_Bing_0050.png,53,eggplant phytophthora blight,Eggplant,3293
+data/raw/images/train/eggplant_phytophthora_blight_Bing_0052.jpg,data/raw/annotations/train/eggplant_phytophthora_blight_Bing_0052.png,53,eggplant phytophthora blight,Eggplant,3294
+data/raw/images/train/eggplant_phytophthora_blight_Bing_0056.jpg,data/raw/annotations/train/eggplant_phytophthora_blight_Bing_0056.png,53,eggplant phytophthora blight,Eggplant,3295
+data/raw/images/train/eggplant_phytophthora_blight_Bing_0060.jpg,data/raw/annotations/train/eggplant_phytophthora_blight_Bing_0060.png,53,eggplant phytophthora blight,Eggplant,3296
+data/raw/images/train/eggplant_phytophthora_blight_Bing_0061.jpg,data/raw/annotations/train/eggplant_phytophthora_blight_Bing_0061.png,53,eggplant phytophthora blight,Eggplant,3297
+data/raw/images/train/eggplant_phytophthora_blight_Bing_0062.jpg,data/raw/annotations/train/eggplant_phytophthora_blight_Bing_0062.png,53,eggplant phytophthora blight,Eggplant,3298
+data/raw/images/train/eggplant_phytophthora_blight_Bing_0063.jpg,data/raw/annotations/train/eggplant_phytophthora_blight_Bing_0063.png,53,eggplant phytophthora blight,Eggplant,3299
+data/raw/images/train/eggplant_phytophthora_blight_Bing_0097.jpg,data/raw/annotations/train/eggplant_phytophthora_blight_Bing_0097.png,53,eggplant phytophthora blight,Eggplant,3300
+data/raw/images/train/eggplant_phytophthora_blight_Bing_0098.jpg,data/raw/annotations/train/eggplant_phytophthora_blight_Bing_0098.png,53,eggplant phytophthora blight,Eggplant,3301
+data/raw/images/train/eggplant_phytophthora_blight_Bing_0112.jpg,data/raw/annotations/train/eggplant_phytophthora_blight_Bing_0112.png,53,eggplant phytophthora blight,Eggplant,3302
+data/raw/images/train/eggplant_phytophthora_blight_Google_0100.jpg,data/raw/annotations/train/eggplant_phytophthora_blight_Google_0100.png,53,eggplant phytophthora blight,Eggplant,3303

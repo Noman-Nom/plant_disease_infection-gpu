@@ -1,0 +1,314 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/train/peach_anthracnose_Bing_0001.jpg,data/raw/annotations/train/peach_anthracnose_Bing_0001.png,65,peach anthracnose,Peach,4058
+data/raw/images/train/peach_anthracnose_Bing_0011.jpg,data/raw/annotations/train/peach_anthracnose_Bing_0011.png,65,peach anthracnose,Peach,4059
+data/raw/images/train/peach_anthracnose_Bing_0027.jpg,data/raw/annotations/train/peach_anthracnose_Bing_0027.png,65,peach anthracnose,Peach,4060
+data/raw/images/train/peach_anthracnose_Bing_0071.jpg,data/raw/annotations/train/peach_anthracnose_Bing_0071.png,65,peach anthracnose,Peach,4061
+data/raw/images/train/peach_anthracnose_Bing_0113.jpg,data/raw/annotations/train/peach_anthracnose_Bing_0113.png,65,peach anthracnose,Peach,4062
+data/raw/images/train/peach_anthracnose_Google_0001.jpg,data/raw/annotations/train/peach_anthracnose_Google_0001.png,65,peach anthracnose,Peach,4063
+data/raw/images/train/peach_anthracnose_Google_0016.jpg,data/raw/annotations/train/peach_anthracnose_Google_0016.png,65,peach anthracnose,Peach,4064
+data/raw/images/train/peach_anthracnose_Google_0091.jpg,data/raw/annotations/train/peach_anthracnose_Google_0091.png,65,peach anthracnose,Peach,4065
+data/raw/images/train/peach_brown_rot_Bing_0001.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0001.png,66,peach brown rot,Peach,4066
+data/raw/images/train/peach_brown_rot_Bing_0003.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0003.png,66,peach brown rot,Peach,4067
+data/raw/images/train/peach_brown_rot_Bing_0004.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0004.png,66,peach brown rot,Peach,4068
+data/raw/images/train/peach_brown_rot_Bing_0006.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0006.png,66,peach brown rot,Peach,4069
+data/raw/images/train/peach_brown_rot_Bing_0012.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0012.png,66,peach brown rot,Peach,4070
+data/raw/images/train/peach_brown_rot_Bing_0014.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0014.png,66,peach brown rot,Peach,4071
+data/raw/images/train/peach_brown_rot_Bing_0015.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0015.png,66,peach brown rot,Peach,4072
+data/raw/images/train/peach_brown_rot_Bing_0016.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0016.png,66,peach brown rot,Peach,4073
+data/raw/images/train/peach_brown_rot_Bing_0017.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0017.png,66,peach brown rot,Peach,4074
+data/raw/images/train/peach_brown_rot_Bing_0020.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0020.png,66,peach brown rot,Peach,4075
+data/raw/images/train/peach_brown_rot_Bing_0023.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0023.png,66,peach brown rot,Peach,4076
+data/raw/images/train/peach_brown_rot_Bing_0026.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0026.png,66,peach brown rot,Peach,4077
+data/raw/images/train/peach_brown_rot_Bing_0027.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0027.png,66,peach brown rot,Peach,4078
+data/raw/images/train/peach_brown_rot_Bing_0028.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0028.png,66,peach brown rot,Peach,4079
+data/raw/images/train/peach_brown_rot_Bing_0029.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0029.png,66,peach brown rot,Peach,4080
+data/raw/images/train/peach_brown_rot_Bing_0031.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0031.png,66,peach brown rot,Peach,4081
+data/raw/images/train/peach_brown_rot_Bing_0032.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0032.png,66,peach brown rot,Peach,4082
+data/raw/images/train/peach_brown_rot_Bing_0033.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0033.png,66,peach brown rot,Peach,4083
+data/raw/images/train/peach_brown_rot_Bing_0038.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0038.png,66,peach brown rot,Peach,4084
+data/raw/images/train/peach_brown_rot_Bing_0041.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0041.png,66,peach brown rot,Peach,4085
+data/raw/images/train/peach_brown_rot_Bing_0045.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0045.png,66,peach brown rot,Peach,4086
+data/raw/images/train/peach_brown_rot_Bing_0050.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0050.png,66,peach brown rot,Peach,4087
+data/raw/images/train/peach_brown_rot_Bing_0051.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0051.png,66,peach brown rot,Peach,4088
+data/raw/images/train/peach_brown_rot_Bing_0052.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0052.png,66,peach brown rot,Peach,4089
+data/raw/images/train/peach_brown_rot_Bing_0055.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0055.png,66,peach brown rot,Peach,4090
+data/raw/images/train/peach_brown_rot_Bing_0056.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0056.png,66,peach brown rot,Peach,4091
+data/raw/images/train/peach_brown_rot_Bing_0063.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0063.png,66,peach brown rot,Peach,4092
+data/raw/images/train/peach_brown_rot_Bing_0068.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0068.png,66,peach brown rot,Peach,4093
+data/raw/images/train/peach_brown_rot_Bing_0070.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0070.png,66,peach brown rot,Peach,4094
+data/raw/images/train/peach_brown_rot_Bing_0073.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0073.png,66,peach brown rot,Peach,4095
+data/raw/images/train/peach_brown_rot_Bing_0075.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0075.png,66,peach brown rot,Peach,4096
+data/raw/images/train/peach_brown_rot_Bing_0077.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0077.png,66,peach brown rot,Peach,4097
+data/raw/images/train/peach_brown_rot_Bing_0082.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0082.png,66,peach brown rot,Peach,4098
+data/raw/images/train/peach_brown_rot_Bing_0083.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0083.png,66,peach brown rot,Peach,4099
+data/raw/images/train/peach_brown_rot_Bing_0090.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0090.png,66,peach brown rot,Peach,4100
+data/raw/images/train/peach_brown_rot_Bing_0093.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0093.png,66,peach brown rot,Peach,4101
+data/raw/images/train/peach_brown_rot_Bing_0099.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0099.png,66,peach brown rot,Peach,4102
+data/raw/images/train/peach_brown_rot_Bing_0102.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0102.png,66,peach brown rot,Peach,4103
+data/raw/images/train/peach_brown_rot_Bing_0104.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0104.png,66,peach brown rot,Peach,4104
+data/raw/images/train/peach_brown_rot_Bing_0107.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0107.png,66,peach brown rot,Peach,4105
+data/raw/images/train/peach_brown_rot_Bing_0108.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0108.png,66,peach brown rot,Peach,4106
+data/raw/images/train/peach_brown_rot_Bing_0109.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0109.png,66,peach brown rot,Peach,4107
+data/raw/images/train/peach_brown_rot_Bing_0115.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0115.png,66,peach brown rot,Peach,4108
+data/raw/images/train/peach_brown_rot_Bing_0116.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0116.png,66,peach brown rot,Peach,4109
+data/raw/images/train/peach_brown_rot_Bing_0122.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0122.png,66,peach brown rot,Peach,4110
+data/raw/images/train/peach_brown_rot_Bing_0123.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0123.png,66,peach brown rot,Peach,4111
+data/raw/images/train/peach_brown_rot_Bing_0128.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0128.png,66,peach brown rot,Peach,4112
+data/raw/images/train/peach_brown_rot_Bing_0129.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0129.png,66,peach brown rot,Peach,4113
+data/raw/images/train/peach_brown_rot_Bing_0133.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0133.png,66,peach brown rot,Peach,4114
+data/raw/images/train/peach_brown_rot_Bing_0134.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0134.png,66,peach brown rot,Peach,4115
+data/raw/images/train/peach_brown_rot_Bing_0136.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0136.png,66,peach brown rot,Peach,4116
+data/raw/images/train/peach_brown_rot_Bing_0143.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0143.png,66,peach brown rot,Peach,4117
+data/raw/images/train/peach_brown_rot_Bing_0144.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0144.png,66,peach brown rot,Peach,4118
+data/raw/images/train/peach_brown_rot_Bing_0147.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0147.png,66,peach brown rot,Peach,4119
+data/raw/images/train/peach_brown_rot_Bing_0150.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0150.png,66,peach brown rot,Peach,4120
+data/raw/images/train/peach_brown_rot_Bing_0152.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0152.png,66,peach brown rot,Peach,4121
+data/raw/images/train/peach_brown_rot_Bing_0153.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0153.png,66,peach brown rot,Peach,4122
+data/raw/images/train/peach_brown_rot_Bing_0161.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0161.png,66,peach brown rot,Peach,4123
+data/raw/images/train/peach_brown_rot_Bing_0162.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0162.png,66,peach brown rot,Peach,4124
+data/raw/images/train/peach_brown_rot_Bing_0166.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0166.png,66,peach brown rot,Peach,4125
+data/raw/images/train/peach_brown_rot_Bing_0169.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0169.png,66,peach brown rot,Peach,4126
+data/raw/images/train/peach_brown_rot_Bing_0175.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0175.png,66,peach brown rot,Peach,4127
+data/raw/images/train/peach_brown_rot_Bing_0176.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0176.png,66,peach brown rot,Peach,4128
+data/raw/images/train/peach_brown_rot_Bing_0177.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0177.png,66,peach brown rot,Peach,4129
+data/raw/images/train/peach_brown_rot_Bing_0180.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0180.png,66,peach brown rot,Peach,4130
+data/raw/images/train/peach_brown_rot_Bing_0183.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0183.png,66,peach brown rot,Peach,4131
+data/raw/images/train/peach_brown_rot_Bing_0187.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0187.png,66,peach brown rot,Peach,4132
+data/raw/images/train/peach_brown_rot_Bing_0190.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0190.png,66,peach brown rot,Peach,4133
+data/raw/images/train/peach_brown_rot_Bing_0192.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0192.png,66,peach brown rot,Peach,4134
+data/raw/images/train/peach_brown_rot_Bing_0196.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0196.png,66,peach brown rot,Peach,4135
+data/raw/images/train/peach_brown_rot_Bing_0197.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0197.png,66,peach brown rot,Peach,4136
+data/raw/images/train/peach_brown_rot_Bing_0198.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0198.png,66,peach brown rot,Peach,4137
+data/raw/images/train/peach_brown_rot_Bing_0203.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0203.png,66,peach brown rot,Peach,4138
+data/raw/images/train/peach_brown_rot_Bing_0204.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0204.png,66,peach brown rot,Peach,4139
+data/raw/images/train/peach_brown_rot_Bing_0210.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0210.png,66,peach brown rot,Peach,4140
+data/raw/images/train/peach_brown_rot_Bing_0212.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0212.png,66,peach brown rot,Peach,4141
+data/raw/images/train/peach_brown_rot_Bing_0213.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0213.png,66,peach brown rot,Peach,4142
+data/raw/images/train/peach_brown_rot_Bing_0214.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0214.png,66,peach brown rot,Peach,4143
+data/raw/images/train/peach_brown_rot_Bing_0215.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0215.png,66,peach brown rot,Peach,4144
+data/raw/images/train/peach_brown_rot_Bing_0220.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0220.png,66,peach brown rot,Peach,4145
+data/raw/images/train/peach_brown_rot_Bing_0229.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0229.png,66,peach brown rot,Peach,4146
+data/raw/images/train/peach_brown_rot_Bing_0232.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0232.png,66,peach brown rot,Peach,4147
+data/raw/images/train/peach_brown_rot_Bing_0236.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0236.png,66,peach brown rot,Peach,4148
+data/raw/images/train/peach_brown_rot_Bing_0237.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0237.png,66,peach brown rot,Peach,4149
+data/raw/images/train/peach_brown_rot_Bing_0242.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0242.png,66,peach brown rot,Peach,4150
+data/raw/images/train/peach_brown_rot_Bing_0246.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0246.png,66,peach brown rot,Peach,4151
+data/raw/images/train/peach_brown_rot_Bing_0247.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0247.png,66,peach brown rot,Peach,4152
+data/raw/images/train/peach_brown_rot_Bing_0248.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0248.png,66,peach brown rot,Peach,4153
+data/raw/images/train/peach_brown_rot_Bing_0250.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0250.png,66,peach brown rot,Peach,4154
+data/raw/images/train/peach_brown_rot_Bing_0251.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0251.png,66,peach brown rot,Peach,4155
+data/raw/images/train/peach_brown_rot_Bing_0254.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0254.png,66,peach brown rot,Peach,4156
+data/raw/images/train/peach_brown_rot_Bing_0255.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0255.png,66,peach brown rot,Peach,4157
+data/raw/images/train/peach_brown_rot_Bing_0256.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0256.png,66,peach brown rot,Peach,4158
+data/raw/images/train/peach_brown_rot_Bing_0266.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0266.png,66,peach brown rot,Peach,4159
+data/raw/images/train/peach_brown_rot_Bing_0267.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0267.png,66,peach brown rot,Peach,4160
+data/raw/images/train/peach_brown_rot_Bing_0282.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0282.png,66,peach brown rot,Peach,4161
+data/raw/images/train/peach_brown_rot_Bing_0286.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0286.png,66,peach brown rot,Peach,4162
+data/raw/images/train/peach_brown_rot_Bing_0287.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0287.png,66,peach brown rot,Peach,4163
+data/raw/images/train/peach_brown_rot_Bing_0289.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0289.png,66,peach brown rot,Peach,4164
+data/raw/images/train/peach_brown_rot_Bing_0292.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0292.png,66,peach brown rot,Peach,4165
+data/raw/images/train/peach_brown_rot_Bing_0299.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0299.png,66,peach brown rot,Peach,4166
+data/raw/images/train/peach_brown_rot_Bing_0305.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0305.png,66,peach brown rot,Peach,4167
+data/raw/images/train/peach_brown_rot_Bing_0319.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0319.png,66,peach brown rot,Peach,4168
+data/raw/images/train/peach_brown_rot_Bing_0335.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0335.png,66,peach brown rot,Peach,4169
+data/raw/images/train/peach_brown_rot_Bing_0339.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0339.png,66,peach brown rot,Peach,4170
+data/raw/images/train/peach_brown_rot_Bing_0341.jpg,data/raw/annotations/train/peach_brown_rot_Bing_0341.png,66,peach brown rot,Peach,4171
+data/raw/images/train/peach_brown_rot_Google_0018.jpg,data/raw/annotations/train/peach_brown_rot_Google_0018.png,66,peach brown rot,Peach,4172
+data/raw/images/train/peach_brown_rot_Google_0103.jpg,data/raw/annotations/train/peach_brown_rot_Google_0103.png,66,peach brown rot,Peach,4173
+data/raw/images/train/peach_brown_rot_Google_0110.jpg,data/raw/annotations/train/peach_brown_rot_Google_0110.png,66,peach brown rot,Peach,4174
+data/raw/images/train/peach_brown_rot_Google_0128.jpg,data/raw/annotations/train/peach_brown_rot_Google_0128.png,66,peach brown rot,Peach,4175
+data/raw/images/train/peach_brown_rot_Google_0143.jpg,data/raw/annotations/train/peach_brown_rot_Google_0143.png,66,peach brown rot,Peach,4176
+data/raw/images/train/peach_brown_rot_Google_0161.jpg,data/raw/annotations/train/peach_brown_rot_Google_0161.png,66,peach brown rot,Peach,4177
+data/raw/images/train/peach_brown_rot_Google_0178.jpg,data/raw/annotations/train/peach_brown_rot_Google_0178.png,66,peach brown rot,Peach,4178
+data/raw/images/train/peach_brown_rot_Google_0235.jpg,data/raw/annotations/train/peach_brown_rot_Google_0235.png,66,peach brown rot,Peach,4179
+data/raw/images/train/peach_brown_rot_Google_0260.jpg,data/raw/annotations/train/peach_brown_rot_Google_0260.png,66,peach brown rot,Peach,4180
+data/raw/images/train/peach_brown_rot_Google_0289.jpg,data/raw/annotations/train/peach_brown_rot_Google_0289.png,66,peach brown rot,Peach,4181
+data/raw/images/train/peach_brown_rot_Google_0297.jpg,data/raw/annotations/train/peach_brown_rot_Google_0297.png,66,peach brown rot,Peach,4182
+data/raw/images/train/peach_brown_rot_Google_0363.jpg,data/raw/annotations/train/peach_brown_rot_Google_0363.png,66,peach brown rot,Peach,4183
+data/raw/images/train/peach_brown_rot_Google_0371.jpg,data/raw/annotations/train/peach_brown_rot_Google_0371.png,66,peach brown rot,Peach,4184
+data/raw/images/train/peach_brown_rot_Google_0392.jpg,data/raw/annotations/train/peach_brown_rot_Google_0392.png,66,peach brown rot,Peach,4185
+data/raw/images/train/peach_leaf_curl_1.jpg,data/raw/annotations/train/peach_leaf_curl_1.png,67,peach leaf curl,Peach,4186
+data/raw/images/train/peach_leaf_curl_11.jpg,data/raw/annotations/train/peach_leaf_curl_11.png,67,peach leaf curl,Peach,4187
+data/raw/images/train/peach_leaf_curl_12.jpg,data/raw/annotations/train/peach_leaf_curl_12.png,67,peach leaf curl,Peach,4188
+data/raw/images/train/peach_leaf_curl_16.jpg,data/raw/annotations/train/peach_leaf_curl_16.png,67,peach leaf curl,Peach,4189
+data/raw/images/train/peach_leaf_curl_17.jpg,data/raw/annotations/train/peach_leaf_curl_17.png,67,peach leaf curl,Peach,4190
+data/raw/images/train/peach_leaf_curl_18.jpg,data/raw/annotations/train/peach_leaf_curl_18.png,67,peach leaf curl,Peach,4191
+data/raw/images/train/peach_leaf_curl_20.jpg,data/raw/annotations/train/peach_leaf_curl_20.png,67,peach leaf curl,Peach,4192
+data/raw/images/train/peach_leaf_curl_23.jpg,data/raw/annotations/train/peach_leaf_curl_23.png,67,peach leaf curl,Peach,4193
+data/raw/images/train/peach_leaf_curl_24.jpg,data/raw/annotations/train/peach_leaf_curl_24.png,67,peach leaf curl,Peach,4194
+data/raw/images/train/peach_leaf_curl_25.jpg,data/raw/annotations/train/peach_leaf_curl_25.png,67,peach leaf curl,Peach,4195
+data/raw/images/train/peach_leaf_curl_26.jpg,data/raw/annotations/train/peach_leaf_curl_26.png,67,peach leaf curl,Peach,4196
+data/raw/images/train/peach_leaf_curl_28.jpg,data/raw/annotations/train/peach_leaf_curl_28.png,67,peach leaf curl,Peach,4197
+data/raw/images/train/peach_leaf_curl_3.jpg,data/raw/annotations/train/peach_leaf_curl_3.png,67,peach leaf curl,Peach,4198
+data/raw/images/train/peach_leaf_curl_30.jpg,data/raw/annotations/train/peach_leaf_curl_30.png,67,peach leaf curl,Peach,4199
+data/raw/images/train/peach_leaf_curl_31.jpg,data/raw/annotations/train/peach_leaf_curl_31.png,67,peach leaf curl,Peach,4200
+data/raw/images/train/peach_leaf_curl_33.jpg,data/raw/annotations/train/peach_leaf_curl_33.png,67,peach leaf curl,Peach,4201
+data/raw/images/train/peach_leaf_curl_39.jpg,data/raw/annotations/train/peach_leaf_curl_39.png,67,peach leaf curl,Peach,4202
+data/raw/images/train/peach_leaf_curl_4.jpg,data/raw/annotations/train/peach_leaf_curl_4.png,67,peach leaf curl,Peach,4203
+data/raw/images/train/peach_leaf_curl_41.jpg,data/raw/annotations/train/peach_leaf_curl_41.png,67,peach leaf curl,Peach,4204
+data/raw/images/train/peach_leaf_curl_42.jpg,data/raw/annotations/train/peach_leaf_curl_42.png,67,peach leaf curl,Peach,4205
+data/raw/images/train/peach_leaf_curl_43.jpg,data/raw/annotations/train/peach_leaf_curl_43.png,67,peach leaf curl,Peach,4206
+data/raw/images/train/peach_leaf_curl_47.jpg,data/raw/annotations/train/peach_leaf_curl_47.png,67,peach leaf curl,Peach,4207
+data/raw/images/train/peach_leaf_curl_50.jpg,data/raw/annotations/train/peach_leaf_curl_50.png,67,peach leaf curl,Peach,4208
+data/raw/images/train/peach_leaf_curl_52.jpg,data/raw/annotations/train/peach_leaf_curl_52.png,67,peach leaf curl,Peach,4209
+data/raw/images/train/peach_leaf_curl_7.jpg,data/raw/annotations/train/peach_leaf_curl_7.png,67,peach leaf curl,Peach,4210
+data/raw/images/train/peach_leaf_curl_google_0003.jpg,data/raw/annotations/train/peach_leaf_curl_google_0003.png,67,peach leaf curl,Peach,4211
+data/raw/images/train/peach_leaf_curl_google_0005.jpg,data/raw/annotations/train/peach_leaf_curl_google_0005.png,67,peach leaf curl,Peach,4212
+data/raw/images/train/peach_leaf_curl_google_0007.jpg,data/raw/annotations/train/peach_leaf_curl_google_0007.png,67,peach leaf curl,Peach,4213
+data/raw/images/train/peach_leaf_curl_google_0008.jpg,data/raw/annotations/train/peach_leaf_curl_google_0008.png,67,peach leaf curl,Peach,4214
+data/raw/images/train/peach_leaf_curl_google_0009.jpg,data/raw/annotations/train/peach_leaf_curl_google_0009.png,67,peach leaf curl,Peach,4215
+data/raw/images/train/peach_leaf_curl_google_0012.jpg,data/raw/annotations/train/peach_leaf_curl_google_0012.png,67,peach leaf curl,Peach,4216
+data/raw/images/train/peach_leaf_curl_google_0013.jpg,data/raw/annotations/train/peach_leaf_curl_google_0013.png,67,peach leaf curl,Peach,4217
+data/raw/images/train/peach_leaf_curl_google_0015.jpg,data/raw/annotations/train/peach_leaf_curl_google_0015.png,67,peach leaf curl,Peach,4218
+data/raw/images/train/peach_leaf_curl_google_0019.jpg,data/raw/annotations/train/peach_leaf_curl_google_0019.png,67,peach leaf curl,Peach,4219
+data/raw/images/train/peach_leaf_curl_google_0021.jpg,data/raw/annotations/train/peach_leaf_curl_google_0021.png,67,peach leaf curl,Peach,4220
+data/raw/images/train/peach_leaf_curl_google_0025.jpg,data/raw/annotations/train/peach_leaf_curl_google_0025.png,67,peach leaf curl,Peach,4221
+data/raw/images/train/peach_leaf_curl_google_0026.jpg,data/raw/annotations/train/peach_leaf_curl_google_0026.png,67,peach leaf curl,Peach,4222
+data/raw/images/train/peach_leaf_curl_google_0031.jpg,data/raw/annotations/train/peach_leaf_curl_google_0031.png,67,peach leaf curl,Peach,4223
+data/raw/images/train/peach_leaf_curl_google_0032.jpg,data/raw/annotations/train/peach_leaf_curl_google_0032.png,67,peach leaf curl,Peach,4224
+data/raw/images/train/peach_leaf_curl_google_0033.jpg,data/raw/annotations/train/peach_leaf_curl_google_0033.png,67,peach leaf curl,Peach,4225
+data/raw/images/train/peach_leaf_curl_google_0034.jpg,data/raw/annotations/train/peach_leaf_curl_google_0034.png,67,peach leaf curl,Peach,4226
+data/raw/images/train/peach_leaf_curl_google_0037.jpg,data/raw/annotations/train/peach_leaf_curl_google_0037.png,67,peach leaf curl,Peach,4227
+data/raw/images/train/peach_leaf_curl_google_0038.jpg,data/raw/annotations/train/peach_leaf_curl_google_0038.png,67,peach leaf curl,Peach,4228
+data/raw/images/train/peach_leaf_curl_google_0039.jpg,data/raw/annotations/train/peach_leaf_curl_google_0039.png,67,peach leaf curl,Peach,4229
+data/raw/images/train/peach_leaf_curl_google_0040.jpg,data/raw/annotations/train/peach_leaf_curl_google_0040.png,67,peach leaf curl,Peach,4230
+data/raw/images/train/peach_leaf_curl_google_0041.jpg,data/raw/annotations/train/peach_leaf_curl_google_0041.png,67,peach leaf curl,Peach,4231
+data/raw/images/train/peach_leaf_curl_google_0046.jpg,data/raw/annotations/train/peach_leaf_curl_google_0046.png,67,peach leaf curl,Peach,4232
+data/raw/images/train/peach_leaf_curl_google_0047.jpg,data/raw/annotations/train/peach_leaf_curl_google_0047.png,67,peach leaf curl,Peach,4233
+data/raw/images/train/peach_leaf_curl_google_0048.jpg,data/raw/annotations/train/peach_leaf_curl_google_0048.png,67,peach leaf curl,Peach,4234
+data/raw/images/train/peach_leaf_curl_google_0051.jpg,data/raw/annotations/train/peach_leaf_curl_google_0051.png,67,peach leaf curl,Peach,4235
+data/raw/images/train/peach_leaf_curl_google_0055.jpg,data/raw/annotations/train/peach_leaf_curl_google_0055.png,67,peach leaf curl,Peach,4236
+data/raw/images/train/peach_leaf_curl_google_0058.jpg,data/raw/annotations/train/peach_leaf_curl_google_0058.png,67,peach leaf curl,Peach,4237
+data/raw/images/train/peach_leaf_curl_google_0059.jpg,data/raw/annotations/train/peach_leaf_curl_google_0059.png,67,peach leaf curl,Peach,4238
+data/raw/images/train/peach_leaf_curl_google_0067.jpg,data/raw/annotations/train/peach_leaf_curl_google_0067.png,67,peach leaf curl,Peach,4239
+data/raw/images/train/peach_leaf_curl_google_0070.jpg,data/raw/annotations/train/peach_leaf_curl_google_0070.png,67,peach leaf curl,Peach,4240
+data/raw/images/train/peach_leaf_curl_google_0078.jpg,data/raw/annotations/train/peach_leaf_curl_google_0078.png,67,peach leaf curl,Peach,4241
+data/raw/images/train/peach_leaf_curl_google_0079.jpg,data/raw/annotations/train/peach_leaf_curl_google_0079.png,67,peach leaf curl,Peach,4242
+data/raw/images/train/peach_leaf_curl_google_0083.jpg,data/raw/annotations/train/peach_leaf_curl_google_0083.png,67,peach leaf curl,Peach,4243
+data/raw/images/train/peach_leaf_curl_google_0086.jpg,data/raw/annotations/train/peach_leaf_curl_google_0086.png,67,peach leaf curl,Peach,4244
+data/raw/images/train/peach_leaf_curl_google_0087.jpg,data/raw/annotations/train/peach_leaf_curl_google_0087.png,67,peach leaf curl,Peach,4245
+data/raw/images/train/peach_leaf_curl_google_0088.jpg,data/raw/annotations/train/peach_leaf_curl_google_0088.png,67,peach leaf curl,Peach,4246
+data/raw/images/train/peach_leaf_curl_google_0090.jpg,data/raw/annotations/train/peach_leaf_curl_google_0090.png,67,peach leaf curl,Peach,4247
+data/raw/images/train/peach_leaf_curl_google_0091.jpg,data/raw/annotations/train/peach_leaf_curl_google_0091.png,67,peach leaf curl,Peach,4248
+data/raw/images/train/peach_leaf_curl_google_0092.jpg,data/raw/annotations/train/peach_leaf_curl_google_0092.png,67,peach leaf curl,Peach,4249
+data/raw/images/train/peach_leaf_curl_google_0094.jpg,data/raw/annotations/train/peach_leaf_curl_google_0094.png,67,peach leaf curl,Peach,4250
+data/raw/images/train/peach_leaf_curl_google_0097.jpg,data/raw/annotations/train/peach_leaf_curl_google_0097.png,67,peach leaf curl,Peach,4251
+data/raw/images/train/peach_leaf_curl_google_0100.jpg,data/raw/annotations/train/peach_leaf_curl_google_0100.png,67,peach leaf curl,Peach,4252
+data/raw/images/train/peach_leaf_curl_google_0101.jpg,data/raw/annotations/train/peach_leaf_curl_google_0101.png,67,peach leaf curl,Peach,4253
+data/raw/images/train/peach_leaf_curl_google_0104.jpg,data/raw/annotations/train/peach_leaf_curl_google_0104.png,67,peach leaf curl,Peach,4254
+data/raw/images/train/peach_leaf_curl_google_0106.jpg,data/raw/annotations/train/peach_leaf_curl_google_0106.png,67,peach leaf curl,Peach,4255
+data/raw/images/train/peach_leaf_curl_google_0107.jpg,data/raw/annotations/train/peach_leaf_curl_google_0107.png,67,peach leaf curl,Peach,4256
+data/raw/images/train/peach_leaf_curl_google_0108.jpg,data/raw/annotations/train/peach_leaf_curl_google_0108.png,67,peach leaf curl,Peach,4257
+data/raw/images/train/peach_leaf_curl_google_0109.jpg,data/raw/annotations/train/peach_leaf_curl_google_0109.png,67,peach leaf curl,Peach,4258
+data/raw/images/train/peach_leaf_curl_google_0110.jpg,data/raw/annotations/train/peach_leaf_curl_google_0110.png,67,peach leaf curl,Peach,4259
+data/raw/images/train/peach_leaf_curl_google_0115.jpg,data/raw/annotations/train/peach_leaf_curl_google_0115.png,67,peach leaf curl,Peach,4260
+data/raw/images/train/peach_leaf_curl_google_0116.jpg,data/raw/annotations/train/peach_leaf_curl_google_0116.png,67,peach leaf curl,Peach,4261
+data/raw/images/train/peach_leaf_curl_google_0117.jpg,data/raw/annotations/train/peach_leaf_curl_google_0117.png,67,peach leaf curl,Peach,4262
+data/raw/images/train/peach_leaf_curl_google_0118.jpg,data/raw/annotations/train/peach_leaf_curl_google_0118.png,67,peach leaf curl,Peach,4263
+data/raw/images/train/peach_leaf_curl_google_0119.jpg,data/raw/annotations/train/peach_leaf_curl_google_0119.png,67,peach leaf curl,Peach,4264
+data/raw/images/train/peach_leaf_curl_google_0121.jpg,data/raw/annotations/train/peach_leaf_curl_google_0121.png,67,peach leaf curl,Peach,4265
+data/raw/images/train/peach_leaf_curl_google_0123.jpg,data/raw/annotations/train/peach_leaf_curl_google_0123.png,67,peach leaf curl,Peach,4266
+data/raw/images/train/peach_leaf_curl_google_0124.jpg,data/raw/annotations/train/peach_leaf_curl_google_0124.png,67,peach leaf curl,Peach,4267
+data/raw/images/train/peach_leaf_curl_google_0125.jpg,data/raw/annotations/train/peach_leaf_curl_google_0125.png,67,peach leaf curl,Peach,4268
+data/raw/images/train/peach_leaf_curl_google_0126.jpg,data/raw/annotations/train/peach_leaf_curl_google_0126.png,67,peach leaf curl,Peach,4269
+data/raw/images/train/peach_leaf_curl_google_0127.jpg,data/raw/annotations/train/peach_leaf_curl_google_0127.png,67,peach leaf curl,Peach,4270
+data/raw/images/train/peach_leaf_curl_google_0130.jpg,data/raw/annotations/train/peach_leaf_curl_google_0130.png,67,peach leaf curl,Peach,4271
+data/raw/images/train/peach_leaf_curl_google_0131.jpg,data/raw/annotations/train/peach_leaf_curl_google_0131.png,67,peach leaf curl,Peach,4272
+data/raw/images/train/peach_leaf_curl_google_0133.jpg,data/raw/annotations/train/peach_leaf_curl_google_0133.png,67,peach leaf curl,Peach,4273
+data/raw/images/train/peach_leaf_curl_google_0135.jpg,data/raw/annotations/train/peach_leaf_curl_google_0135.png,67,peach leaf curl,Peach,4274
+data/raw/images/train/peach_leaf_curl_google_0136.jpg,data/raw/annotations/train/peach_leaf_curl_google_0136.png,67,peach leaf curl,Peach,4275
+data/raw/images/train/peach_leaf_curl_google_0138.jpg,data/raw/annotations/train/peach_leaf_curl_google_0138.png,67,peach leaf curl,Peach,4276
+data/raw/images/train/peach_leaf_curl_google_0145.jpg,data/raw/annotations/train/peach_leaf_curl_google_0145.png,67,peach leaf curl,Peach,4277
+data/raw/images/train/peach_leaf_curl_google_0150.jpg,data/raw/annotations/train/peach_leaf_curl_google_0150.png,67,peach leaf curl,Peach,4278
+data/raw/images/train/peach_leaf_curl_google_0152.jpg,data/raw/annotations/train/peach_leaf_curl_google_0152.png,67,peach leaf curl,Peach,4279
+data/raw/images/train/peach_leaf_curl_google_0155.jpg,data/raw/annotations/train/peach_leaf_curl_google_0155.png,67,peach leaf curl,Peach,4280
+data/raw/images/train/peach_leaf_curl_google_0160.jpg,data/raw/annotations/train/peach_leaf_curl_google_0160.png,67,peach leaf curl,Peach,4281
+data/raw/images/train/peach_leaf_curl_google_0163.jpg,data/raw/annotations/train/peach_leaf_curl_google_0163.png,67,peach leaf curl,Peach,4282
+data/raw/images/train/peach_leaf_curl_google_0168.jpg,data/raw/annotations/train/peach_leaf_curl_google_0168.png,67,peach leaf curl,Peach,4283
+data/raw/images/train/peach_leaf_curl_google_0171.jpg,data/raw/annotations/train/peach_leaf_curl_google_0171.png,67,peach leaf curl,Peach,4284
+data/raw/images/train/peach_leaf_curl_google_0178.jpg,data/raw/annotations/train/peach_leaf_curl_google_0178.png,67,peach leaf curl,Peach,4285
+data/raw/images/train/peach_leaf_curl_google_0179.jpg,data/raw/annotations/train/peach_leaf_curl_google_0179.png,67,peach leaf curl,Peach,4286
+data/raw/images/train/peach_leaf_curl_google_0180.jpg,data/raw/annotations/train/peach_leaf_curl_google_0180.png,67,peach leaf curl,Peach,4287
+data/raw/images/train/peach_leaf_curl_google_0182.jpg,data/raw/annotations/train/peach_leaf_curl_google_0182.png,67,peach leaf curl,Peach,4288
+data/raw/images/train/peach_leaf_curl_google_0191.jpg,data/raw/annotations/train/peach_leaf_curl_google_0191.png,67,peach leaf curl,Peach,4289
+data/raw/images/train/peach_leaf_curl_google_0192.jpg,data/raw/annotations/train/peach_leaf_curl_google_0192.png,67,peach leaf curl,Peach,4290
+data/raw/images/train/peach_leaf_curl_google_0194.jpg,data/raw/annotations/train/peach_leaf_curl_google_0194.png,67,peach leaf curl,Peach,4291
+data/raw/images/train/peach_leaf_curl_google_0195.jpg,data/raw/annotations/train/peach_leaf_curl_google_0195.png,67,peach leaf curl,Peach,4292
+data/raw/images/train/peach_leaf_curl_google_0197.jpg,data/raw/annotations/train/peach_leaf_curl_google_0197.png,67,peach leaf curl,Peach,4293
+data/raw/images/train/peach_leaf_curl_google_0201.jpg,data/raw/annotations/train/peach_leaf_curl_google_0201.png,67,peach leaf curl,Peach,4294
+data/raw/images/train/peach_leaf_curl_google_0204.jpg,data/raw/annotations/train/peach_leaf_curl_google_0204.png,67,peach leaf curl,Peach,4295
+data/raw/images/train/peach_leaf_curl_google_0208.jpg,data/raw/annotations/train/peach_leaf_curl_google_0208.png,67,peach leaf curl,Peach,4296
+data/raw/images/train/peach_leaf_curl_google_0212.jpg,data/raw/annotations/train/peach_leaf_curl_google_0212.png,67,peach leaf curl,Peach,4297
+data/raw/images/train/peach_leaf_curl_google_0227.jpg,data/raw/annotations/train/peach_leaf_curl_google_0227.png,67,peach leaf curl,Peach,4298
+data/raw/images/train/peach_leaf_curl_google_0239.jpg,data/raw/annotations/train/peach_leaf_curl_google_0239.png,67,peach leaf curl,Peach,4299
+data/raw/images/train/peach_leaf_curl_google_0247.jpg,data/raw/annotations/train/peach_leaf_curl_google_0247.png,67,peach leaf curl,Peach,4300
+data/raw/images/train/peach_leaf_curl_google_0253.jpg,data/raw/annotations/train/peach_leaf_curl_google_0253.png,67,peach leaf curl,Peach,4301
+data/raw/images/train/peach_leaf_curl_google_0254.jpg,data/raw/annotations/train/peach_leaf_curl_google_0254.png,67,peach leaf curl,Peach,4302
+data/raw/images/train/peach_leaf_curl_google_0255.jpg,data/raw/annotations/train/peach_leaf_curl_google_0255.png,67,peach leaf curl,Peach,4303
+data/raw/images/train/peach_leaf_curl_google_0260.jpg,data/raw/annotations/train/peach_leaf_curl_google_0260.png,67,peach leaf curl,Peach,4304
+data/raw/images/train/peach_leaf_curl_google_0265.jpg,data/raw/annotations/train/peach_leaf_curl_google_0265.png,67,peach leaf curl,Peach,4305
+data/raw/images/train/peach_leaf_curl_google_0270.jpg,data/raw/annotations/train/peach_leaf_curl_google_0270.png,67,peach leaf curl,Peach,4306
+data/raw/images/train/peach_leaf_curl_google_0275.jpg,data/raw/annotations/train/peach_leaf_curl_google_0275.png,67,peach leaf curl,Peach,4307
+data/raw/images/train/peach_leaf_curl_google_0280.jpg,data/raw/annotations/train/peach_leaf_curl_google_0280.png,67,peach leaf curl,Peach,4308
+data/raw/images/train/peach_leaf_curl_google_0283.jpg,data/raw/annotations/train/peach_leaf_curl_google_0283.png,67,peach leaf curl,Peach,4309
+data/raw/images/train/peach_leaf_curl_google_0286.jpg,data/raw/annotations/train/peach_leaf_curl_google_0286.png,67,peach leaf curl,Peach,4310
+data/raw/images/train/peach_leaf_curl_google_0317.jpg,data/raw/annotations/train/peach_leaf_curl_google_0317.png,67,peach leaf curl,Peach,4311
+data/raw/images/train/peach_leaf_curl_google_0336.jpg,data/raw/annotations/train/peach_leaf_curl_google_0336.png,67,peach leaf curl,Peach,4312
+data/raw/images/train/peach_rust_Bing_0010.jpg,data/raw/annotations/train/peach_rust_Bing_0010.png,68,peach rust,Peach,4313
+data/raw/images/train/peach_rust_Bing_0015.jpg,data/raw/annotations/train/peach_rust_Bing_0015.png,68,peach rust,Peach,4314
+data/raw/images/train/peach_rust_Bing_0017.jpg,data/raw/annotations/train/peach_rust_Bing_0017.png,68,peach rust,Peach,4315
+data/raw/images/train/peach_rust_Bing_0019.jpg,data/raw/annotations/train/peach_rust_Bing_0019.png,68,peach rust,Peach,4316
+data/raw/images/train/peach_rust_Bing_0020.jpg,data/raw/annotations/train/peach_rust_Bing_0020.png,68,peach rust,Peach,4317
+data/raw/images/train/peach_scab_Bing_0000.jpg,data/raw/annotations/train/peach_scab_Bing_0000.png,69,peach scab,Peach,4318
+data/raw/images/train/peach_scab_Bing_0003.jpg,data/raw/annotations/train/peach_scab_Bing_0003.png,69,peach scab,Peach,4319
+data/raw/images/train/peach_scab_Bing_0004.jpg,data/raw/annotations/train/peach_scab_Bing_0004.png,69,peach scab,Peach,4320
+data/raw/images/train/peach_scab_Bing_0006.jpg,data/raw/annotations/train/peach_scab_Bing_0006.png,69,peach scab,Peach,4321
+data/raw/images/train/peach_scab_Bing_0008.jpg,data/raw/annotations/train/peach_scab_Bing_0008.png,69,peach scab,Peach,4322
+data/raw/images/train/peach_scab_Bing_0012.jpg,data/raw/annotations/train/peach_scab_Bing_0012.png,69,peach scab,Peach,4323
+data/raw/images/train/peach_scab_Bing_0013.jpg,data/raw/annotations/train/peach_scab_Bing_0013.png,69,peach scab,Peach,4324
+data/raw/images/train/peach_scab_Bing_0021.jpg,data/raw/annotations/train/peach_scab_Bing_0021.png,69,peach scab,Peach,4325
+data/raw/images/train/peach_scab_Bing_0022.jpg,data/raw/annotations/train/peach_scab_Bing_0022.png,69,peach scab,Peach,4326
+data/raw/images/train/peach_scab_Bing_0024.jpg,data/raw/annotations/train/peach_scab_Bing_0024.png,69,peach scab,Peach,4327
+data/raw/images/train/peach_scab_Bing_0025.jpg,data/raw/annotations/train/peach_scab_Bing_0025.png,69,peach scab,Peach,4328
+data/raw/images/train/peach_scab_Bing_0026.jpg,data/raw/annotations/train/peach_scab_Bing_0026.png,69,peach scab,Peach,4329
+data/raw/images/train/peach_scab_Bing_0028.jpg,data/raw/annotations/train/peach_scab_Bing_0028.png,69,peach scab,Peach,4330
+data/raw/images/train/peach_scab_Bing_0029.jpg,data/raw/annotations/train/peach_scab_Bing_0029.png,69,peach scab,Peach,4331
+data/raw/images/train/peach_scab_Bing_0036.jpg,data/raw/annotations/train/peach_scab_Bing_0036.png,69,peach scab,Peach,4332
+data/raw/images/train/peach_scab_Bing_0043.jpg,data/raw/annotations/train/peach_scab_Bing_0043.png,69,peach scab,Peach,4333
+data/raw/images/train/peach_scab_Bing_0051.jpg,data/raw/annotations/train/peach_scab_Bing_0051.png,69,peach scab,Peach,4334
+data/raw/images/train/peach_scab_Bing_0052.jpg,data/raw/annotations/train/peach_scab_Bing_0052.png,69,peach scab,Peach,4335
+data/raw/images/train/peach_scab_Bing_0062.jpg,data/raw/annotations/train/peach_scab_Bing_0062.png,69,peach scab,Peach,4336
+data/raw/images/train/peach_scab_Bing_0071.jpg,data/raw/annotations/train/peach_scab_Bing_0071.png,69,peach scab,Peach,4337
+data/raw/images/train/peach_scab_Bing_0072.jpg,data/raw/annotations/train/peach_scab_Bing_0072.png,69,peach scab,Peach,4338
+data/raw/images/train/peach_scab_Bing_0075.jpg,data/raw/annotations/train/peach_scab_Bing_0075.png,69,peach scab,Peach,4339
+data/raw/images/train/peach_scab_Bing_0076.jpg,data/raw/annotations/train/peach_scab_Bing_0076.png,69,peach scab,Peach,4340
+data/raw/images/train/peach_scab_Bing_0079.jpg,data/raw/annotations/train/peach_scab_Bing_0079.png,69,peach scab,Peach,4341
+data/raw/images/train/peach_scab_Bing_0081.jpg,data/raw/annotations/train/peach_scab_Bing_0081.png,69,peach scab,Peach,4342
+data/raw/images/train/peach_scab_Bing_0084.jpg,data/raw/annotations/train/peach_scab_Bing_0084.png,69,peach scab,Peach,4343
+data/raw/images/train/peach_scab_Bing_0093.jpg,data/raw/annotations/train/peach_scab_Bing_0093.png,69,peach scab,Peach,4344
+data/raw/images/train/peach_scab_Bing_0094.jpg,data/raw/annotations/train/peach_scab_Bing_0094.png,69,peach scab,Peach,4345
+data/raw/images/train/peach_scab_Bing_0105.jpg,data/raw/annotations/train/peach_scab_Bing_0105.png,69,peach scab,Peach,4346
+data/raw/images/train/peach_scab_Bing_0106.jpg,data/raw/annotations/train/peach_scab_Bing_0106.png,69,peach scab,Peach,4347
+data/raw/images/train/peach_scab_Bing_0108.jpg,data/raw/annotations/train/peach_scab_Bing_0108.png,69,peach scab,Peach,4348
+data/raw/images/train/peach_scab_Bing_0111.jpg,data/raw/annotations/train/peach_scab_Bing_0111.png,69,peach scab,Peach,4349
+data/raw/images/train/peach_scab_Bing_0112.jpg,data/raw/annotations/train/peach_scab_Bing_0112.png,69,peach scab,Peach,4350
+data/raw/images/train/peach_scab_Bing_0115.jpg,data/raw/annotations/train/peach_scab_Bing_0115.png,69,peach scab,Peach,4351
+data/raw/images/train/peach_scab_Bing_0118.jpg,data/raw/annotations/train/peach_scab_Bing_0118.png,69,peach scab,Peach,4352
+data/raw/images/train/peach_scab_Bing_0119.jpg,data/raw/annotations/train/peach_scab_Bing_0119.png,69,peach scab,Peach,4353
+data/raw/images/train/peach_scab_Bing_0123.jpg,data/raw/annotations/train/peach_scab_Bing_0123.png,69,peach scab,Peach,4354
+data/raw/images/train/peach_scab_Bing_0124.jpg,data/raw/annotations/train/peach_scab_Bing_0124.png,69,peach scab,Peach,4355
+data/raw/images/train/peach_scab_Bing_0126.jpg,data/raw/annotations/train/peach_scab_Bing_0126.png,69,peach scab,Peach,4356
+data/raw/images/train/peach_scab_Bing_0127.jpg,data/raw/annotations/train/peach_scab_Bing_0127.png,69,peach scab,Peach,4357
+data/raw/images/train/peach_scab_Bing_0129.jpg,data/raw/annotations/train/peach_scab_Bing_0129.png,69,peach scab,Peach,4358
+data/raw/images/train/peach_scab_Bing_0142.jpg,data/raw/annotations/train/peach_scab_Bing_0142.png,69,peach scab,Peach,4359
+data/raw/images/train/peach_scab_Bing_0143.jpg,data/raw/annotations/train/peach_scab_Bing_0143.png,69,peach scab,Peach,4360
+data/raw/images/train/peach_scab_Bing_0145.jpg,data/raw/annotations/train/peach_scab_Bing_0145.png,69,peach scab,Peach,4361
+data/raw/images/train/peach_scab_Bing_0177.jpg,data/raw/annotations/train/peach_scab_Bing_0177.png,69,peach scab,Peach,4362
+data/raw/images/train/peach_scab_Bing_0246.jpg,data/raw/annotations/train/peach_scab_Bing_0246.png,69,peach scab,Peach,4363
+data/raw/images/train/peach_scab_Bing_0253.jpg,data/raw/annotations/train/peach_scab_Bing_0253.png,69,peach scab,Peach,4364
+data/raw/images/train/peach_scab_Google_0004.jpg,data/raw/annotations/train/peach_scab_Google_0004.png,69,peach scab,Peach,4365
+data/raw/images/train/peach_scab_Google_0087.jpg,data/raw/annotations/train/peach_scab_Google_0087.png,69,peach scab,Peach,4366
+data/raw/images/train/peach_scab_Google_0095.jpg,data/raw/annotations/train/peach_scab_Google_0095.png,69,peach scab,Peach,4367
+data/raw/images/train/peach_scab_Google_0134.jpg,data/raw/annotations/train/peach_scab_Google_0134.png,69,peach scab,Peach,4368
+data/raw/images/train/peach_scab_Google_0148.jpg,data/raw/annotations/train/peach_scab_Google_0148.png,69,peach scab,Peach,4369
+data/raw/images/train/peach_scab_Google_0239.jpg,data/raw/annotations/train/peach_scab_Google_0239.png,69,peach scab,Peach,4370

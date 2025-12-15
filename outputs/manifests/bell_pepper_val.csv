@@ -1,0 +1,28 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/val/bell_pepper_bacterial_spot_Bing_0013.jpg,data/raw/annotations/val/bell_pepper_bacterial_spot_Bing_0013.png,14,bell pepper bacterial spot,Bell pepper,156
+data/raw/images/val/bell_pepper_bacterial_spot_Bing_0027.jpg,data/raw/annotations/val/bell_pepper_bacterial_spot_Bing_0027.png,14,bell pepper bacterial spot,Bell pepper,157
+data/raw/images/val/bell_pepper_bacterial_spot_Bing_0031.jpg,data/raw/annotations/val/bell_pepper_bacterial_spot_Bing_0031.png,14,bell pepper bacterial spot,Bell pepper,158
+data/raw/images/val/bell_pepper_bacterial_spot_Bing_0063.jpg,data/raw/annotations/val/bell_pepper_bacterial_spot_Bing_0063.png,14,bell pepper bacterial spot,Bell pepper,159
+data/raw/images/val/bell_pepper_bacterial_spot_Bing_0110.jpg,data/raw/annotations/val/bell_pepper_bacterial_spot_Bing_0110.png,14,bell pepper bacterial spot,Bell pepper,160
+data/raw/images/val/bell_pepper_bacterial_spot_Bing_0227.jpg,data/raw/annotations/val/bell_pepper_bacterial_spot_Bing_0227.png,14,bell pepper bacterial spot,Bell pepper,161
+data/raw/images/val/bell_pepper_bacterial_spot_Google_0033.jpg,data/raw/annotations/val/bell_pepper_bacterial_spot_Google_0033.png,14,bell pepper bacterial spot,Bell pepper,162
+data/raw/images/val/bell_pepper_bacterial_spot_Google_0061.jpg,data/raw/annotations/val/bell_pepper_bacterial_spot_Google_0061.png,14,bell pepper bacterial spot,Bell pepper,163
+data/raw/images/val/bell_pepper_blossom_end_rot_Bing_0005.jpg,data/raw/annotations/val/bell_pepper_blossom_end_rot_Bing_0005.png,15,bell pepper blossom end rot,Bell pepper,164
+data/raw/images/val/bell_pepper_blossom_end_rot_Bing_0021.jpg,data/raw/annotations/val/bell_pepper_blossom_end_rot_Bing_0021.png,15,bell pepper blossom end rot,Bell pepper,165
+data/raw/images/val/bell_pepper_blossom_end_rot_Bing_0089.jpg,data/raw/annotations/val/bell_pepper_blossom_end_rot_Bing_0089.png,15,bell pepper blossom end rot,Bell pepper,166
+data/raw/images/val/bell_pepper_blossom_end_rot_Bing_0095.jpg,data/raw/annotations/val/bell_pepper_blossom_end_rot_Bing_0095.png,15,bell pepper blossom end rot,Bell pepper,167
+data/raw/images/val/bell_pepper_blossom_end_rot_Bing_0097.jpg,data/raw/annotations/val/bell_pepper_blossom_end_rot_Bing_0097.png,15,bell pepper blossom end rot,Bell pepper,168
+data/raw/images/val/bell_pepper_blossom_end_rot_Bing_0127.jpg,data/raw/annotations/val/bell_pepper_blossom_end_rot_Bing_0127.png,15,bell pepper blossom end rot,Bell pepper,169
+data/raw/images/val/bell_pepper_blossom_end_rot_Bing_0143.jpg,data/raw/annotations/val/bell_pepper_blossom_end_rot_Bing_0143.png,15,bell pepper blossom end rot,Bell pepper,170
+data/raw/images/val/bell_pepper_blossom_end_rot_Bing_0153.jpg,data/raw/annotations/val/bell_pepper_blossom_end_rot_Bing_0153.png,15,bell pepper blossom end rot,Bell pepper,171
+data/raw/images/val/bell_pepper_blossom_end_rot_Bing_0162.jpg,data/raw/annotations/val/bell_pepper_blossom_end_rot_Bing_0162.png,15,bell pepper blossom end rot,Bell pepper,172
+data/raw/images/val/bell_pepper_blossom_end_rot_Google_0071.jpg,data/raw/annotations/val/bell_pepper_blossom_end_rot_Google_0071.png,15,bell pepper blossom end rot,Bell pepper,173
+data/raw/images/val/bell_pepper_blossom_end_rot_Google_0165.jpg,data/raw/annotations/val/bell_pepper_blossom_end_rot_Google_0165.png,15,bell pepper blossom end rot,Bell pepper,174
+data/raw/images/val/bell_pepper_blossom_end_rot_Google_0294.jpg,data/raw/annotations/val/bell_pepper_blossom_end_rot_Google_0294.png,15,bell pepper blossom end rot,Bell pepper,175
+data/raw/images/val/bell_pepper_frogeye_leaf_spot_Bing_0005.jpg,data/raw/annotations/val/bell_pepper_frogeye_leaf_spot_Bing_0005.png,16,bell pepper frogeye leaf spot,Bell pepper,176
+data/raw/images/val/bell_pepper_frogeye_leaf_spot_Bing_0007.jpg,data/raw/annotations/val/bell_pepper_frogeye_leaf_spot_Bing_0007.png,16,bell pepper frogeye leaf spot,Bell pepper,177
+data/raw/images/val/bell_pepper_frogeye_leaf_spot_Bing_0108.jpg,data/raw/annotations/val/bell_pepper_frogeye_leaf_spot_Bing_0108.png,16,bell pepper frogeye leaf spot,Bell pepper,178
+data/raw/images/val/bell_pepper_frogeye_leaf_spot_Bing_0215.jpg,data/raw/annotations/val/bell_pepper_frogeye_leaf_spot_Bing_0215.png,16,bell pepper frogeye leaf spot,Bell pepper,179
+data/raw/images/val/bell_pepper_powdery_mildew_Bing_0003.jpg,data/raw/annotations/val/bell_pepper_powdery_mildew_Bing_0003.png,17,bell pepper powdery mildew,Bell pepper,180
+data/raw/images/val/bell_pepper_powdery_mildew_Bing_0031.jpg,data/raw/annotations/val/bell_pepper_powdery_mildew_Bing_0031.png,17,bell pepper powdery mildew,Bell pepper,181
+data/raw/images/val/bell_pepper_powdery_mildew_Bing_0062.jpg,data/raw/annotations/val/bell_pepper_powdery_mildew_Bing_0062.png,17,bell pepper powdery mildew,Bell pepper,182

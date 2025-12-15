@@ -1,0 +1,47 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/test/bean_halo_blight_11.jpg,data/raw/annotations/test/bean_halo_blight_11.png,11,bean halo blight,Bean,243
+data/raw/images/test/bean_halo_blight_2.jpg,data/raw/annotations/test/bean_halo_blight_2.png,11,bean halo blight,Bean,244
+data/raw/images/test/bean_halo_blight_7.jpg,data/raw/annotations/test/bean_halo_blight_7.png,11,bean halo blight,Bean,245
+data/raw/images/test/bean_halo_blight_google_0075.jpg,data/raw/annotations/test/bean_halo_blight_google_0075.png,11,bean halo blight,Bean,246
+data/raw/images/test/bean_halo_blight_google_0093.jpg,data/raw/annotations/test/bean_halo_blight_google_0093.png,11,bean halo blight,Bean,247
+data/raw/images/test/bean_halo_blight_google_0113.jpg,data/raw/annotations/test/bean_halo_blight_google_0113.png,11,bean halo blight,Bean,248
+data/raw/images/test/bean_halo_blight_google_0118.jpg,data/raw/annotations/test/bean_halo_blight_google_0118.png,11,bean halo blight,Bean,249
+data/raw/images/test/bean_halo_blight_google_0120.jpg,data/raw/annotations/test/bean_halo_blight_google_0120.png,11,bean halo blight,Bean,250
+data/raw/images/test/bean_halo_blight_google_0136.jpg,data/raw/annotations/test/bean_halo_blight_google_0136.png,11,bean halo blight,Bean,251
+data/raw/images/test/bean_halo_blight_google_0189.jpg,data/raw/annotations/test/bean_halo_blight_google_0189.png,11,bean halo blight,Bean,252
+data/raw/images/test/bean_halo_blight_google_0212.jpg,data/raw/annotations/test/bean_halo_blight_google_0212.png,11,bean halo blight,Bean,253
+data/raw/images/test/bean_mosaic_virus_188.jpg,data/raw/annotations/test/bean_mosaic_virus_188.png,12,bean mosaic virus,Bean,254
+data/raw/images/test/bean_mosaic_virus_24.jpg,data/raw/annotations/test/bean_mosaic_virus_24.png,12,bean mosaic virus,Bean,255
+data/raw/images/test/bean_mosaic_virus_30.jpg,data/raw/annotations/test/bean_mosaic_virus_30.png,12,bean mosaic virus,Bean,256
+data/raw/images/test/bean_mosaic_virus_32.jpg,data/raw/annotations/test/bean_mosaic_virus_32.png,12,bean mosaic virus,Bean,257
+data/raw/images/test/bean_mosaic_virus_5.jpg,data/raw/annotations/test/bean_mosaic_virus_5.png,12,bean mosaic virus,Bean,258
+data/raw/images/test/bean_mosaic_virus_google_0016.jpg,data/raw/annotations/test/bean_mosaic_virus_google_0016.png,12,bean mosaic virus,Bean,259
+data/raw/images/test/bean_mosaic_virus_google_0023.jpg,data/raw/annotations/test/bean_mosaic_virus_google_0023.png,12,bean mosaic virus,Bean,260
+data/raw/images/test/bean_mosaic_virus_google_0025.jpg,data/raw/annotations/test/bean_mosaic_virus_google_0025.png,12,bean mosaic virus,Bean,261
+data/raw/images/test/bean_mosaic_virus_google_0069.jpg,data/raw/annotations/test/bean_mosaic_virus_google_0069.png,12,bean mosaic virus,Bean,262
+data/raw/images/test/bean_mosaic_virus_google_0098.jpg,data/raw/annotations/test/bean_mosaic_virus_google_0098.png,12,bean mosaic virus,Bean,263
+data/raw/images/test/bean_mosaic_virus_google_0113.jpg,data/raw/annotations/test/bean_mosaic_virus_google_0113.png,12,bean mosaic virus,Bean,264
+data/raw/images/test/bean_mosaic_virus_google_0139.jpg,data/raw/annotations/test/bean_mosaic_virus_google_0139.png,12,bean mosaic virus,Bean,265
+data/raw/images/test/bean_rust_16.jpg,data/raw/annotations/test/bean_rust_16.png,13,bean rust,Bean,266
+data/raw/images/test/bean_rust_178.jpg,data/raw/annotations/test/bean_rust_178.png,13,bean rust,Bean,267
+data/raw/images/test/bean_rust_189.jpg,data/raw/annotations/test/bean_rust_189.png,13,bean rust,Bean,268
+data/raw/images/test/bean_rust_19.jpg,data/raw/annotations/test/bean_rust_19.png,13,bean rust,Bean,269
+data/raw/images/test/bean_rust_3.jpg,data/raw/annotations/test/bean_rust_3.png,13,bean rust,Bean,270
+data/raw/images/test/bean_rust_40.jpg,data/raw/annotations/test/bean_rust_40.png,13,bean rust,Bean,271
+data/raw/images/test/bean_rust_42.jpg,data/raw/annotations/test/bean_rust_42.png,13,bean rust,Bean,272
+data/raw/images/test/bean_rust_8.jpg,data/raw/annotations/test/bean_rust_8.png,13,bean rust,Bean,273
+data/raw/images/test/bean_rust_google_0009.jpg,data/raw/annotations/test/bean_rust_google_0009.png,13,bean rust,Bean,274
+data/raw/images/test/bean_rust_google_0018.jpg,data/raw/annotations/test/bean_rust_google_0018.png,13,bean rust,Bean,275
+data/raw/images/test/bean_rust_google_0026.jpg,data/raw/annotations/test/bean_rust_google_0026.png,13,bean rust,Bean,276
+data/raw/images/test/bean_rust_google_0031.jpg,data/raw/annotations/test/bean_rust_google_0031.png,13,bean rust,Bean,277
+data/raw/images/test/bean_rust_google_0042.jpg,data/raw/annotations/test/bean_rust_google_0042.png,13,bean rust,Bean,278
+data/raw/images/test/bean_rust_google_0045.jpg,data/raw/annotations/test/bean_rust_google_0045.png,13,bean rust,Bean,279
+data/raw/images/test/bean_rust_google_0051.jpg,data/raw/annotations/test/bean_rust_google_0051.png,13,bean rust,Bean,280
+data/raw/images/test/bean_rust_google_0052.jpg,data/raw/annotations/test/bean_rust_google_0052.png,13,bean rust,Bean,281
+data/raw/images/test/bean_rust_google_0063.jpg,data/raw/annotations/test/bean_rust_google_0063.png,13,bean rust,Bean,282
+data/raw/images/test/bean_rust_google_0068.jpg,data/raw/annotations/test/bean_rust_google_0068.png,13,bean rust,Bean,283
+data/raw/images/test/bean_rust_google_0072.jpg,data/raw/annotations/test/bean_rust_google_0072.png,13,bean rust,Bean,284
+data/raw/images/test/bean_rust_google_0096.jpg,data/raw/annotations/test/bean_rust_google_0096.png,13,bean rust,Bean,285
+data/raw/images/test/bean_rust_google_0102.jpg,data/raw/annotations/test/bean_rust_google_0102.png,13,bean rust,Bean,286
+data/raw/images/test/bean_rust_google_0103.jpg,data/raw/annotations/test/bean_rust_google_0103.png,13,bean rust,Bean,287
+data/raw/images/test/bean_rust_google_0130.jpg,data/raw/annotations/test/bean_rust_google_0130.png,13,bean rust,Bean,288

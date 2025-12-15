@@ -1,0 +1,26 @@
+{
+  "num_classes": 9,
+  "id2class": {
+    "104": 1,
+    "105": 2,
+    "106": 3,
+    "107": 4,
+    "108": 5,
+    "109": 6,
+    "110": 7,
+    "111": 8
+  },
+  "class_names": {
+    "0": "Background",
+    "1": "wheat bacterial leaf streak (black chaff)",
+    "2": "wheat head scab",
+    "3": "wheat leaf rust",
+    "4": "wheat loose smut",
+    "5": "wheat powdery mildew",
+    "6": "wheat septoria blotch",
+    "7": "wheat stem rust",
+    "8": "wheat stripe rust"
+  },
+  "image_size": 320,
+  "num_samples": 1242
+}

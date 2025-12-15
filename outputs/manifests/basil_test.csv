@@ -1,0 +1,14 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/test/basil_downy_mildew_google_0003.jpg,data/raw/annotations/test/basil_downy_mildew_google_0003.png,10,basil downy mildew,Basil,230
+data/raw/images/test/basil_downy_mildew_google_0031.jpg,data/raw/annotations/test/basil_downy_mildew_google_0031.png,10,basil downy mildew,Basil,231
+data/raw/images/test/basil_downy_mildew_google_0046.jpg,data/raw/annotations/test/basil_downy_mildew_google_0046.png,10,basil downy mildew,Basil,232
+data/raw/images/test/basil_downy_mildew_google_0049.jpg,data/raw/annotations/test/basil_downy_mildew_google_0049.png,10,basil downy mildew,Basil,233
+data/raw/images/test/basil_downy_mildew_google_0050.jpg,data/raw/annotations/test/basil_downy_mildew_google_0050.png,10,basil downy mildew,Basil,234
+data/raw/images/test/basil_downy_mildew_google_0067.jpg,data/raw/annotations/test/basil_downy_mildew_google_0067.png,10,basil downy mildew,Basil,235
+data/raw/images/test/basil_downy_mildew_google_0068.jpg,data/raw/annotations/test/basil_downy_mildew_google_0068.png,10,basil downy mildew,Basil,236
+data/raw/images/test/basil_downy_mildew_google_0073.jpg,data/raw/annotations/test/basil_downy_mildew_google_0073.png,10,basil downy mildew,Basil,237
+data/raw/images/test/basil_downy_mildew_google_0079.jpg,data/raw/annotations/test/basil_downy_mildew_google_0079.png,10,basil downy mildew,Basil,238
+data/raw/images/test/basil_downy_mildew_google_0083.jpg,data/raw/annotations/test/basil_downy_mildew_google_0083.png,10,basil downy mildew,Basil,239
+data/raw/images/test/basil_downy_mildew_google_0084.jpg,data/raw/annotations/test/basil_downy_mildew_google_0084.png,10,basil downy mildew,Basil,240
+data/raw/images/test/basil_downy_mildew_google_0091.jpg,data/raw/annotations/test/basil_downy_mildew_google_0091.png,10,basil downy mildew,Basil,241
+data/raw/images/test/basil_downy_mildew_google_0167.jpg,data/raw/annotations/test/basil_downy_mildew_google_0167.png,10,basil downy mildew,Basil,242

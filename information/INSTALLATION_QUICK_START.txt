@@ -1,0 +1,188 @@
+╔════════════════════════════════════════════════════════════════════════════════╗
+║                                                                                ║
+║                 PLANTSEGMENTATION - INSTALLATION QUICK START                   ║
+║                                                                                ║
+╚════════════════════════════════════════════════════════════════════════════════╝
+
+
+ONE-LINE INSTALLATION
+════════════════════════════════════════════════════════════════════════════════════
+
+cd ~/PlantSegmentation && bash install.sh
+
+✓ Done in 15-20 minutes
+✓ Installs everything automatically
+✓ Includes verification
+
+
+INSTALLATION OPTIONS
+════════════════════════════════════════════════════════════════════════════════════
+
+Option 1: Automated Script (RECOMMENDED)
+─────────────────────────────────────────
+$ cd ~/PlantSegmentation
+$ bash install.sh
+
+Time: 15-20 min | Ease: ⭐⭐⭐⭐⭐ | Best for: Beginners
+
+
+Option 2: Manual Steps (MOST CONTROL)
+─────────────────────────────────────────
+$ cd ~/PlantSegmentation
+$ python -m pip install --upgrade pip
+$ pip install torch torchvision torchaudio \
+    --index-url https://download.pytorch.org/whl/cu118
+$ pip install -r requirements.txt
+$ python verify_setup.py
+
+Time: 20-25 min | Ease: ⭐⭐⭐ | Best for: Advanced users
+
+
+Option 3: Python Script
+─────────────────────────────────────────
+$ cd ~/PlantSegmentation
+$ python setup_pip.py
+
+Time: 20-25 min | Ease: ⭐⭐⭐⭐ | Best for: Debugging
+
+
+WHAT GETS INSTALLED
+════════════════════════════════════════════════════════════════════════════════════
+
+Core Frameworks:
+  • PyTorch 2.1 (Deep Learning)
+  • TorchVision 0.16 (Computer Vision)
+  • PyTorch-CUDA 11.8 (GPU Support)
+
+ML/DL Libraries:
+  • segmentation-models-pytorch (Pre-built architectures)
+  • albumentations (Data augmentation)
+  • pytorch-lightning (Training framework)
+
+Scientific Computing:
+  • NumPy, SciPy
+  • scikit-learn, scikit-image
+  • Pandas, Matplotlib, Seaborn
+
+Development Tools:
+  • Jupyter, JupyterLab
+  • pytest, Black, Flake8
+
+Total: 40+ packages
+
+
+VERIFICATION
+════════════════════════════════════════════════════════════════════════════════════
+
+After installation completes:
+
+$ python verify_setup.py
+
+Expected output:
+  ✓ Python Version: 3.10.x
+  ✓ Project Directories: ✓
+  ✓ Dependencies: ✓  
+  ✓ CUDA/GPU: ✓
+  ✓ Setup verification PASSED!
+
+If all show ✓, you're ready!
+
+
+NEXT STEPS
+════════════════════════════════════════════════════════════════════════════════════
+
+1. Verify installation
+   $ python verify_setup.py
+
+2. Copy your dataset
+   $ cp -r ~/Downloads/plantsegv3/* ./data/raw/
+
+3. Check dataset was copied
+   $ ls -la ./data/raw/
+   
+   Should show:
+     - annotation_train.json
+     - annotation_val.json
+     - annotation_test.json
+     - Metadatav2.csv
+     - images/ folder
+     - annotations/ folder
+
+4. Start development
+   $ python prepare_data.py  # (to be created next)
+
+
+TROUBLESHOOTING
+════════════════════════════════════════════════════════════════════════════════════
+
+Problem: "bash: install.sh: Permission denied"
+Solution: chmod +x install.sh
+
+Problem: Installation stops/hangs
+Solution: Try manual method (Option 2)
+
+Problem: "ModuleNotFoundError: No module named 'torch'"
+Solution: pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+
+Problem: CUDA not working
+Solution: python -c "import torch; print(torch.cuda.is_available())"
+
+Problem: Out of disk space
+Solution: PyTorch CUDA wheels need ~3-4GB. Check: df -h ~
+
+
+DOCUMENTATION
+════════════════════════════════════════════════════════════════════════════════════
+
+Quick Overview:      cat 00_START_HERE.txt
+Detailed Setup:      cat SETUP.md
+Master Guide:        cat MASTER_SETUP.md
+Troubleshooting:     cat ENVIRONMENT_SETUP_GUIDE.md
+Project Overview:    cat README.md
+Configuration:       cat configs/default.yaml
+
+
+ESTIMATED TIME
+════════════════════════════════════════════════════════════════════════════════════
+
+Installation:       15-25 min
+Dataset Copy:       5 min
+Verification:       2 min
+────────────────────────────
+Total Setup Time:   20-30 min
+
+
+WHAT'S INSTALLED
+════════════════════════════════════════════════════════════════════════════════════
+
+✓ PyTorch 2.1 with CUDA 11.8 support
+✓ All scientific computing packages
+✓ Deep learning models library
+✓ Data augmentation tools
+✓ Development environments (Jupyter)
+✓ Code quality tools (Black, Flake8)
+✓ Project structure (16 directories)
+✓ Configuration files (YAML, Python)
+✓ Utility modules (logging, config, paths)
+✓ Setup verification script
+
+
+SYSTEM REQUIREMENTS
+════════════════════════════════════════════════════════════════════════════════════
+
+✓ Python 3.10+ (already on system)
+✓ pip (upgraded during install)
+✓ 50+ GB disk space
+✓ NVIDIA GPU recommended (optional)
+✓ Linux/Mac/Windows 10+
+
+
+═════════════════════════════════════════════════════════════════════════════════════
+
+                          🚀 READY TO START? 🚀
+
+                    cd ~/PlantSegmentation && bash install.sh
+
+                                    Good luck! ✨
+
+═════════════════════════════════════════════════════════════════════════════════════

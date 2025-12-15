@@ -1,0 +1,11 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/val/cauliflower_alternaria_leaf_spot_162.jpg,data/raw/annotations/val/cauliflower_alternaria_leaf_spot_162.png,32,cauliflower alternaria leaf spot,Cauliflower,266
+data/raw/images/val/cauliflower_alternaria_leaf_spot_170.jpg,data/raw/annotations/val/cauliflower_alternaria_leaf_spot_170.png,32,cauliflower alternaria leaf spot,Cauliflower,267
+data/raw/images/val/cauliflower_alternaria_leaf_spot_4.jpg,data/raw/annotations/val/cauliflower_alternaria_leaf_spot_4.png,32,cauliflower alternaria leaf spot,Cauliflower,268
+data/raw/images/val/cauliflower_alternaria_leaf_spot_google_0034.jpg,data/raw/annotations/val/cauliflower_alternaria_leaf_spot_google_0034.png,32,cauliflower alternaria leaf spot,Cauliflower,269
+data/raw/images/val/cauliflower_alternaria_leaf_spot_google_0095.jpg,data/raw/annotations/val/cauliflower_alternaria_leaf_spot_google_0095.png,32,cauliflower alternaria leaf spot,Cauliflower,270
+data/raw/images/val/cauliflower_alternaria_leaf_spot_google_0261.jpg,data/raw/annotations/val/cauliflower_alternaria_leaf_spot_google_0261.png,32,cauliflower alternaria leaf spot,Cauliflower,271
+data/raw/images/val/cauliflower_bacterial_soft_rot_Bing_0029.jpg,data/raw/annotations/val/cauliflower_bacterial_soft_rot_Bing_0029.png,33,cauliflower bacterial soft rot,Cauliflower,272
+data/raw/images/val/cauliflower_bacterial_soft_rot_Bing_0041.jpg,data/raw/annotations/val/cauliflower_bacterial_soft_rot_Bing_0041.png,33,cauliflower bacterial soft rot,Cauliflower,273
+data/raw/images/val/cauliflower_bacterial_soft_rot_Bing_0091.jpg,data/raw/annotations/val/cauliflower_bacterial_soft_rot_Bing_0091.png,33,cauliflower bacterial soft rot,Cauliflower,274
+data/raw/images/val/cauliflower_bacterial_soft_rot_Bing_0109.jpg,data/raw/annotations/val/cauliflower_bacterial_soft_rot_Bing_0109.png,33,cauliflower bacterial soft rot,Cauliflower,275

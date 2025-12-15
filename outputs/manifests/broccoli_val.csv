@@ -1,0 +1,13 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/val/broccoli_alternaria_leaf_spot_Bing_0037.jpg,data/raw/annotations/val/broccoli_alternaria_leaf_spot_Bing_0037.png,23,broccoli alternaria leaf spot,Broccoli,207
+data/raw/images/val/broccoli_alternaria_leaf_spot_Bing_0087.jpg,data/raw/annotations/val/broccoli_alternaria_leaf_spot_Bing_0087.png,23,broccoli alternaria leaf spot,Broccoli,208
+data/raw/images/val/broccoli_alternaria_leaf_spot_Bing_0188.jpg,data/raw/annotations/val/broccoli_alternaria_leaf_spot_Bing_0188.png,23,broccoli alternaria leaf spot,Broccoli,209
+data/raw/images/val/broccoli_alternaria_leaf_spot_Bing_0189.jpg,data/raw/annotations/val/broccoli_alternaria_leaf_spot_Bing_0189.png,23,broccoli alternaria leaf spot,Broccoli,210
+data/raw/images/val/broccoli_alternaria_leaf_spot_Google_0042.jpg,data/raw/annotations/val/broccoli_alternaria_leaf_spot_Google_0042.png,23,broccoli alternaria leaf spot,Broccoli,211
+data/raw/images/val/broccoli_alternaria_leaf_spot_Google_0240.jpg,data/raw/annotations/val/broccoli_alternaria_leaf_spot_Google_0240.png,23,broccoli alternaria leaf spot,Broccoli,212
+data/raw/images/val/broccoli_alternaria_leaf_spot_Google_0278.jpg,data/raw/annotations/val/broccoli_alternaria_leaf_spot_Google_0278.png,23,broccoli alternaria leaf spot,Broccoli,213
+data/raw/images/val/broccoli_downy_mildew_29.jpg,data/raw/annotations/val/broccoli_downy_mildew_29.png,24,broccoli downy mildew,Broccoli,214
+data/raw/images/val/broccoli_downy_mildew_google_0034.jpg,data/raw/annotations/val/broccoli_downy_mildew_google_0034.png,24,broccoli downy mildew,Broccoli,215
+data/raw/images/val/broccoli_downy_mildew_google_0052.jpg,data/raw/annotations/val/broccoli_downy_mildew_google_0052.png,24,broccoli downy mildew,Broccoli,216
+data/raw/images/val/broccoli_ring_spot_Bing_0003.jpg,data/raw/annotations/val/broccoli_ring_spot_Bing_0003.png,25,broccoli ring spot,Broccoli,217
+data/raw/images/val/broccoli_ring_spot_Bing_0008.jpg,data/raw/annotations/val/broccoli_ring_spot_Bing_0008.png,25,broccoli ring spot,Broccoli,218

@@ -1,0 +1,57 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/test/cabbage_alternaria_leaf_spot_16.jpg,data/raw/annotations/test/cabbage_alternaria_leaf_spot_16.png,26,cabbage alternaria leaf spot,Cabbage,402
+data/raw/images/test/cabbage_alternaria_leaf_spot_29.jpg,data/raw/annotations/test/cabbage_alternaria_leaf_spot_29.png,26,cabbage alternaria leaf spot,Cabbage,403
+data/raw/images/test/cabbage_alternaria_leaf_spot_3.jpg,data/raw/annotations/test/cabbage_alternaria_leaf_spot_3.png,26,cabbage alternaria leaf spot,Cabbage,404
+data/raw/images/test/cabbage_alternaria_leaf_spot_48.jpg,data/raw/annotations/test/cabbage_alternaria_leaf_spot_48.png,26,cabbage alternaria leaf spot,Cabbage,405
+data/raw/images/test/cabbage_alternaria_leaf_spot_6.jpg,data/raw/annotations/test/cabbage_alternaria_leaf_spot_6.png,26,cabbage alternaria leaf spot,Cabbage,406
+data/raw/images/test/cabbage_alternaria_leaf_spot_google_0020.jpg,data/raw/annotations/test/cabbage_alternaria_leaf_spot_google_0020.png,26,cabbage alternaria leaf spot,Cabbage,407
+data/raw/images/test/cabbage_alternaria_leaf_spot_google_0021.jpg,data/raw/annotations/test/cabbage_alternaria_leaf_spot_google_0021.png,26,cabbage alternaria leaf spot,Cabbage,408
+data/raw/images/test/cabbage_alternaria_leaf_spot_google_0026.jpg,data/raw/annotations/test/cabbage_alternaria_leaf_spot_google_0026.png,26,cabbage alternaria leaf spot,Cabbage,409
+data/raw/images/test/cabbage_alternaria_leaf_spot_google_0057.jpg,data/raw/annotations/test/cabbage_alternaria_leaf_spot_google_0057.png,26,cabbage alternaria leaf spot,Cabbage,410
+data/raw/images/test/cabbage_alternaria_leaf_spot_google_0128.jpg,data/raw/annotations/test/cabbage_alternaria_leaf_spot_google_0128.png,26,cabbage alternaria leaf spot,Cabbage,411
+data/raw/images/test/cabbage_alternaria_leaf_spot_google_0148.jpg,data/raw/annotations/test/cabbage_alternaria_leaf_spot_google_0148.png,26,cabbage alternaria leaf spot,Cabbage,412
+data/raw/images/test/cabbage_alternaria_leaf_spot_google_0206.jpg,data/raw/annotations/test/cabbage_alternaria_leaf_spot_google_0206.png,26,cabbage alternaria leaf spot,Cabbage,413
+data/raw/images/test/cabbage_alternaria_leaf_spot_google_0341.jpg,data/raw/annotations/test/cabbage_alternaria_leaf_spot_google_0341.png,26,cabbage alternaria leaf spot,Cabbage,414
+data/raw/images/test/cabbage_black_rot_Bing_0002.jpg,data/raw/annotations/test/cabbage_black_rot_Bing_0002.png,27,cabbage black rot,Cabbage,415
+data/raw/images/test/cabbage_black_rot_Bing_0006.jpg,data/raw/annotations/test/cabbage_black_rot_Bing_0006.png,27,cabbage black rot,Cabbage,416
+data/raw/images/test/cabbage_black_rot_Bing_0007.jpg,data/raw/annotations/test/cabbage_black_rot_Bing_0007.png,27,cabbage black rot,Cabbage,417
+data/raw/images/test/cabbage_black_rot_Bing_0015.jpg,data/raw/annotations/test/cabbage_black_rot_Bing_0015.png,27,cabbage black rot,Cabbage,418
+data/raw/images/test/cabbage_black_rot_Bing_0018.jpg,data/raw/annotations/test/cabbage_black_rot_Bing_0018.png,27,cabbage black rot,Cabbage,419
+data/raw/images/test/cabbage_black_rot_Bing_0019.jpg,data/raw/annotations/test/cabbage_black_rot_Bing_0019.png,27,cabbage black rot,Cabbage,420
+data/raw/images/test/cabbage_black_rot_Bing_0039.jpg,data/raw/annotations/test/cabbage_black_rot_Bing_0039.png,27,cabbage black rot,Cabbage,421
+data/raw/images/test/cabbage_black_rot_Bing_0052.jpg,data/raw/annotations/test/cabbage_black_rot_Bing_0052.png,27,cabbage black rot,Cabbage,422
+data/raw/images/test/cabbage_black_rot_Bing_0058.jpg,data/raw/annotations/test/cabbage_black_rot_Bing_0058.png,27,cabbage black rot,Cabbage,423
+data/raw/images/test/cabbage_black_rot_Bing_0070.jpg,data/raw/annotations/test/cabbage_black_rot_Bing_0070.png,27,cabbage black rot,Cabbage,424
+data/raw/images/test/cabbage_black_rot_Bing_0080.jpg,data/raw/annotations/test/cabbage_black_rot_Bing_0080.png,27,cabbage black rot,Cabbage,425
+data/raw/images/test/cabbage_black_rot_Bing_0097.jpg,data/raw/annotations/test/cabbage_black_rot_Bing_0097.png,27,cabbage black rot,Cabbage,426
+data/raw/images/test/cabbage_black_rot_Bing_0106.jpg,data/raw/annotations/test/cabbage_black_rot_Bing_0106.png,27,cabbage black rot,Cabbage,427
+data/raw/images/test/cabbage_black_rot_Bing_0114.jpg,data/raw/annotations/test/cabbage_black_rot_Bing_0114.png,27,cabbage black rot,Cabbage,428
+data/raw/images/test/cabbage_black_rot_Bing_0145.jpg,data/raw/annotations/test/cabbage_black_rot_Bing_0145.png,27,cabbage black rot,Cabbage,429
+data/raw/images/test/cabbage_black_rot_Bing_0195.jpg,data/raw/annotations/test/cabbage_black_rot_Bing_0195.png,27,cabbage black rot,Cabbage,430
+data/raw/images/test/cabbage_black_rot_Bing_0210.jpg,data/raw/annotations/test/cabbage_black_rot_Bing_0210.png,27,cabbage black rot,Cabbage,431
+data/raw/images/test/cabbage_black_rot_Bing_0217.jpg,data/raw/annotations/test/cabbage_black_rot_Bing_0217.png,27,cabbage black rot,Cabbage,432
+data/raw/images/test/cabbage_black_rot_Bing_0218 - Copy.jpg,data/raw/annotations/test/cabbage_black_rot_Bing_0218 - Copy.png,27,cabbage black rot,Cabbage,433
+data/raw/images/test/cabbage_black_rot_Google_0101.jpg,data/raw/annotations/test/cabbage_black_rot_Google_0101.png,27,cabbage black rot,Cabbage,434
+data/raw/images/test/cabbage_black_rot_Google_0110.jpg,data/raw/annotations/test/cabbage_black_rot_Google_0110.png,27,cabbage black rot,Cabbage,435
+data/raw/images/test/cabbage_black_rot_Google_0151.jpg,data/raw/annotations/test/cabbage_black_rot_Google_0151.png,27,cabbage black rot,Cabbage,436
+data/raw/images/test/cabbage_black_rot_Google_0208.jpg,data/raw/annotations/test/cabbage_black_rot_Google_0208.png,27,cabbage black rot,Cabbage,437
+data/raw/images/test/cabbage_black_rot_Google_0262.jpg,data/raw/annotations/test/cabbage_black_rot_Google_0262.png,27,cabbage black rot,Cabbage,438
+data/raw/images/test/cabbage_black_rot_Google_0328.jpg,data/raw/annotations/test/cabbage_black_rot_Google_0328.png,27,cabbage black rot,Cabbage,439
+data/raw/images/test/cabbage_black_rot_Google_0343.jpg,data/raw/annotations/test/cabbage_black_rot_Google_0343.png,27,cabbage black rot,Cabbage,440
+data/raw/images/test/cabbage_downy_mildew_Bing_0008.jpg,data/raw/annotations/test/cabbage_downy_mildew_Bing_0008.png,28,cabbage downy mildew,Cabbage,441
+data/raw/images/test/cabbage_downy_mildew_Bing_0012.jpg,data/raw/annotations/test/cabbage_downy_mildew_Bing_0012.png,28,cabbage downy mildew,Cabbage,442
+data/raw/images/test/cabbage_downy_mildew_Bing_0026.jpg,data/raw/annotations/test/cabbage_downy_mildew_Bing_0026.png,28,cabbage downy mildew,Cabbage,443
+data/raw/images/test/cabbage_downy_mildew_Bing_0035.jpg,data/raw/annotations/test/cabbage_downy_mildew_Bing_0035.png,28,cabbage downy mildew,Cabbage,444
+data/raw/images/test/cabbage_downy_mildew_Bing_0039.jpg,data/raw/annotations/test/cabbage_downy_mildew_Bing_0039.png,28,cabbage downy mildew,Cabbage,445
+data/raw/images/test/cabbage_downy_mildew_Bing_0043.jpg,data/raw/annotations/test/cabbage_downy_mildew_Bing_0043.png,28,cabbage downy mildew,Cabbage,446
+data/raw/images/test/cabbage_downy_mildew_Bing_0046.jpg,data/raw/annotations/test/cabbage_downy_mildew_Bing_0046.png,28,cabbage downy mildew,Cabbage,447
+data/raw/images/test/cabbage_downy_mildew_Bing_0053.jpg,data/raw/annotations/test/cabbage_downy_mildew_Bing_0053.png,28,cabbage downy mildew,Cabbage,448
+data/raw/images/test/cabbage_downy_mildew_Bing_0055.jpg,data/raw/annotations/test/cabbage_downy_mildew_Bing_0055.png,28,cabbage downy mildew,Cabbage,449
+data/raw/images/test/cabbage_downy_mildew_Bing_0065.jpg,data/raw/annotations/test/cabbage_downy_mildew_Bing_0065.png,28,cabbage downy mildew,Cabbage,450
+data/raw/images/test/cabbage_downy_mildew_Bing_0081.jpg,data/raw/annotations/test/cabbage_downy_mildew_Bing_0081.png,28,cabbage downy mildew,Cabbage,451
+data/raw/images/test/cabbage_downy_mildew_Bing_0124.jpg,data/raw/annotations/test/cabbage_downy_mildew_Bing_0124.png,28,cabbage downy mildew,Cabbage,452
+data/raw/images/test/cabbage_downy_mildew_Bing_0133.jpg,data/raw/annotations/test/cabbage_downy_mildew_Bing_0133.png,28,cabbage downy mildew,Cabbage,453
+data/raw/images/test/cabbage_downy_mildew_Bing_0159.jpg,data/raw/annotations/test/cabbage_downy_mildew_Bing_0159.png,28,cabbage downy mildew,Cabbage,454
+data/raw/images/test/cabbage_downy_mildew_Bing_0163.jpg,data/raw/annotations/test/cabbage_downy_mildew_Bing_0163.png,28,cabbage downy mildew,Cabbage,455
+data/raw/images/test/cabbage_downy_mildew_Bing_0190.jpg,data/raw/annotations/test/cabbage_downy_mildew_Bing_0190.png,28,cabbage downy mildew,Cabbage,456
+data/raw/images/test/cabbage_downy_mildew_Google_0295.jpg,data/raw/annotations/test/cabbage_downy_mildew_Google_0295.png,28,cabbage downy mildew,Cabbage,457

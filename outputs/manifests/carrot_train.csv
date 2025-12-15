@@ -1,0 +1,105 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0001.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0001.png,29,carrot alternaria leaf blight,Carrot,1574
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0002.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0002.png,29,carrot alternaria leaf blight,Carrot,1575
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0003.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0003.png,29,carrot alternaria leaf blight,Carrot,1576
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0006.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0006.png,29,carrot alternaria leaf blight,Carrot,1577
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0010.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0010.png,29,carrot alternaria leaf blight,Carrot,1578
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0011.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0011.png,29,carrot alternaria leaf blight,Carrot,1579
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0018.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0018.png,29,carrot alternaria leaf blight,Carrot,1580
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0020.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0020.png,29,carrot alternaria leaf blight,Carrot,1581
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0021.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0021.png,29,carrot alternaria leaf blight,Carrot,1582
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0023.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0023.png,29,carrot alternaria leaf blight,Carrot,1583
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0030.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0030.png,29,carrot alternaria leaf blight,Carrot,1584
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0032.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0032.png,29,carrot alternaria leaf blight,Carrot,1585
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0034.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0034.png,29,carrot alternaria leaf blight,Carrot,1586
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0036.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0036.png,29,carrot alternaria leaf blight,Carrot,1587
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0038.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0038.png,29,carrot alternaria leaf blight,Carrot,1588
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0039.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0039.png,29,carrot alternaria leaf blight,Carrot,1589
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0041.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0041.png,29,carrot alternaria leaf blight,Carrot,1590
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0050.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0050.png,29,carrot alternaria leaf blight,Carrot,1591
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0054.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0054.png,29,carrot alternaria leaf blight,Carrot,1592
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0055.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0055.png,29,carrot alternaria leaf blight,Carrot,1593
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0057.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0057.png,29,carrot alternaria leaf blight,Carrot,1594
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0059.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0059.png,29,carrot alternaria leaf blight,Carrot,1595
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0066.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0066.png,29,carrot alternaria leaf blight,Carrot,1596
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0067.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0067.png,29,carrot alternaria leaf blight,Carrot,1597
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0070.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0070.png,29,carrot alternaria leaf blight,Carrot,1598
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0082.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0082.png,29,carrot alternaria leaf blight,Carrot,1599
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0083.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0083.png,29,carrot alternaria leaf blight,Carrot,1600
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0090.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0090.png,29,carrot alternaria leaf blight,Carrot,1601
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0094.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0094.png,29,carrot alternaria leaf blight,Carrot,1602
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0108.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0108.png,29,carrot alternaria leaf blight,Carrot,1603
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0111.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0111.png,29,carrot alternaria leaf blight,Carrot,1604
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0129.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0129.png,29,carrot alternaria leaf blight,Carrot,1605
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0170.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0170.png,29,carrot alternaria leaf blight,Carrot,1606
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0178.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0178.png,29,carrot alternaria leaf blight,Carrot,1607
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0193.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0193.png,29,carrot alternaria leaf blight,Carrot,1608
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0203.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0203.png,29,carrot alternaria leaf blight,Carrot,1609
+data/raw/images/train/carrot_alternaria_leaf_blight_Bing_0238.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Bing_0238.png,29,carrot alternaria leaf blight,Carrot,1610
+data/raw/images/train/carrot_alternaria_leaf_blight_Google_0026.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Google_0026.png,29,carrot alternaria leaf blight,Carrot,1611
+data/raw/images/train/carrot_alternaria_leaf_blight_Google_0032.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Google_0032.png,29,carrot alternaria leaf blight,Carrot,1612
+data/raw/images/train/carrot_alternaria_leaf_blight_Google_0127.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Google_0127.png,29,carrot alternaria leaf blight,Carrot,1613
+data/raw/images/train/carrot_alternaria_leaf_blight_Google_0204.jpg,data/raw/annotations/train/carrot_alternaria_leaf_blight_Google_0204.png,29,carrot alternaria leaf blight,Carrot,1614
+data/raw/images/train/carrot_cavity_spot_google_0001.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0001.png,30,carrot cavity spot,Carrot,1615
+data/raw/images/train/carrot_cavity_spot_google_0002.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0002.png,30,carrot cavity spot,Carrot,1616
+data/raw/images/train/carrot_cavity_spot_google_0004.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0004.png,30,carrot cavity spot,Carrot,1617
+data/raw/images/train/carrot_cavity_spot_google_0006.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0006.png,30,carrot cavity spot,Carrot,1618
+data/raw/images/train/carrot_cavity_spot_google_0012.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0012.png,30,carrot cavity spot,Carrot,1619
+data/raw/images/train/carrot_cavity_spot_google_0013.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0013.png,30,carrot cavity spot,Carrot,1620
+data/raw/images/train/carrot_cavity_spot_google_0015.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0015.png,30,carrot cavity spot,Carrot,1621
+data/raw/images/train/carrot_cavity_spot_google_0025.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0025.png,30,carrot cavity spot,Carrot,1622
+data/raw/images/train/carrot_cavity_spot_google_0026.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0026.png,30,carrot cavity spot,Carrot,1623
+data/raw/images/train/carrot_cavity_spot_google_0029.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0029.png,30,carrot cavity spot,Carrot,1624
+data/raw/images/train/carrot_cavity_spot_google_0031.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0031.png,30,carrot cavity spot,Carrot,1625
+data/raw/images/train/carrot_cavity_spot_google_0034.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0034.png,30,carrot cavity spot,Carrot,1626
+data/raw/images/train/carrot_cavity_spot_google_0035.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0035.png,30,carrot cavity spot,Carrot,1627
+data/raw/images/train/carrot_cavity_spot_google_0039.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0039.png,30,carrot cavity spot,Carrot,1628
+data/raw/images/train/carrot_cavity_spot_google_0043.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0043.png,30,carrot cavity spot,Carrot,1629
+data/raw/images/train/carrot_cavity_spot_google_0063.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0063.png,30,carrot cavity spot,Carrot,1630
+data/raw/images/train/carrot_cavity_spot_google_0075.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0075.png,30,carrot cavity spot,Carrot,1631
+data/raw/images/train/carrot_cavity_spot_google_0089.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0089.png,30,carrot cavity spot,Carrot,1632
+data/raw/images/train/carrot_cavity_spot_google_0090.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0090.png,30,carrot cavity spot,Carrot,1633
+data/raw/images/train/carrot_cavity_spot_google_0093.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0093.png,30,carrot cavity spot,Carrot,1634
+data/raw/images/train/carrot_cavity_spot_google_0095.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0095.png,30,carrot cavity spot,Carrot,1635
+data/raw/images/train/carrot_cavity_spot_google_0100.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0100.png,30,carrot cavity spot,Carrot,1636
+data/raw/images/train/carrot_cavity_spot_google_0122.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0122.png,30,carrot cavity spot,Carrot,1637
+data/raw/images/train/carrot_cavity_spot_google_0133.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0133.png,30,carrot cavity spot,Carrot,1638
+data/raw/images/train/carrot_cavity_spot_google_0136.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0136.png,30,carrot cavity spot,Carrot,1639
+data/raw/images/train/carrot_cavity_spot_google_0138.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0138.png,30,carrot cavity spot,Carrot,1640
+data/raw/images/train/carrot_cavity_spot_google_0151.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0151.png,30,carrot cavity spot,Carrot,1641
+data/raw/images/train/carrot_cavity_spot_google_0160.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0160.png,30,carrot cavity spot,Carrot,1642
+data/raw/images/train/carrot_cavity_spot_google_0171.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0171.png,30,carrot cavity spot,Carrot,1643
+data/raw/images/train/carrot_cavity_spot_google_0184.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0184.png,30,carrot cavity spot,Carrot,1644
+data/raw/images/train/carrot_cavity_spot_google_0192.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0192.png,30,carrot cavity spot,Carrot,1645
+data/raw/images/train/carrot_cavity_spot_google_0200.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0200.png,30,carrot cavity spot,Carrot,1646
+data/raw/images/train/carrot_cavity_spot_google_0202.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0202.png,30,carrot cavity spot,Carrot,1647
+data/raw/images/train/carrot_cavity_spot_google_0205.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0205.png,30,carrot cavity spot,Carrot,1648
+data/raw/images/train/carrot_cavity_spot_google_0206.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0206.png,30,carrot cavity spot,Carrot,1649
+data/raw/images/train/carrot_cavity_spot_google_0211.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0211.png,30,carrot cavity spot,Carrot,1650
+data/raw/images/train/carrot_cavity_spot_google_0218.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0218.png,30,carrot cavity spot,Carrot,1651
+data/raw/images/train/carrot_cavity_spot_google_0224.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0224.png,30,carrot cavity spot,Carrot,1652
+data/raw/images/train/carrot_cavity_spot_google_0229.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0229.png,30,carrot cavity spot,Carrot,1653
+data/raw/images/train/carrot_cavity_spot_google_0232.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0232.png,30,carrot cavity spot,Carrot,1654
+data/raw/images/train/carrot_cavity_spot_google_0235.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0235.png,30,carrot cavity spot,Carrot,1655
+data/raw/images/train/carrot_cavity_spot_google_0236.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0236.png,30,carrot cavity spot,Carrot,1656
+data/raw/images/train/carrot_cavity_spot_google_0245.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0245.png,30,carrot cavity spot,Carrot,1657
+data/raw/images/train/carrot_cavity_spot_google_0257.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0257.png,30,carrot cavity spot,Carrot,1658
+data/raw/images/train/carrot_cavity_spot_google_0270.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0270.png,30,carrot cavity spot,Carrot,1659
+data/raw/images/train/carrot_cavity_spot_google_0277.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0277.png,30,carrot cavity spot,Carrot,1660
+data/raw/images/train/carrot_cavity_spot_google_0279.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0279.png,30,carrot cavity spot,Carrot,1661
+data/raw/images/train/carrot_cavity_spot_google_0281.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0281.png,30,carrot cavity spot,Carrot,1662
+data/raw/images/train/carrot_cavity_spot_google_0282.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0282.png,30,carrot cavity spot,Carrot,1663
+data/raw/images/train/carrot_cavity_spot_google_0288.jpg,data/raw/annotations/train/carrot_cavity_spot_google_0288.png,30,carrot cavity spot,Carrot,1664
+data/raw/images/train/carrot_cercospora_leaf_blight_Bing_0000.jpg,data/raw/annotations/train/carrot_cercospora_leaf_blight_Bing_0000.png,31,carrot cercospora leaf blight,Carrot,1665
+data/raw/images/train/carrot_cercospora_leaf_blight_Bing_0004.jpg,data/raw/annotations/train/carrot_cercospora_leaf_blight_Bing_0004.png,31,carrot cercospora leaf blight,Carrot,1666
+data/raw/images/train/carrot_cercospora_leaf_blight_Bing_0008.jpg,data/raw/annotations/train/carrot_cercospora_leaf_blight_Bing_0008.png,31,carrot cercospora leaf blight,Carrot,1667
+data/raw/images/train/carrot_cercospora_leaf_blight_Bing_0011.jpg,data/raw/annotations/train/carrot_cercospora_leaf_blight_Bing_0011.png,31,carrot cercospora leaf blight,Carrot,1668
+data/raw/images/train/carrot_cercospora_leaf_blight_Bing_0016.jpg,data/raw/annotations/train/carrot_cercospora_leaf_blight_Bing_0016.png,31,carrot cercospora leaf blight,Carrot,1669
+data/raw/images/train/carrot_cercospora_leaf_blight_Bing_0020.jpg,data/raw/annotations/train/carrot_cercospora_leaf_blight_Bing_0020.png,31,carrot cercospora leaf blight,Carrot,1670
+data/raw/images/train/carrot_cercospora_leaf_blight_Bing_0034.jpg,data/raw/annotations/train/carrot_cercospora_leaf_blight_Bing_0034.png,31,carrot cercospora leaf blight,Carrot,1671
+data/raw/images/train/carrot_cercospora_leaf_blight_Bing_0035.jpg,data/raw/annotations/train/carrot_cercospora_leaf_blight_Bing_0035.png,31,carrot cercospora leaf blight,Carrot,1672
+data/raw/images/train/carrot_cercospora_leaf_blight_Bing_0058.jpg,data/raw/annotations/train/carrot_cercospora_leaf_blight_Bing_0058.png,31,carrot cercospora leaf blight,Carrot,1673
+data/raw/images/train/carrot_cercospora_leaf_blight_Bing_0068.jpg,data/raw/annotations/train/carrot_cercospora_leaf_blight_Bing_0068.png,31,carrot cercospora leaf blight,Carrot,1674
+data/raw/images/train/carrot_cercospora_leaf_blight_Bing_0072.jpg,data/raw/annotations/train/carrot_cercospora_leaf_blight_Bing_0072.png,31,carrot cercospora leaf blight,Carrot,1675
+data/raw/images/train/carrot_cercospora_leaf_blight_Bing_0082.jpg,data/raw/annotations/train/carrot_cercospora_leaf_blight_Bing_0082.png,31,carrot cercospora leaf blight,Carrot,1676
+data/raw/images/train/carrot_cercospora_leaf_blight_Bing_0176.jpg,data/raw/annotations/train/carrot_cercospora_leaf_blight_Bing_0176.png,31,carrot cercospora leaf blight,Carrot,1677

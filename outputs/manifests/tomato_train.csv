@@ -1,0 +1,624 @@
+image_path,mask_path,disease_id,disease_name,plant_type,image_id
+data/raw/images/train/tomato_bacterial_leaf_spot_1.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_1.png,96,tomato bacterial leaf spot,Tomato,5762
+data/raw/images/train/tomato_bacterial_leaf_spot_10.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_10.png,96,tomato bacterial leaf spot,Tomato,5763
+data/raw/images/train/tomato_bacterial_leaf_spot_102.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_102.png,96,tomato bacterial leaf spot,Tomato,5764
+data/raw/images/train/tomato_bacterial_leaf_spot_104.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_104.png,96,tomato bacterial leaf spot,Tomato,5765
+data/raw/images/train/tomato_bacterial_leaf_spot_11.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_11.png,96,tomato bacterial leaf spot,Tomato,5766
+data/raw/images/train/tomato_bacterial_leaf_spot_122.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_122.png,96,tomato bacterial leaf spot,Tomato,5767
+data/raw/images/train/tomato_bacterial_leaf_spot_127.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_127.png,96,tomato bacterial leaf spot,Tomato,5768
+data/raw/images/train/tomato_bacterial_leaf_spot_128.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_128.png,96,tomato bacterial leaf spot,Tomato,5769
+data/raw/images/train/tomato_bacterial_leaf_spot_147.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_147.png,96,tomato bacterial leaf spot,Tomato,5770
+data/raw/images/train/tomato_bacterial_leaf_spot_15.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_15.png,96,tomato bacterial leaf spot,Tomato,5771
+data/raw/images/train/tomato_bacterial_leaf_spot_153.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_153.png,96,tomato bacterial leaf spot,Tomato,5772
+data/raw/images/train/tomato_bacterial_leaf_spot_16.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_16.png,96,tomato bacterial leaf spot,Tomato,5773
+data/raw/images/train/tomato_bacterial_leaf_spot_168.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_168.png,96,tomato bacterial leaf spot,Tomato,5774
+data/raw/images/train/tomato_bacterial_leaf_spot_169.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_169.png,96,tomato bacterial leaf spot,Tomato,5775
+data/raw/images/train/tomato_bacterial_leaf_spot_17.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_17.png,96,tomato bacterial leaf spot,Tomato,5776
+data/raw/images/train/tomato_bacterial_leaf_spot_175.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_175.png,96,tomato bacterial leaf spot,Tomato,5777
+data/raw/images/train/tomato_bacterial_leaf_spot_176.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_176.png,96,tomato bacterial leaf spot,Tomato,5778
+data/raw/images/train/tomato_bacterial_leaf_spot_18.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_18.png,96,tomato bacterial leaf spot,Tomato,5779
+data/raw/images/train/tomato_bacterial_leaf_spot_184.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_184.png,96,tomato bacterial leaf spot,Tomato,5780
+data/raw/images/train/tomato_bacterial_leaf_spot_185.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_185.png,96,tomato bacterial leaf spot,Tomato,5781
+data/raw/images/train/tomato_bacterial_leaf_spot_187.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_187.png,96,tomato bacterial leaf spot,Tomato,5782
+data/raw/images/train/tomato_bacterial_leaf_spot_198.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_198.png,96,tomato bacterial leaf spot,Tomato,5783
+data/raw/images/train/tomato_bacterial_leaf_spot_24.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_24.png,96,tomato bacterial leaf spot,Tomato,5784
+data/raw/images/train/tomato_bacterial_leaf_spot_32.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_32.png,96,tomato bacterial leaf spot,Tomato,5785
+data/raw/images/train/tomato_bacterial_leaf_spot_33.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_33.png,96,tomato bacterial leaf spot,Tomato,5786
+data/raw/images/train/tomato_bacterial_leaf_spot_36.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_36.png,96,tomato bacterial leaf spot,Tomato,5787
+data/raw/images/train/tomato_bacterial_leaf_spot_4.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_4.png,96,tomato bacterial leaf spot,Tomato,5788
+data/raw/images/train/tomato_bacterial_leaf_spot_41.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_41.png,96,tomato bacterial leaf spot,Tomato,5789
+data/raw/images/train/tomato_bacterial_leaf_spot_42.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_42.png,96,tomato bacterial leaf spot,Tomato,5790
+data/raw/images/train/tomato_bacterial_leaf_spot_43.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_43.png,96,tomato bacterial leaf spot,Tomato,5791
+data/raw/images/train/tomato_bacterial_leaf_spot_44.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_44.png,96,tomato bacterial leaf spot,Tomato,5792
+data/raw/images/train/tomato_bacterial_leaf_spot_48.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_48.png,96,tomato bacterial leaf spot,Tomato,5793
+data/raw/images/train/tomato_bacterial_leaf_spot_5.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_5.png,96,tomato bacterial leaf spot,Tomato,5794
+data/raw/images/train/tomato_bacterial_leaf_spot_51.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_51.png,96,tomato bacterial leaf spot,Tomato,5795
+data/raw/images/train/tomato_bacterial_leaf_spot_57.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_57.png,96,tomato bacterial leaf spot,Tomato,5796
+data/raw/images/train/tomato_bacterial_leaf_spot_6.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_6.png,96,tomato bacterial leaf spot,Tomato,5797
+data/raw/images/train/tomato_bacterial_leaf_spot_64.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_64.png,96,tomato bacterial leaf spot,Tomato,5798
+data/raw/images/train/tomato_bacterial_leaf_spot_65.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_65.png,96,tomato bacterial leaf spot,Tomato,5799
+data/raw/images/train/tomato_bacterial_leaf_spot_7.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_7.png,96,tomato bacterial leaf spot,Tomato,5800
+data/raw/images/train/tomato_bacterial_leaf_spot_76.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_76.png,96,tomato bacterial leaf spot,Tomato,5801
+data/raw/images/train/tomato_bacterial_leaf_spot_77.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_77.png,96,tomato bacterial leaf spot,Tomato,5802
+data/raw/images/train/tomato_bacterial_leaf_spot_8.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_8.png,96,tomato bacterial leaf spot,Tomato,5803
+data/raw/images/train/tomato_bacterial_leaf_spot_80.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_80.png,96,tomato bacterial leaf spot,Tomato,5804
+data/raw/images/train/tomato_bacterial_leaf_spot_81.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_81.png,96,tomato bacterial leaf spot,Tomato,5805
+data/raw/images/train/tomato_bacterial_leaf_spot_97.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_97.png,96,tomato bacterial leaf spot,Tomato,5806
+data/raw/images/train/tomato_bacterial_leaf_spot_99.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_99.png,96,tomato bacterial leaf spot,Tomato,5807
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0000.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0000.png,96,tomato bacterial leaf spot,Tomato,5808
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0004.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0004.png,96,tomato bacterial leaf spot,Tomato,5809
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0017.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0017.png,96,tomato bacterial leaf spot,Tomato,5810
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0021.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0021.png,96,tomato bacterial leaf spot,Tomato,5811
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0033.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0033.png,96,tomato bacterial leaf spot,Tomato,5812
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0034.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0034.png,96,tomato bacterial leaf spot,Tomato,5813
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0036.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0036.png,96,tomato bacterial leaf spot,Tomato,5814
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0037.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0037.png,96,tomato bacterial leaf spot,Tomato,5815
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0040.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0040.png,96,tomato bacterial leaf spot,Tomato,5816
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0044.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0044.png,96,tomato bacterial leaf spot,Tomato,5817
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0050.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0050.png,96,tomato bacterial leaf spot,Tomato,5818
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0051.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0051.png,96,tomato bacterial leaf spot,Tomato,5819
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0053.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0053.png,96,tomato bacterial leaf spot,Tomato,5820
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0060.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0060.png,96,tomato bacterial leaf spot,Tomato,5821
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0061.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0061.png,96,tomato bacterial leaf spot,Tomato,5822
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0077.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0077.png,96,tomato bacterial leaf spot,Tomato,5823
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0091.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0091.png,96,tomato bacterial leaf spot,Tomato,5824
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0095.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0095.png,96,tomato bacterial leaf spot,Tomato,5825
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0111.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0111.png,96,tomato bacterial leaf spot,Tomato,5826
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0113.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0113.png,96,tomato bacterial leaf spot,Tomato,5827
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0144.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0144.png,96,tomato bacterial leaf spot,Tomato,5828
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0150.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0150.png,96,tomato bacterial leaf spot,Tomato,5829
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0224.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0224.png,96,tomato bacterial leaf spot,Tomato,5830
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0254.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0254.png,96,tomato bacterial leaf spot,Tomato,5831
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0262.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0262.png,96,tomato bacterial leaf spot,Tomato,5832
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0315.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0315.png,96,tomato bacterial leaf spot,Tomato,5833
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0324.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0324.png,96,tomato bacterial leaf spot,Tomato,5834
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0338.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0338.png,96,tomato bacterial leaf spot,Tomato,5835
+data/raw/images/train/tomato_bacterial_leaf_spot_google_0411.jpg,data/raw/annotations/train/tomato_bacterial_leaf_spot_google_0411.png,96,tomato bacterial leaf spot,Tomato,5836
+data/raw/images/train/tomato_early_blight_12.jpg,data/raw/annotations/train/tomato_early_blight_12.png,97,tomato early blight,Tomato,5837
+data/raw/images/train/tomato_early_blight_120.jpg,data/raw/annotations/train/tomato_early_blight_120.png,97,tomato early blight,Tomato,5838
+data/raw/images/train/tomato_early_blight_121.jpg,data/raw/annotations/train/tomato_early_blight_121.png,97,tomato early blight,Tomato,5839
+data/raw/images/train/tomato_early_blight_127.jpg,data/raw/annotations/train/tomato_early_blight_127.png,97,tomato early blight,Tomato,5840
+data/raw/images/train/tomato_early_blight_13.jpg,data/raw/annotations/train/tomato_early_blight_13.png,97,tomato early blight,Tomato,5841
+data/raw/images/train/tomato_early_blight_130.jpg,data/raw/annotations/train/tomato_early_blight_130.png,97,tomato early blight,Tomato,5842
+data/raw/images/train/tomato_early_blight_137.jpg,data/raw/annotations/train/tomato_early_blight_137.png,97,tomato early blight,Tomato,5843
+data/raw/images/train/tomato_early_blight_140.jpg,data/raw/annotations/train/tomato_early_blight_140.png,97,tomato early blight,Tomato,5844
+data/raw/images/train/tomato_early_blight_165.jpg,data/raw/annotations/train/tomato_early_blight_165.png,97,tomato early blight,Tomato,5845
+data/raw/images/train/tomato_early_blight_178.jpg,data/raw/annotations/train/tomato_early_blight_178.png,97,tomato early blight,Tomato,5846
+data/raw/images/train/tomato_early_blight_179.jpg,data/raw/annotations/train/tomato_early_blight_179.png,97,tomato early blight,Tomato,5847
+data/raw/images/train/tomato_early_blight_182.jpg,data/raw/annotations/train/tomato_early_blight_182.png,97,tomato early blight,Tomato,5848
+data/raw/images/train/tomato_early_blight_183.jpg,data/raw/annotations/train/tomato_early_blight_183.png,97,tomato early blight,Tomato,5849
+data/raw/images/train/tomato_early_blight_186.jpg,data/raw/annotations/train/tomato_early_blight_186.png,97,tomato early blight,Tomato,5850
+data/raw/images/train/tomato_early_blight_189.jpg,data/raw/annotations/train/tomato_early_blight_189.png,97,tomato early blight,Tomato,5851
+data/raw/images/train/tomato_early_blight_19.jpg,data/raw/annotations/train/tomato_early_blight_19.png,97,tomato early blight,Tomato,5852
+data/raw/images/train/tomato_early_blight_193.jpg,data/raw/annotations/train/tomato_early_blight_193.png,97,tomato early blight,Tomato,5853
+data/raw/images/train/tomato_early_blight_2.jpg,data/raw/annotations/train/tomato_early_blight_2.png,97,tomato early blight,Tomato,5854
+data/raw/images/train/tomato_early_blight_21.jpg,data/raw/annotations/train/tomato_early_blight_21.png,97,tomato early blight,Tomato,5855
+data/raw/images/train/tomato_early_blight_210.jpg,data/raw/annotations/train/tomato_early_blight_210.png,97,tomato early blight,Tomato,5856
+data/raw/images/train/tomato_early_blight_212.jpg,data/raw/annotations/train/tomato_early_blight_212.png,97,tomato early blight,Tomato,5857
+data/raw/images/train/tomato_early_blight_216.jpg,data/raw/annotations/train/tomato_early_blight_216.png,97,tomato early blight,Tomato,5858
+data/raw/images/train/tomato_early_blight_219.jpg,data/raw/annotations/train/tomato_early_blight_219.png,97,tomato early blight,Tomato,5859
+data/raw/images/train/tomato_early_blight_221.jpg,data/raw/annotations/train/tomato_early_blight_221.png,97,tomato early blight,Tomato,5860
+data/raw/images/train/tomato_early_blight_227.jpg,data/raw/annotations/train/tomato_early_blight_227.png,97,tomato early blight,Tomato,5861
+data/raw/images/train/tomato_early_blight_242.jpg,data/raw/annotations/train/tomato_early_blight_242.png,97,tomato early blight,Tomato,5862
+data/raw/images/train/tomato_early_blight_246.jpg,data/raw/annotations/train/tomato_early_blight_246.png,97,tomato early blight,Tomato,5863
+data/raw/images/train/tomato_early_blight_25.jpg,data/raw/annotations/train/tomato_early_blight_25.png,97,tomato early blight,Tomato,5864
+data/raw/images/train/tomato_early_blight_251.jpg,data/raw/annotations/train/tomato_early_blight_251.png,97,tomato early blight,Tomato,5865
+data/raw/images/train/tomato_early_blight_287.jpg,data/raw/annotations/train/tomato_early_blight_287.png,97,tomato early blight,Tomato,5866
+data/raw/images/train/tomato_early_blight_29.jpg,data/raw/annotations/train/tomato_early_blight_29.png,97,tomato early blight,Tomato,5867
+data/raw/images/train/tomato_early_blight_316.jpg,data/raw/annotations/train/tomato_early_blight_316.png,97,tomato early blight,Tomato,5868
+data/raw/images/train/tomato_early_blight_38.jpg,data/raw/annotations/train/tomato_early_blight_38.png,97,tomato early blight,Tomato,5869
+data/raw/images/train/tomato_early_blight_39.jpg,data/raw/annotations/train/tomato_early_blight_39.png,97,tomato early blight,Tomato,5870
+data/raw/images/train/tomato_early_blight_43.jpg,data/raw/annotations/train/tomato_early_blight_43.png,97,tomato early blight,Tomato,5871
+data/raw/images/train/tomato_early_blight_52.jpg,data/raw/annotations/train/tomato_early_blight_52.png,97,tomato early blight,Tomato,5872
+data/raw/images/train/tomato_early_blight_53.jpg,data/raw/annotations/train/tomato_early_blight_53.png,97,tomato early blight,Tomato,5873
+data/raw/images/train/tomato_early_blight_55.jpg,data/raw/annotations/train/tomato_early_blight_55.png,97,tomato early blight,Tomato,5874
+data/raw/images/train/tomato_early_blight_6.jpg,data/raw/annotations/train/tomato_early_blight_6.png,97,tomato early blight,Tomato,5875
+data/raw/images/train/tomato_early_blight_66.jpg,data/raw/annotations/train/tomato_early_blight_66.png,97,tomato early blight,Tomato,5876
+data/raw/images/train/tomato_early_blight_67.jpg,data/raw/annotations/train/tomato_early_blight_67.png,97,tomato early blight,Tomato,5877
+data/raw/images/train/tomato_early_blight_7.jpg,data/raw/annotations/train/tomato_early_blight_7.png,97,tomato early blight,Tomato,5878
+data/raw/images/train/tomato_early_blight_86.jpg,data/raw/annotations/train/tomato_early_blight_86.png,97,tomato early blight,Tomato,5879
+data/raw/images/train/tomato_early_blight_87.jpg,data/raw/annotations/train/tomato_early_blight_87.png,97,tomato early blight,Tomato,5880
+data/raw/images/train/tomato_early_blight_93.jpg,data/raw/annotations/train/tomato_early_blight_93.png,97,tomato early blight,Tomato,5881
+data/raw/images/train/tomato_early_blight_google_0002.jpg,data/raw/annotations/train/tomato_early_blight_google_0002.png,97,tomato early blight,Tomato,5882
+data/raw/images/train/tomato_early_blight_google_0003.jpg,data/raw/annotations/train/tomato_early_blight_google_0003.png,97,tomato early blight,Tomato,5883
+data/raw/images/train/tomato_early_blight_google_0007.jpg,data/raw/annotations/train/tomato_early_blight_google_0007.png,97,tomato early blight,Tomato,5884
+data/raw/images/train/tomato_early_blight_google_0013.jpg,data/raw/annotations/train/tomato_early_blight_google_0013.png,97,tomato early blight,Tomato,5885
+data/raw/images/train/tomato_early_blight_google_0014.jpg,data/raw/annotations/train/tomato_early_blight_google_0014.png,97,tomato early blight,Tomato,5886
+data/raw/images/train/tomato_early_blight_google_0015.jpg,data/raw/annotations/train/tomato_early_blight_google_0015.png,97,tomato early blight,Tomato,5887
+data/raw/images/train/tomato_early_blight_google_0018.jpg,data/raw/annotations/train/tomato_early_blight_google_0018.png,97,tomato early blight,Tomato,5888
+data/raw/images/train/tomato_early_blight_google_0020.jpg,data/raw/annotations/train/tomato_early_blight_google_0020.png,97,tomato early blight,Tomato,5889
+data/raw/images/train/tomato_early_blight_google_0021.jpg,data/raw/annotations/train/tomato_early_blight_google_0021.png,97,tomato early blight,Tomato,5890
+data/raw/images/train/tomato_early_blight_google_0024.jpg,data/raw/annotations/train/tomato_early_blight_google_0024.png,97,tomato early blight,Tomato,5891
+data/raw/images/train/tomato_early_blight_google_0032.jpg,data/raw/annotations/train/tomato_early_blight_google_0032.png,97,tomato early blight,Tomato,5892
+data/raw/images/train/tomato_early_blight_google_0033.jpg,data/raw/annotations/train/tomato_early_blight_google_0033.png,97,tomato early blight,Tomato,5893
+data/raw/images/train/tomato_early_blight_google_0036.jpg,data/raw/annotations/train/tomato_early_blight_google_0036.png,97,tomato early blight,Tomato,5894
+data/raw/images/train/tomato_early_blight_google_0040.jpg,data/raw/annotations/train/tomato_early_blight_google_0040.png,97,tomato early blight,Tomato,5895
+data/raw/images/train/tomato_early_blight_google_0042.jpg,data/raw/annotations/train/tomato_early_blight_google_0042.png,97,tomato early blight,Tomato,5896
+data/raw/images/train/tomato_early_blight_google_0043.jpg,data/raw/annotations/train/tomato_early_blight_google_0043.png,97,tomato early blight,Tomato,5897
+data/raw/images/train/tomato_early_blight_google_0044.jpg,data/raw/annotations/train/tomato_early_blight_google_0044.png,97,tomato early blight,Tomato,5898
+data/raw/images/train/tomato_early_blight_google_0047.jpg,data/raw/annotations/train/tomato_early_blight_google_0047.png,97,tomato early blight,Tomato,5899
+data/raw/images/train/tomato_early_blight_google_0053.jpg,data/raw/annotations/train/tomato_early_blight_google_0053.png,97,tomato early blight,Tomato,5900
+data/raw/images/train/tomato_early_blight_google_0054.jpg,data/raw/annotations/train/tomato_early_blight_google_0054.png,97,tomato early blight,Tomato,5901
+data/raw/images/train/tomato_early_blight_google_0055.jpg,data/raw/annotations/train/tomato_early_blight_google_0055.png,97,tomato early blight,Tomato,5902
+data/raw/images/train/tomato_early_blight_google_0071.jpg,data/raw/annotations/train/tomato_early_blight_google_0071.png,97,tomato early blight,Tomato,5903
+data/raw/images/train/tomato_early_blight_google_0073.jpg,data/raw/annotations/train/tomato_early_blight_google_0073.png,97,tomato early blight,Tomato,5904
+data/raw/images/train/tomato_early_blight_google_0074.jpg,data/raw/annotations/train/tomato_early_blight_google_0074.png,97,tomato early blight,Tomato,5905
+data/raw/images/train/tomato_early_blight_google_0076.jpg,data/raw/annotations/train/tomato_early_blight_google_0076.png,97,tomato early blight,Tomato,5906
+data/raw/images/train/tomato_early_blight_google_0077.jpg,data/raw/annotations/train/tomato_early_blight_google_0077.png,97,tomato early blight,Tomato,5907
+data/raw/images/train/tomato_early_blight_google_0081.jpg,data/raw/annotations/train/tomato_early_blight_google_0081.png,97,tomato early blight,Tomato,5908
+data/raw/images/train/tomato_early_blight_google_0093.jpg,data/raw/annotations/train/tomato_early_blight_google_0093.png,97,tomato early blight,Tomato,5909
+data/raw/images/train/tomato_early_blight_google_0098.jpg,data/raw/annotations/train/tomato_early_blight_google_0098.png,97,tomato early blight,Tomato,5910
+data/raw/images/train/tomato_early_blight_google_0099.jpg,data/raw/annotations/train/tomato_early_blight_google_0099.png,97,tomato early blight,Tomato,5911
+data/raw/images/train/tomato_early_blight_google_0101.jpg,data/raw/annotations/train/tomato_early_blight_google_0101.png,97,tomato early blight,Tomato,5912
+data/raw/images/train/tomato_early_blight_google_0103.jpg,data/raw/annotations/train/tomato_early_blight_google_0103.png,97,tomato early blight,Tomato,5913
+data/raw/images/train/tomato_early_blight_google_0110.jpg,data/raw/annotations/train/tomato_early_blight_google_0110.png,97,tomato early blight,Tomato,5914
+data/raw/images/train/tomato_early_blight_google_0111.jpg,data/raw/annotations/train/tomato_early_blight_google_0111.png,97,tomato early blight,Tomato,5915
+data/raw/images/train/tomato_early_blight_google_0117.jpg,data/raw/annotations/train/tomato_early_blight_google_0117.png,97,tomato early blight,Tomato,5916
+data/raw/images/train/tomato_early_blight_google_0120.jpg,data/raw/annotations/train/tomato_early_blight_google_0120.png,97,tomato early blight,Tomato,5917
+data/raw/images/train/tomato_early_blight_google_0123.jpg,data/raw/annotations/train/tomato_early_blight_google_0123.png,97,tomato early blight,Tomato,5918
+data/raw/images/train/tomato_early_blight_google_0130.jpg,data/raw/annotations/train/tomato_early_blight_google_0130.png,97,tomato early blight,Tomato,5919
+data/raw/images/train/tomato_early_blight_google_0133.jpg,data/raw/annotations/train/tomato_early_blight_google_0133.png,97,tomato early blight,Tomato,5920
+data/raw/images/train/tomato_early_blight_google_0139.jpg,data/raw/annotations/train/tomato_early_blight_google_0139.png,97,tomato early blight,Tomato,5921
+data/raw/images/train/tomato_early_blight_google_0140.jpg,data/raw/annotations/train/tomato_early_blight_google_0140.png,97,tomato early blight,Tomato,5922
+data/raw/images/train/tomato_early_blight_google_0143.jpg,data/raw/annotations/train/tomato_early_blight_google_0143.png,97,tomato early blight,Tomato,5923
+data/raw/images/train/tomato_early_blight_google_0145.jpg,data/raw/annotations/train/tomato_early_blight_google_0145.png,97,tomato early blight,Tomato,5924
+data/raw/images/train/tomato_early_blight_google_0146.jpg,data/raw/annotations/train/tomato_early_blight_google_0146.png,97,tomato early blight,Tomato,5925
+data/raw/images/train/tomato_early_blight_google_0149.jpg,data/raw/annotations/train/tomato_early_blight_google_0149.png,97,tomato early blight,Tomato,5926
+data/raw/images/train/tomato_early_blight_google_0173.jpg,data/raw/annotations/train/tomato_early_blight_google_0173.png,97,tomato early blight,Tomato,5927
+data/raw/images/train/tomato_early_blight_google_0178.jpg,data/raw/annotations/train/tomato_early_blight_google_0178.png,97,tomato early blight,Tomato,5928
+data/raw/images/train/tomato_early_blight_google_0179.jpg,data/raw/annotations/train/tomato_early_blight_google_0179.png,97,tomato early blight,Tomato,5929
+data/raw/images/train/tomato_early_blight_google_0181.jpg,data/raw/annotations/train/tomato_early_blight_google_0181.png,97,tomato early blight,Tomato,5930
+data/raw/images/train/tomato_early_blight_google_0183.jpg,data/raw/annotations/train/tomato_early_blight_google_0183.png,97,tomato early blight,Tomato,5931
+data/raw/images/train/tomato_early_blight_google_0185.jpg,data/raw/annotations/train/tomato_early_blight_google_0185.png,97,tomato early blight,Tomato,5932
+data/raw/images/train/tomato_early_blight_google_0200.jpg,data/raw/annotations/train/tomato_early_blight_google_0200.png,97,tomato early blight,Tomato,5933
+data/raw/images/train/tomato_early_blight_google_0211.jpg,data/raw/annotations/train/tomato_early_blight_google_0211.png,97,tomato early blight,Tomato,5934
+data/raw/images/train/tomato_early_blight_google_0219.jpg,data/raw/annotations/train/tomato_early_blight_google_0219.png,97,tomato early blight,Tomato,5935
+data/raw/images/train/tomato_early_blight_google_0220.jpg,data/raw/annotations/train/tomato_early_blight_google_0220.png,97,tomato early blight,Tomato,5936
+data/raw/images/train/tomato_early_blight_google_0223.jpg,data/raw/annotations/train/tomato_early_blight_google_0223.png,97,tomato early blight,Tomato,5937
+data/raw/images/train/tomato_early_blight_google_0224.jpg,data/raw/annotations/train/tomato_early_blight_google_0224.png,97,tomato early blight,Tomato,5938
+data/raw/images/train/tomato_early_blight_google_0226.jpg,data/raw/annotations/train/tomato_early_blight_google_0226.png,97,tomato early blight,Tomato,5939
+data/raw/images/train/tomato_early_blight_google_0227.jpg,data/raw/annotations/train/tomato_early_blight_google_0227.png,97,tomato early blight,Tomato,5940
+data/raw/images/train/tomato_early_blight_google_0233.jpg,data/raw/annotations/train/tomato_early_blight_google_0233.png,97,tomato early blight,Tomato,5941
+data/raw/images/train/tomato_early_blight_google_0235.jpg,data/raw/annotations/train/tomato_early_blight_google_0235.png,97,tomato early blight,Tomato,5942
+data/raw/images/train/tomato_early_blight_google_0246.jpg,data/raw/annotations/train/tomato_early_blight_google_0246.png,97,tomato early blight,Tomato,5943
+data/raw/images/train/tomato_early_blight_google_0258.jpg,data/raw/annotations/train/tomato_early_blight_google_0258.png,97,tomato early blight,Tomato,5944
+data/raw/images/train/tomato_early_blight_google_0259.jpg,data/raw/annotations/train/tomato_early_blight_google_0259.png,97,tomato early blight,Tomato,5945
+data/raw/images/train/tomato_early_blight_google_0260.jpg,data/raw/annotations/train/tomato_early_blight_google_0260.png,97,tomato early blight,Tomato,5946
+data/raw/images/train/tomato_early_blight_google_0271.jpg,data/raw/annotations/train/tomato_early_blight_google_0271.png,97,tomato early blight,Tomato,5947
+data/raw/images/train/tomato_early_blight_google_0280.jpg,data/raw/annotations/train/tomato_early_blight_google_0280.png,97,tomato early blight,Tomato,5948
+data/raw/images/train/tomato_early_blight_google_0305.jpg,data/raw/annotations/train/tomato_early_blight_google_0305.png,97,tomato early blight,Tomato,5949
+data/raw/images/train/tomato_early_blight_google_0322.jpg,data/raw/annotations/train/tomato_early_blight_google_0322.png,97,tomato early blight,Tomato,5950
+data/raw/images/train/tomato_early_blight_google_0343.jpg,data/raw/annotations/train/tomato_early_blight_google_0343.png,97,tomato early blight,Tomato,5951
+data/raw/images/train/tomato_early_blight_google_0344.jpg,data/raw/annotations/train/tomato_early_blight_google_0344.png,97,tomato early blight,Tomato,5952
+data/raw/images/train/tomato_early_blight_google_0345.jpg,data/raw/annotations/train/tomato_early_blight_google_0345.png,97,tomato early blight,Tomato,5953
+data/raw/images/train/tomato_early_blight_google_0347.jpg,data/raw/annotations/train/tomato_early_blight_google_0347.png,97,tomato early blight,Tomato,5954
+data/raw/images/train/tomato_early_blight_google_0349.jpg,data/raw/annotations/train/tomato_early_blight_google_0349.png,97,tomato early blight,Tomato,5955
+data/raw/images/train/tomato_early_blight_google_0350.jpg,data/raw/annotations/train/tomato_early_blight_google_0350.png,97,tomato early blight,Tomato,5956
+data/raw/images/train/tomato_early_blight_google_0353.jpg,data/raw/annotations/train/tomato_early_blight_google_0353.png,97,tomato early blight,Tomato,5957
+data/raw/images/train/tomato_early_blight_google_0358.jpg,data/raw/annotations/train/tomato_early_blight_google_0358.png,97,tomato early blight,Tomato,5958
+data/raw/images/train/tomato_early_blight_google_0362.jpg,data/raw/annotations/train/tomato_early_blight_google_0362.png,97,tomato early blight,Tomato,5959
+data/raw/images/train/tomato_early_blight_google_0374.jpg,data/raw/annotations/train/tomato_early_blight_google_0374.png,97,tomato early blight,Tomato,5960
+data/raw/images/train/tomato_early_blight_google_0386.jpg,data/raw/annotations/train/tomato_early_blight_google_0386.png,97,tomato early blight,Tomato,5961
+data/raw/images/train/tomato_early_blight_google_0390.jpg,data/raw/annotations/train/tomato_early_blight_google_0390.png,97,tomato early blight,Tomato,5962
+data/raw/images/train/tomato_early_blight_google_0394.jpg,data/raw/annotations/train/tomato_early_blight_google_0394.png,97,tomato early blight,Tomato,5963
+data/raw/images/train/tomato_early_blight_google_0397.jpg,data/raw/annotations/train/tomato_early_blight_google_0397.png,97,tomato early blight,Tomato,5964
+data/raw/images/train/tomato_early_blight_google_0400.jpg,data/raw/annotations/train/tomato_early_blight_google_0400.png,97,tomato early blight,Tomato,5965
+data/raw/images/train/tomato_early_blight_google_0432.jpg,data/raw/annotations/train/tomato_early_blight_google_0432.png,97,tomato early blight,Tomato,5966
+data/raw/images/train/tomato_late_blight_100.jpg,data/raw/annotations/train/tomato_late_blight_100.png,98,tomato late blight,Tomato,5967
+data/raw/images/train/tomato_late_blight_107.jpg,data/raw/annotations/train/tomato_late_blight_107.png,98,tomato late blight,Tomato,5968
+data/raw/images/train/tomato_late_blight_122.jpg,data/raw/annotations/train/tomato_late_blight_122.png,98,tomato late blight,Tomato,5969
+data/raw/images/train/tomato_late_blight_127.jpg,data/raw/annotations/train/tomato_late_blight_127.png,98,tomato late blight,Tomato,5970
+data/raw/images/train/tomato_late_blight_13.jpg,data/raw/annotations/train/tomato_late_blight_13.png,98,tomato late blight,Tomato,5971
+data/raw/images/train/tomato_late_blight_130.jpg,data/raw/annotations/train/tomato_late_blight_130.png,98,tomato late blight,Tomato,5972
+data/raw/images/train/tomato_late_blight_135.jpg,data/raw/annotations/train/tomato_late_blight_135.png,98,tomato late blight,Tomato,5973
+data/raw/images/train/tomato_late_blight_137.jpg,data/raw/annotations/train/tomato_late_blight_137.png,98,tomato late blight,Tomato,5974
+data/raw/images/train/tomato_late_blight_143.jpg,data/raw/annotations/train/tomato_late_blight_143.png,98,tomato late blight,Tomato,5975
+data/raw/images/train/tomato_late_blight_149.jpg,data/raw/annotations/train/tomato_late_blight_149.png,98,tomato late blight,Tomato,5976
+data/raw/images/train/tomato_late_blight_159.jpg,data/raw/annotations/train/tomato_late_blight_159.png,98,tomato late blight,Tomato,5977
+data/raw/images/train/tomato_late_blight_16.jpg,data/raw/annotations/train/tomato_late_blight_16.png,98,tomato late blight,Tomato,5978
+data/raw/images/train/tomato_late_blight_162.jpg,data/raw/annotations/train/tomato_late_blight_162.png,98,tomato late blight,Tomato,5979
+data/raw/images/train/tomato_late_blight_163.jpg,data/raw/annotations/train/tomato_late_blight_163.png,98,tomato late blight,Tomato,5980
+data/raw/images/train/tomato_late_blight_166.jpg,data/raw/annotations/train/tomato_late_blight_166.png,98,tomato late blight,Tomato,5981
+data/raw/images/train/tomato_late_blight_168.jpg,data/raw/annotations/train/tomato_late_blight_168.png,98,tomato late blight,Tomato,5982
+data/raw/images/train/tomato_late_blight_170.jpg,data/raw/annotations/train/tomato_late_blight_170.png,98,tomato late blight,Tomato,5983
+data/raw/images/train/tomato_late_blight_171.jpg,data/raw/annotations/train/tomato_late_blight_171.png,98,tomato late blight,Tomato,5984
+data/raw/images/train/tomato_late_blight_173.jpg,data/raw/annotations/train/tomato_late_blight_173.png,98,tomato late blight,Tomato,5985
+data/raw/images/train/tomato_late_blight_175.jpg,data/raw/annotations/train/tomato_late_blight_175.png,98,tomato late blight,Tomato,5986
+data/raw/images/train/tomato_late_blight_179.jpg,data/raw/annotations/train/tomato_late_blight_179.png,98,tomato late blight,Tomato,5987
+data/raw/images/train/tomato_late_blight_18.jpg,data/raw/annotations/train/tomato_late_blight_18.png,98,tomato late blight,Tomato,5988
+data/raw/images/train/tomato_late_blight_186.jpg,data/raw/annotations/train/tomato_late_blight_186.png,98,tomato late blight,Tomato,5989
+data/raw/images/train/tomato_late_blight_189.jpg,data/raw/annotations/train/tomato_late_blight_189.png,98,tomato late blight,Tomato,5990
+data/raw/images/train/tomato_late_blight_190.jpg,data/raw/annotations/train/tomato_late_blight_190.png,98,tomato late blight,Tomato,5991
+data/raw/images/train/tomato_late_blight_198.jpg,data/raw/annotations/train/tomato_late_blight_198.png,98,tomato late blight,Tomato,5992
+data/raw/images/train/tomato_late_blight_203.jpg,data/raw/annotations/train/tomato_late_blight_203.png,98,tomato late blight,Tomato,5993
+data/raw/images/train/tomato_late_blight_216.jpg,data/raw/annotations/train/tomato_late_blight_216.png,98,tomato late blight,Tomato,5994
+data/raw/images/train/tomato_late_blight_217.jpg,data/raw/annotations/train/tomato_late_blight_217.png,98,tomato late blight,Tomato,5995
+data/raw/images/train/tomato_late_blight_220.jpg,data/raw/annotations/train/tomato_late_blight_220.png,98,tomato late blight,Tomato,5996
+data/raw/images/train/tomato_late_blight_223.jpg,data/raw/annotations/train/tomato_late_blight_223.png,98,tomato late blight,Tomato,5997
+data/raw/images/train/tomato_late_blight_234.jpg,data/raw/annotations/train/tomato_late_blight_234.png,98,tomato late blight,Tomato,5998
+data/raw/images/train/tomato_late_blight_238.jpg,data/raw/annotations/train/tomato_late_blight_238.png,98,tomato late blight,Tomato,5999
+data/raw/images/train/tomato_late_blight_24.jpg,data/raw/annotations/train/tomato_late_blight_24.png,98,tomato late blight,Tomato,6000
+data/raw/images/train/tomato_late_blight_246.jpg,data/raw/annotations/train/tomato_late_blight_246.png,98,tomato late blight,Tomato,6001
+data/raw/images/train/tomato_late_blight_25.jpg,data/raw/annotations/train/tomato_late_blight_25.png,98,tomato late blight,Tomato,6002
+data/raw/images/train/tomato_late_blight_3.jpg,data/raw/annotations/train/tomato_late_blight_3.png,98,tomato late blight,Tomato,6003
+data/raw/images/train/tomato_late_blight_30.jpg,data/raw/annotations/train/tomato_late_blight_30.png,98,tomato late blight,Tomato,6004
+data/raw/images/train/tomato_late_blight_31.jpg,data/raw/annotations/train/tomato_late_blight_31.png,98,tomato late blight,Tomato,6005
+data/raw/images/train/tomato_late_blight_36.jpg,data/raw/annotations/train/tomato_late_blight_36.png,98,tomato late blight,Tomato,6006
+data/raw/images/train/tomato_late_blight_39.jpg,data/raw/annotations/train/tomato_late_blight_39.png,98,tomato late blight,Tomato,6007
+data/raw/images/train/tomato_late_blight_4.jpg,data/raw/annotations/train/tomato_late_blight_4.png,98,tomato late blight,Tomato,6008
+data/raw/images/train/tomato_late_blight_44.jpg,data/raw/annotations/train/tomato_late_blight_44.png,98,tomato late blight,Tomato,6009
+data/raw/images/train/tomato_late_blight_5.jpg,data/raw/annotations/train/tomato_late_blight_5.png,98,tomato late blight,Tomato,6010
+data/raw/images/train/tomato_late_blight_50.jpg,data/raw/annotations/train/tomato_late_blight_50.png,98,tomato late blight,Tomato,6011
+data/raw/images/train/tomato_late_blight_51.jpg,data/raw/annotations/train/tomato_late_blight_51.png,98,tomato late blight,Tomato,6012
+data/raw/images/train/tomato_late_blight_56.jpg,data/raw/annotations/train/tomato_late_blight_56.png,98,tomato late blight,Tomato,6013
+data/raw/images/train/tomato_late_blight_57.jpg,data/raw/annotations/train/tomato_late_blight_57.png,98,tomato late blight,Tomato,6014
+data/raw/images/train/tomato_late_blight_6.jpg,data/raw/annotations/train/tomato_late_blight_6.png,98,tomato late blight,Tomato,6015
+data/raw/images/train/tomato_late_blight_66.jpg,data/raw/annotations/train/tomato_late_blight_66.png,98,tomato late blight,Tomato,6016
+data/raw/images/train/tomato_late_blight_68.jpg,data/raw/annotations/train/tomato_late_blight_68.png,98,tomato late blight,Tomato,6017
+data/raw/images/train/tomato_late_blight_7.jpg,data/raw/annotations/train/tomato_late_blight_7.png,98,tomato late blight,Tomato,6018
+data/raw/images/train/tomato_late_blight_75.jpg,data/raw/annotations/train/tomato_late_blight_75.png,98,tomato late blight,Tomato,6019
+data/raw/images/train/tomato_late_blight_77.jpg,data/raw/annotations/train/tomato_late_blight_77.png,98,tomato late blight,Tomato,6020
+data/raw/images/train/tomato_late_blight_78.jpg,data/raw/annotations/train/tomato_late_blight_78.png,98,tomato late blight,Tomato,6021
+data/raw/images/train/tomato_late_blight_8.jpg,data/raw/annotations/train/tomato_late_blight_8.png,98,tomato late blight,Tomato,6022
+data/raw/images/train/tomato_late_blight_81.jpg,data/raw/annotations/train/tomato_late_blight_81.png,98,tomato late blight,Tomato,6023
+data/raw/images/train/tomato_late_blight_83.jpg,data/raw/annotations/train/tomato_late_blight_83.png,98,tomato late blight,Tomato,6024
+data/raw/images/train/tomato_late_blight_84.jpg,data/raw/annotations/train/tomato_late_blight_84.png,98,tomato late blight,Tomato,6025
+data/raw/images/train/tomato_late_blight_86.jpg,data/raw/annotations/train/tomato_late_blight_86.png,98,tomato late blight,Tomato,6026
+data/raw/images/train/tomato_late_blight_90.jpg,data/raw/annotations/train/tomato_late_blight_90.png,98,tomato late blight,Tomato,6027
+data/raw/images/train/tomato_late_blight_98.jpg,data/raw/annotations/train/tomato_late_blight_98.png,98,tomato late blight,Tomato,6028
+data/raw/images/train/tomato_late_blight_google_0000.jpg,data/raw/annotations/train/tomato_late_blight_google_0000.png,98,tomato late blight,Tomato,6029
+data/raw/images/train/tomato_late_blight_google_0005.jpg,data/raw/annotations/train/tomato_late_blight_google_0005.png,98,tomato late blight,Tomato,6030
+data/raw/images/train/tomato_late_blight_google_0012.jpg,data/raw/annotations/train/tomato_late_blight_google_0012.png,98,tomato late blight,Tomato,6031
+data/raw/images/train/tomato_late_blight_google_0013.jpg,data/raw/annotations/train/tomato_late_blight_google_0013.png,98,tomato late blight,Tomato,6032
+data/raw/images/train/tomato_late_blight_google_0015.jpg,data/raw/annotations/train/tomato_late_blight_google_0015.png,98,tomato late blight,Tomato,6033
+data/raw/images/train/tomato_late_blight_google_0016.jpg,data/raw/annotations/train/tomato_late_blight_google_0016.png,98,tomato late blight,Tomato,6034
+data/raw/images/train/tomato_late_blight_google_0021.jpg,data/raw/annotations/train/tomato_late_blight_google_0021.png,98,tomato late blight,Tomato,6035
+data/raw/images/train/tomato_late_blight_google_0031.jpg,data/raw/annotations/train/tomato_late_blight_google_0031.png,98,tomato late blight,Tomato,6036
+data/raw/images/train/tomato_late_blight_google_0035.jpg,data/raw/annotations/train/tomato_late_blight_google_0035.png,98,tomato late blight,Tomato,6037
+data/raw/images/train/tomato_late_blight_google_0043.jpg,data/raw/annotations/train/tomato_late_blight_google_0043.png,98,tomato late blight,Tomato,6038
+data/raw/images/train/tomato_late_blight_google_0044.jpg,data/raw/annotations/train/tomato_late_blight_google_0044.png,98,tomato late blight,Tomato,6039
+data/raw/images/train/tomato_late_blight_google_0050.jpg,data/raw/annotations/train/tomato_late_blight_google_0050.png,98,tomato late blight,Tomato,6040
+data/raw/images/train/tomato_late_blight_google_0056.jpg,data/raw/annotations/train/tomato_late_blight_google_0056.png,98,tomato late blight,Tomato,6041
+data/raw/images/train/tomato_late_blight_google_0058.jpg,data/raw/annotations/train/tomato_late_blight_google_0058.png,98,tomato late blight,Tomato,6042
+data/raw/images/train/tomato_late_blight_google_0065.jpg,data/raw/annotations/train/tomato_late_blight_google_0065.png,98,tomato late blight,Tomato,6043
+data/raw/images/train/tomato_late_blight_google_0066.jpg,data/raw/annotations/train/tomato_late_blight_google_0066.png,98,tomato late blight,Tomato,6044
+data/raw/images/train/tomato_late_blight_google_0074.jpg,data/raw/annotations/train/tomato_late_blight_google_0074.png,98,tomato late blight,Tomato,6045
+data/raw/images/train/tomato_late_blight_google_0077.jpg,data/raw/annotations/train/tomato_late_blight_google_0077.png,98,tomato late blight,Tomato,6046
+data/raw/images/train/tomato_late_blight_google_0083.jpg,data/raw/annotations/train/tomato_late_blight_google_0083.png,98,tomato late blight,Tomato,6047
+data/raw/images/train/tomato_late_blight_google_0085.jpg,data/raw/annotations/train/tomato_late_blight_google_0085.png,98,tomato late blight,Tomato,6048
+data/raw/images/train/tomato_late_blight_google_0091.jpg,data/raw/annotations/train/tomato_late_blight_google_0091.png,98,tomato late blight,Tomato,6049
+data/raw/images/train/tomato_late_blight_google_0092.jpg,data/raw/annotations/train/tomato_late_blight_google_0092.png,98,tomato late blight,Tomato,6050
+data/raw/images/train/tomato_late_blight_google_0096.jpg,data/raw/annotations/train/tomato_late_blight_google_0096.png,98,tomato late blight,Tomato,6051
+data/raw/images/train/tomato_late_blight_google_0101.jpg,data/raw/annotations/train/tomato_late_blight_google_0101.png,98,tomato late blight,Tomato,6052
+data/raw/images/train/tomato_late_blight_google_0107.jpg,data/raw/annotations/train/tomato_late_blight_google_0107.png,98,tomato late blight,Tomato,6053
+data/raw/images/train/tomato_late_blight_google_0110.jpg,data/raw/annotations/train/tomato_late_blight_google_0110.png,98,tomato late blight,Tomato,6054
+data/raw/images/train/tomato_late_blight_google_0116.jpg,data/raw/annotations/train/tomato_late_blight_google_0116.png,98,tomato late blight,Tomato,6055
+data/raw/images/train/tomato_late_blight_google_0117.jpg,data/raw/annotations/train/tomato_late_blight_google_0117.png,98,tomato late blight,Tomato,6056
+data/raw/images/train/tomato_late_blight_google_0134.jpg,data/raw/annotations/train/tomato_late_blight_google_0134.png,98,tomato late blight,Tomato,6057
+data/raw/images/train/tomato_late_blight_google_0138.jpg,data/raw/annotations/train/tomato_late_blight_google_0138.png,98,tomato late blight,Tomato,6058
+data/raw/images/train/tomato_late_blight_google_0142.jpg,data/raw/annotations/train/tomato_late_blight_google_0142.png,98,tomato late blight,Tomato,6059
+data/raw/images/train/tomato_late_blight_google_0149.jpg,data/raw/annotations/train/tomato_late_blight_google_0149.png,98,tomato late blight,Tomato,6060
+data/raw/images/train/tomato_late_blight_google_0156.jpg,data/raw/annotations/train/tomato_late_blight_google_0156.png,98,tomato late blight,Tomato,6061
+data/raw/images/train/tomato_late_blight_google_0157.jpg,data/raw/annotations/train/tomato_late_blight_google_0157.png,98,tomato late blight,Tomato,6062
+data/raw/images/train/tomato_late_blight_google_0159.jpg,data/raw/annotations/train/tomato_late_blight_google_0159.png,98,tomato late blight,Tomato,6063
+data/raw/images/train/tomato_late_blight_google_0181.jpg,data/raw/annotations/train/tomato_late_blight_google_0181.png,98,tomato late blight,Tomato,6064
+data/raw/images/train/tomato_late_blight_google_0184.jpg,data/raw/annotations/train/tomato_late_blight_google_0184.png,98,tomato late blight,Tomato,6065
+data/raw/images/train/tomato_late_blight_google_0188.jpg,data/raw/annotations/train/tomato_late_blight_google_0188.png,98,tomato late blight,Tomato,6066
+data/raw/images/train/tomato_late_blight_google_0189.jpg,data/raw/annotations/train/tomato_late_blight_google_0189.png,98,tomato late blight,Tomato,6067
+data/raw/images/train/tomato_late_blight_google_0194.jpg,data/raw/annotations/train/tomato_late_blight_google_0194.png,98,tomato late blight,Tomato,6068
+data/raw/images/train/tomato_late_blight_google_0205.jpg,data/raw/annotations/train/tomato_late_blight_google_0205.png,98,tomato late blight,Tomato,6069
+data/raw/images/train/tomato_late_blight_google_0206.jpg,data/raw/annotations/train/tomato_late_blight_google_0206.png,98,tomato late blight,Tomato,6070
+data/raw/images/train/tomato_late_blight_google_0220.jpg,data/raw/annotations/train/tomato_late_blight_google_0220.png,98,tomato late blight,Tomato,6071
+data/raw/images/train/tomato_late_blight_google_0235.jpg,data/raw/annotations/train/tomato_late_blight_google_0235.png,98,tomato late blight,Tomato,6072
+data/raw/images/train/tomato_late_blight_google_0244.jpg,data/raw/annotations/train/tomato_late_blight_google_0244.png,98,tomato late blight,Tomato,6073
+data/raw/images/train/tomato_late_blight_google_0246.jpg,data/raw/annotations/train/tomato_late_blight_google_0246.png,98,tomato late blight,Tomato,6074
+data/raw/images/train/tomato_late_blight_google_0256.jpg,data/raw/annotations/train/tomato_late_blight_google_0256.png,98,tomato late blight,Tomato,6075
+data/raw/images/train/tomato_late_blight_google_0262.jpg,data/raw/annotations/train/tomato_late_blight_google_0262.png,98,tomato late blight,Tomato,6076
+data/raw/images/train/tomato_late_blight_google_0263.jpg,data/raw/annotations/train/tomato_late_blight_google_0263.png,98,tomato late blight,Tomato,6077
+data/raw/images/train/tomato_late_blight_google_0269.jpg,data/raw/annotations/train/tomato_late_blight_google_0269.png,98,tomato late blight,Tomato,6078
+data/raw/images/train/tomato_late_blight_google_0271.jpg,data/raw/annotations/train/tomato_late_blight_google_0271.png,98,tomato late blight,Tomato,6079
+data/raw/images/train/tomato_leaf_mold_12.jpg,data/raw/annotations/train/tomato_leaf_mold_12.png,99,tomato leaf mold,Tomato,6080
+data/raw/images/train/tomato_leaf_mold_13.jpg,data/raw/annotations/train/tomato_leaf_mold_13.png,99,tomato leaf mold,Tomato,6081
+data/raw/images/train/tomato_leaf_mold_136.jpg,data/raw/annotations/train/tomato_leaf_mold_136.png,99,tomato leaf mold,Tomato,6082
+data/raw/images/train/tomato_leaf_mold_137.jpg,data/raw/annotations/train/tomato_leaf_mold_137.png,99,tomato leaf mold,Tomato,6083
+data/raw/images/train/tomato_leaf_mold_14.jpg,data/raw/annotations/train/tomato_leaf_mold_14.png,99,tomato leaf mold,Tomato,6084
+data/raw/images/train/tomato_leaf_mold_140.jpg,data/raw/annotations/train/tomato_leaf_mold_140.png,99,tomato leaf mold,Tomato,6085
+data/raw/images/train/tomato_leaf_mold_142.jpg,data/raw/annotations/train/tomato_leaf_mold_142.png,99,tomato leaf mold,Tomato,6086
+data/raw/images/train/tomato_leaf_mold_143.jpg,data/raw/annotations/train/tomato_leaf_mold_143.png,99,tomato leaf mold,Tomato,6087
+data/raw/images/train/tomato_leaf_mold_152.jpg,data/raw/annotations/train/tomato_leaf_mold_152.png,99,tomato leaf mold,Tomato,6088
+data/raw/images/train/tomato_leaf_mold_154.jpg,data/raw/annotations/train/tomato_leaf_mold_154.png,99,tomato leaf mold,Tomato,6089
+data/raw/images/train/tomato_leaf_mold_155.jpg,data/raw/annotations/train/tomato_leaf_mold_155.png,99,tomato leaf mold,Tomato,6090
+data/raw/images/train/tomato_leaf_mold_160.jpg,data/raw/annotations/train/tomato_leaf_mold_160.png,99,tomato leaf mold,Tomato,6091
+data/raw/images/train/tomato_leaf_mold_161.jpg,data/raw/annotations/train/tomato_leaf_mold_161.png,99,tomato leaf mold,Tomato,6092
+data/raw/images/train/tomato_leaf_mold_164.jpg,data/raw/annotations/train/tomato_leaf_mold_164.png,99,tomato leaf mold,Tomato,6093
+data/raw/images/train/tomato_leaf_mold_166.jpg,data/raw/annotations/train/tomato_leaf_mold_166.png,99,tomato leaf mold,Tomato,6094
+data/raw/images/train/tomato_leaf_mold_169.jpg,data/raw/annotations/train/tomato_leaf_mold_169.png,99,tomato leaf mold,Tomato,6095
+data/raw/images/train/tomato_leaf_mold_17.jpg,data/raw/annotations/train/tomato_leaf_mold_17.png,99,tomato leaf mold,Tomato,6096
+data/raw/images/train/tomato_leaf_mold_170.jpg,data/raw/annotations/train/tomato_leaf_mold_170.png,99,tomato leaf mold,Tomato,6097
+data/raw/images/train/tomato_leaf_mold_171.jpg,data/raw/annotations/train/tomato_leaf_mold_171.png,99,tomato leaf mold,Tomato,6098
+data/raw/images/train/tomato_leaf_mold_172.jpg,data/raw/annotations/train/tomato_leaf_mold_172.png,99,tomato leaf mold,Tomato,6099
+data/raw/images/train/tomato_leaf_mold_173.jpg,data/raw/annotations/train/tomato_leaf_mold_173.png,99,tomato leaf mold,Tomato,6100
+data/raw/images/train/tomato_leaf_mold_174.jpg,data/raw/annotations/train/tomato_leaf_mold_174.png,99,tomato leaf mold,Tomato,6101
+data/raw/images/train/tomato_leaf_mold_175.jpg,data/raw/annotations/train/tomato_leaf_mold_175.png,99,tomato leaf mold,Tomato,6102
+data/raw/images/train/tomato_leaf_mold_178.jpg,data/raw/annotations/train/tomato_leaf_mold_178.png,99,tomato leaf mold,Tomato,6103
+data/raw/images/train/tomato_leaf_mold_18.jpg,data/raw/annotations/train/tomato_leaf_mold_18.png,99,tomato leaf mold,Tomato,6104
+data/raw/images/train/tomato_leaf_mold_180.jpg,data/raw/annotations/train/tomato_leaf_mold_180.png,99,tomato leaf mold,Tomato,6105
+data/raw/images/train/tomato_leaf_mold_181.jpg,data/raw/annotations/train/tomato_leaf_mold_181.png,99,tomato leaf mold,Tomato,6106
+data/raw/images/train/tomato_leaf_mold_184.jpg,data/raw/annotations/train/tomato_leaf_mold_184.png,99,tomato leaf mold,Tomato,6107
+data/raw/images/train/tomato_leaf_mold_189.jpg,data/raw/annotations/train/tomato_leaf_mold_189.png,99,tomato leaf mold,Tomato,6108
+data/raw/images/train/tomato_leaf_mold_195.jpg,data/raw/annotations/train/tomato_leaf_mold_195.png,99,tomato leaf mold,Tomato,6109
+data/raw/images/train/tomato_leaf_mold_20.jpg,data/raw/annotations/train/tomato_leaf_mold_20.png,99,tomato leaf mold,Tomato,6110
+data/raw/images/train/tomato_leaf_mold_204.jpg,data/raw/annotations/train/tomato_leaf_mold_204.png,99,tomato leaf mold,Tomato,6111
+data/raw/images/train/tomato_leaf_mold_207.jpg,data/raw/annotations/train/tomato_leaf_mold_207.png,99,tomato leaf mold,Tomato,6112
+data/raw/images/train/tomato_leaf_mold_208.jpg,data/raw/annotations/train/tomato_leaf_mold_208.png,99,tomato leaf mold,Tomato,6113
+data/raw/images/train/tomato_leaf_mold_209.jpg,data/raw/annotations/train/tomato_leaf_mold_209.png,99,tomato leaf mold,Tomato,6114
+data/raw/images/train/tomato_leaf_mold_21.jpg,data/raw/annotations/train/tomato_leaf_mold_21.png,99,tomato leaf mold,Tomato,6115
+data/raw/images/train/tomato_leaf_mold_210.jpg,data/raw/annotations/train/tomato_leaf_mold_210.png,99,tomato leaf mold,Tomato,6116
+data/raw/images/train/tomato_leaf_mold_211.jpg,data/raw/annotations/train/tomato_leaf_mold_211.png,99,tomato leaf mold,Tomato,6117
+data/raw/images/train/tomato_leaf_mold_215.jpg,data/raw/annotations/train/tomato_leaf_mold_215.png,99,tomato leaf mold,Tomato,6118
+data/raw/images/train/tomato_leaf_mold_216.jpg,data/raw/annotations/train/tomato_leaf_mold_216.png,99,tomato leaf mold,Tomato,6119
+data/raw/images/train/tomato_leaf_mold_217.jpg,data/raw/annotations/train/tomato_leaf_mold_217.png,99,tomato leaf mold,Tomato,6120
+data/raw/images/train/tomato_leaf_mold_219.jpg,data/raw/annotations/train/tomato_leaf_mold_219.png,99,tomato leaf mold,Tomato,6121
+data/raw/images/train/tomato_leaf_mold_22.jpg,data/raw/annotations/train/tomato_leaf_mold_22.png,99,tomato leaf mold,Tomato,6122
+data/raw/images/train/tomato_leaf_mold_224.jpg,data/raw/annotations/train/tomato_leaf_mold_224.png,99,tomato leaf mold,Tomato,6123
+data/raw/images/train/tomato_leaf_mold_227.jpg,data/raw/annotations/train/tomato_leaf_mold_227.png,99,tomato leaf mold,Tomato,6124
+data/raw/images/train/tomato_leaf_mold_23.jpg,data/raw/annotations/train/tomato_leaf_mold_23.png,99,tomato leaf mold,Tomato,6125
+data/raw/images/train/tomato_leaf_mold_236.jpg,data/raw/annotations/train/tomato_leaf_mold_236.png,99,tomato leaf mold,Tomato,6126
+data/raw/images/train/tomato_leaf_mold_24.jpg,data/raw/annotations/train/tomato_leaf_mold_24.png,99,tomato leaf mold,Tomato,6127
+data/raw/images/train/tomato_leaf_mold_240.jpg,data/raw/annotations/train/tomato_leaf_mold_240.png,99,tomato leaf mold,Tomato,6128
+data/raw/images/train/tomato_leaf_mold_241.jpg,data/raw/annotations/train/tomato_leaf_mold_241.png,99,tomato leaf mold,Tomato,6129
+data/raw/images/train/tomato_leaf_mold_248.jpg,data/raw/annotations/train/tomato_leaf_mold_248.png,99,tomato leaf mold,Tomato,6130
+data/raw/images/train/tomato_leaf_mold_262.jpg,data/raw/annotations/train/tomato_leaf_mold_262.png,99,tomato leaf mold,Tomato,6131
+data/raw/images/train/tomato_leaf_mold_266.jpg,data/raw/annotations/train/tomato_leaf_mold_266.png,99,tomato leaf mold,Tomato,6132
+data/raw/images/train/tomato_leaf_mold_271.jpg,data/raw/annotations/train/tomato_leaf_mold_271.png,99,tomato leaf mold,Tomato,6133
+data/raw/images/train/tomato_leaf_mold_281.jpg,data/raw/annotations/train/tomato_leaf_mold_281.png,99,tomato leaf mold,Tomato,6134
+data/raw/images/train/tomato_leaf_mold_282.jpg,data/raw/annotations/train/tomato_leaf_mold_282.png,99,tomato leaf mold,Tomato,6135
+data/raw/images/train/tomato_leaf_mold_30.jpg,data/raw/annotations/train/tomato_leaf_mold_30.png,99,tomato leaf mold,Tomato,6136
+data/raw/images/train/tomato_leaf_mold_35.jpg,data/raw/annotations/train/tomato_leaf_mold_35.png,99,tomato leaf mold,Tomato,6137
+data/raw/images/train/tomato_leaf_mold_38.jpg,data/raw/annotations/train/tomato_leaf_mold_38.png,99,tomato leaf mold,Tomato,6138
+data/raw/images/train/tomato_leaf_mold_41.jpg,data/raw/annotations/train/tomato_leaf_mold_41.png,99,tomato leaf mold,Tomato,6139
+data/raw/images/train/tomato_leaf_mold_45.jpg,data/raw/annotations/train/tomato_leaf_mold_45.png,99,tomato leaf mold,Tomato,6140
+data/raw/images/train/tomato_leaf_mold_47.jpg,data/raw/annotations/train/tomato_leaf_mold_47.png,99,tomato leaf mold,Tomato,6141
+data/raw/images/train/tomato_leaf_mold_48.jpg,data/raw/annotations/train/tomato_leaf_mold_48.png,99,tomato leaf mold,Tomato,6142
+data/raw/images/train/tomato_leaf_mold_5.jpg,data/raw/annotations/train/tomato_leaf_mold_5.png,99,tomato leaf mold,Tomato,6143
+data/raw/images/train/tomato_leaf_mold_50.jpg,data/raw/annotations/train/tomato_leaf_mold_50.png,99,tomato leaf mold,Tomato,6144
+data/raw/images/train/tomato_leaf_mold_58.jpg,data/raw/annotations/train/tomato_leaf_mold_58.png,99,tomato leaf mold,Tomato,6145
+data/raw/images/train/tomato_leaf_mold_60.jpg,data/raw/annotations/train/tomato_leaf_mold_60.png,99,tomato leaf mold,Tomato,6146
+data/raw/images/train/tomato_leaf_mold_63.jpg,data/raw/annotations/train/tomato_leaf_mold_63.png,99,tomato leaf mold,Tomato,6147
+data/raw/images/train/tomato_leaf_mold_64.jpg,data/raw/annotations/train/tomato_leaf_mold_64.png,99,tomato leaf mold,Tomato,6148
+data/raw/images/train/tomato_leaf_mold_71.jpg,data/raw/annotations/train/tomato_leaf_mold_71.png,99,tomato leaf mold,Tomato,6149
+data/raw/images/train/tomato_leaf_mold_74.jpg,data/raw/annotations/train/tomato_leaf_mold_74.png,99,tomato leaf mold,Tomato,6150
+data/raw/images/train/tomato_leaf_mold_77.jpg,data/raw/annotations/train/tomato_leaf_mold_77.png,99,tomato leaf mold,Tomato,6151
+data/raw/images/train/tomato_leaf_mold_88.jpg,data/raw/annotations/train/tomato_leaf_mold_88.png,99,tomato leaf mold,Tomato,6152
+data/raw/images/train/tomato_leaf_mold_89.jpg,data/raw/annotations/train/tomato_leaf_mold_89.png,99,tomato leaf mold,Tomato,6153
+data/raw/images/train/tomato_leaf_mold_9.jpg,data/raw/annotations/train/tomato_leaf_mold_9.png,99,tomato leaf mold,Tomato,6154
+data/raw/images/train/tomato_leaf_mold_91.jpg,data/raw/annotations/train/tomato_leaf_mold_91.png,99,tomato leaf mold,Tomato,6155
+data/raw/images/train/tomato_leaf_mold_92.jpg,data/raw/annotations/train/tomato_leaf_mold_92.png,99,tomato leaf mold,Tomato,6156
+data/raw/images/train/tomato_leaf_mold_94.jpg,data/raw/annotations/train/tomato_leaf_mold_94.png,99,tomato leaf mold,Tomato,6157
+data/raw/images/train/tomato_leaf_mold_google_0006.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0006.png,99,tomato leaf mold,Tomato,6158
+data/raw/images/train/tomato_leaf_mold_google_0019.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0019.png,99,tomato leaf mold,Tomato,6159
+data/raw/images/train/tomato_leaf_mold_google_0020.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0020.png,99,tomato leaf mold,Tomato,6160
+data/raw/images/train/tomato_leaf_mold_google_0028.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0028.png,99,tomato leaf mold,Tomato,6161
+data/raw/images/train/tomato_leaf_mold_google_0030.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0030.png,99,tomato leaf mold,Tomato,6162
+data/raw/images/train/tomato_leaf_mold_google_0032.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0032.png,99,tomato leaf mold,Tomato,6163
+data/raw/images/train/tomato_leaf_mold_google_0036.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0036.png,99,tomato leaf mold,Tomato,6164
+data/raw/images/train/tomato_leaf_mold_google_0042.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0042.png,99,tomato leaf mold,Tomato,6165
+data/raw/images/train/tomato_leaf_mold_google_0054.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0054.png,99,tomato leaf mold,Tomato,6166
+data/raw/images/train/tomato_leaf_mold_google_0063.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0063.png,99,tomato leaf mold,Tomato,6167
+data/raw/images/train/tomato_leaf_mold_google_0067.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0067.png,99,tomato leaf mold,Tomato,6168
+data/raw/images/train/tomato_leaf_mold_google_0083.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0083.png,99,tomato leaf mold,Tomato,6169
+data/raw/images/train/tomato_leaf_mold_google_0104.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0104.png,99,tomato leaf mold,Tomato,6170
+data/raw/images/train/tomato_leaf_mold_google_0110.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0110.png,100,tomato leaf mold,Tomato,6171
+data/raw/images/train/tomato_leaf_mold_google_0122.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0122.png,99,tomato leaf mold,Tomato,6172
+data/raw/images/train/tomato_leaf_mold_google_0129.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0129.png,99,tomato leaf mold,Tomato,6173
+data/raw/images/train/tomato_leaf_mold_google_0142.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0142.png,99,tomato leaf mold,Tomato,6174
+data/raw/images/train/tomato_leaf_mold_google_0185.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0185.png,99,tomato leaf mold,Tomato,6175
+data/raw/images/train/tomato_leaf_mold_google_0216.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0216.png,99,tomato leaf mold,Tomato,6176
+data/raw/images/train/tomato_leaf_mold_google_0220.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0220.png,99,tomato leaf mold,Tomato,6177
+data/raw/images/train/tomato_leaf_mold_google_0222.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0222.png,99,tomato leaf mold,Tomato,6178
+data/raw/images/train/tomato_leaf_mold_google_0226.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0226.png,99,tomato leaf mold,Tomato,6179
+data/raw/images/train/tomato_leaf_mold_google_0260.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0260.png,99,tomato leaf mold,Tomato,6180
+data/raw/images/train/tomato_leaf_mold_google_0277.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0277.png,99,tomato leaf mold,Tomato,6181
+data/raw/images/train/tomato_leaf_mold_google_0282.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0282.png,99,tomato leaf mold,Tomato,6182
+data/raw/images/train/tomato_leaf_mold_google_0284.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0284.png,99,tomato leaf mold,Tomato,6183
+data/raw/images/train/tomato_leaf_mold_google_0286.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0286.png,99,tomato leaf mold,Tomato,6184
+data/raw/images/train/tomato_leaf_mold_google_0293.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0293.png,99,tomato leaf mold,Tomato,6185
+data/raw/images/train/tomato_leaf_mold_google_0304.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0304.png,99,tomato leaf mold,Tomato,6186
+data/raw/images/train/tomato_leaf_mold_google_0308.jpg,data/raw/annotations/train/tomato_leaf_mold_google_0308.png,99,tomato leaf mold,Tomato,6187
+data/raw/images/train/tomato_mosaic_virus_112.jpg,data/raw/annotations/train/tomato_mosaic_virus_112.png,100,tomato mosaic virus,Tomato,6188
+data/raw/images/train/tomato_mosaic_virus_117.jpg,data/raw/annotations/train/tomato_mosaic_virus_117.png,100,tomato mosaic virus,Tomato,6189
+data/raw/images/train/tomato_mosaic_virus_125.jpg,data/raw/annotations/train/tomato_mosaic_virus_125.png,100,tomato mosaic virus,Tomato,6190
+data/raw/images/train/tomato_mosaic_virus_13.jpg,data/raw/annotations/train/tomato_mosaic_virus_13.png,100,tomato mosaic virus,Tomato,6191
+data/raw/images/train/tomato_mosaic_virus_132.jpg,data/raw/annotations/train/tomato_mosaic_virus_132.png,100,tomato mosaic virus,Tomato,6192
+data/raw/images/train/tomato_mosaic_virus_147.jpg,data/raw/annotations/train/tomato_mosaic_virus_147.png,100,tomato mosaic virus,Tomato,6193
+data/raw/images/train/tomato_mosaic_virus_152.jpg,data/raw/annotations/train/tomato_mosaic_virus_152.png,100,tomato mosaic virus,Tomato,6194
+data/raw/images/train/tomato_mosaic_virus_154.jpg,data/raw/annotations/train/tomato_mosaic_virus_154.png,100,tomato mosaic virus,Tomato,6195
+data/raw/images/train/tomato_mosaic_virus_173.jpg,data/raw/annotations/train/tomato_mosaic_virus_173.png,100,tomato mosaic virus,Tomato,6196
+data/raw/images/train/tomato_mosaic_virus_184.jpg,data/raw/annotations/train/tomato_mosaic_virus_184.png,100,tomato mosaic virus,Tomato,6197
+data/raw/images/train/tomato_mosaic_virus_2.jpg,data/raw/annotations/train/tomato_mosaic_virus_2.png,100,tomato mosaic virus,Tomato,6198
+data/raw/images/train/tomato_mosaic_virus_228.jpg,data/raw/annotations/train/tomato_mosaic_virus_228.png,100,tomato mosaic virus,Tomato,6199
+data/raw/images/train/tomato_mosaic_virus_23.jpg,data/raw/annotations/train/tomato_mosaic_virus_23.png,100,tomato mosaic virus,Tomato,6200
+data/raw/images/train/tomato_mosaic_virus_230.jpg,data/raw/annotations/train/tomato_mosaic_virus_230.png,100,tomato mosaic virus,Tomato,6201
+data/raw/images/train/tomato_mosaic_virus_24.jpg,data/raw/annotations/train/tomato_mosaic_virus_24.png,100,tomato mosaic virus,Tomato,6202
+data/raw/images/train/tomato_mosaic_virus_249.jpg,data/raw/annotations/train/tomato_mosaic_virus_249.png,100,tomato mosaic virus,Tomato,6203
+data/raw/images/train/tomato_mosaic_virus_28.jpg,data/raw/annotations/train/tomato_mosaic_virus_28.png,100,tomato mosaic virus,Tomato,6204
+data/raw/images/train/tomato_mosaic_virus_32.jpg,data/raw/annotations/train/tomato_mosaic_virus_32.png,100,tomato mosaic virus,Tomato,6205
+data/raw/images/train/tomato_mosaic_virus_35.jpg,data/raw/annotations/train/tomato_mosaic_virus_35.png,100,tomato mosaic virus,Tomato,6206
+data/raw/images/train/tomato_mosaic_virus_4.jpg,data/raw/annotations/train/tomato_mosaic_virus_4.png,100,tomato mosaic virus,Tomato,6207
+data/raw/images/train/tomato_mosaic_virus_5.jpg,data/raw/annotations/train/tomato_mosaic_virus_5.png,100,tomato mosaic virus,Tomato,6208
+data/raw/images/train/tomato_mosaic_virus_google_0005.jpg,data/raw/annotations/train/tomato_mosaic_virus_google_0005.png,100,tomato mosaic virus,Tomato,6209
+data/raw/images/train/tomato_mosaic_virus_google_0008.jpg,data/raw/annotations/train/tomato_mosaic_virus_google_0008.png,100,tomato mosaic virus,Tomato,6210
+data/raw/images/train/tomato_mosaic_virus_google_0009.jpg,data/raw/annotations/train/tomato_mosaic_virus_google_0009.png,100,tomato mosaic virus,Tomato,6211
+data/raw/images/train/tomato_mosaic_virus_google_0021.jpg,data/raw/annotations/train/tomato_mosaic_virus_google_0021.png,100,tomato mosaic virus,Tomato,6212
+data/raw/images/train/tomato_mosaic_virus_google_0022.jpg,data/raw/annotations/train/tomato_mosaic_virus_google_0022.png,100,tomato mosaic virus,Tomato,6213
+data/raw/images/train/tomato_mosaic_virus_google_0045.jpg,data/raw/annotations/train/tomato_mosaic_virus_google_0045.png,100,tomato mosaic virus,Tomato,6214
+data/raw/images/train/tomato_mosaic_virus_google_0046.jpg,data/raw/annotations/train/tomato_mosaic_virus_google_0046.png,100,tomato mosaic virus,Tomato,6215
+data/raw/images/train/tomato_mosaic_virus_google_0063.jpg,data/raw/annotations/train/tomato_mosaic_virus_google_0063.png,100,tomato mosaic virus,Tomato,6216
+data/raw/images/train/tomato_mosaic_virus_google_0066.jpg,data/raw/annotations/train/tomato_mosaic_virus_google_0066.png,100,tomato mosaic virus,Tomato,6217
+data/raw/images/train/tomato_mosaic_virus_google_0070.jpg,data/raw/annotations/train/tomato_mosaic_virus_google_0070.png,100,tomato mosaic virus,Tomato,6218
+data/raw/images/train/tomato_mosaic_virus_google_0073.jpg,data/raw/annotations/train/tomato_mosaic_virus_google_0073.png,100,tomato mosaic virus,Tomato,6219
+data/raw/images/train/tomato_mosaic_virus_google_0077.jpg,data/raw/annotations/train/tomato_mosaic_virus_google_0077.png,100,tomato mosaic virus,Tomato,6220
+data/raw/images/train/tomato_mosaic_virus_google_0083.jpg,data/raw/annotations/train/tomato_mosaic_virus_google_0083.png,100,tomato mosaic virus,Tomato,6221
+data/raw/images/train/tomato_mosaic_virus_google_0092.jpg,data/raw/annotations/train/tomato_mosaic_virus_google_0092.png,100,tomato mosaic virus,Tomato,6222
+data/raw/images/train/tomato_mosaic_virus_google_0093.jpg,data/raw/annotations/train/tomato_mosaic_virus_google_0093.png,100,tomato mosaic virus,Tomato,6223
+data/raw/images/train/tomato_mosaic_virus_google_0106.jpg,data/raw/annotations/train/tomato_mosaic_virus_google_0106.png,100,tomato mosaic virus,Tomato,6224
+data/raw/images/train/tomato_mosaic_virus_google_0117.jpg,data/raw/annotations/train/tomato_mosaic_virus_google_0117.png,100,tomato mosaic virus,Tomato,6225
+data/raw/images/train/tomato_mosaic_virus_google_0131.jpg,data/raw/annotations/train/tomato_mosaic_virus_google_0131.png,100,tomato mosaic virus,Tomato,6226
+data/raw/images/train/tomato_mosaic_virus_google_0136.jpg,data/raw/annotations/train/tomato_mosaic_virus_google_0136.png,100,tomato mosaic virus,Tomato,6227
+data/raw/images/train/tomato_mosaic_virus_google_0142.jpg,data/raw/annotations/train/tomato_mosaic_virus_google_0142.png,100,tomato mosaic virus,Tomato,6228
+data/raw/images/train/tomato_mosaic_virus_google_0164.jpg,data/raw/annotations/train/tomato_mosaic_virus_google_0164.png,100,tomato mosaic virus,Tomato,6229
+data/raw/images/train/tomato_mosaic_virus_google_0190.jpg,data/raw/annotations/train/tomato_mosaic_virus_google_0190.png,100,tomato mosaic virus,Tomato,6230
+data/raw/images/train/tomato_septoria_leaf_spot_13.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_13.png,101,tomato septoria leaf spot,Tomato,6231
+data/raw/images/train/tomato_septoria_leaf_spot_155.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_155.png,101,tomato septoria leaf spot,Tomato,6232
+data/raw/images/train/tomato_septoria_leaf_spot_16.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_16.png,101,tomato septoria leaf spot,Tomato,6233
+data/raw/images/train/tomato_septoria_leaf_spot_17.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_17.png,101,tomato septoria leaf spot,Tomato,6234
+data/raw/images/train/tomato_septoria_leaf_spot_174.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_174.png,101,tomato septoria leaf spot,Tomato,6235
+data/raw/images/train/tomato_septoria_leaf_spot_2.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_2.png,101,tomato septoria leaf spot,Tomato,6236
+data/raw/images/train/tomato_septoria_leaf_spot_205.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_205.png,101,tomato septoria leaf spot,Tomato,6237
+data/raw/images/train/tomato_septoria_leaf_spot_23.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_23.png,101,tomato septoria leaf spot,Tomato,6238
+data/raw/images/train/tomato_septoria_leaf_spot_24.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_24.png,101,tomato septoria leaf spot,Tomato,6239
+data/raw/images/train/tomato_septoria_leaf_spot_241.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_241.png,101,tomato septoria leaf spot,Tomato,6240
+data/raw/images/train/tomato_septoria_leaf_spot_25.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_25.png,101,tomato septoria leaf spot,Tomato,6241
+data/raw/images/train/tomato_septoria_leaf_spot_26.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_26.png,101,tomato septoria leaf spot,Tomato,6242
+data/raw/images/train/tomato_septoria_leaf_spot_28.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_28.png,101,tomato septoria leaf spot,Tomato,6243
+data/raw/images/train/tomato_septoria_leaf_spot_32.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_32.png,101,tomato septoria leaf spot,Tomato,6244
+data/raw/images/train/tomato_septoria_leaf_spot_34.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_34.png,101,tomato septoria leaf spot,Tomato,6245
+data/raw/images/train/tomato_septoria_leaf_spot_37.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_37.png,101,tomato septoria leaf spot,Tomato,6246
+data/raw/images/train/tomato_septoria_leaf_spot_4.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_4.png,101,tomato septoria leaf spot,Tomato,6247
+data/raw/images/train/tomato_septoria_leaf_spot_49.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_49.png,101,tomato septoria leaf spot,Tomato,6248
+data/raw/images/train/tomato_septoria_leaf_spot_5.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_5.png,101,tomato septoria leaf spot,Tomato,6249
+data/raw/images/train/tomato_septoria_leaf_spot_6.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_6.png,101,tomato septoria leaf spot,Tomato,6250
+data/raw/images/train/tomato_septoria_leaf_spot_66.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_66.png,101,tomato septoria leaf spot,Tomato,6251
+data/raw/images/train/tomato_septoria_leaf_spot_7.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_7.png,101,tomato septoria leaf spot,Tomato,6252
+data/raw/images/train/tomato_septoria_leaf_spot_77.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_77.png,101,tomato septoria leaf spot,Tomato,6253
+data/raw/images/train/tomato_septoria_leaf_spot_88.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_88.png,101,tomato septoria leaf spot,Tomato,6254
+data/raw/images/train/tomato_septoria_leaf_spot_google_0000.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0000.png,101,tomato septoria leaf spot,Tomato,6255
+data/raw/images/train/tomato_septoria_leaf_spot_google_0001.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0001.png,101,tomato septoria leaf spot,Tomato,6256
+data/raw/images/train/tomato_septoria_leaf_spot_google_0002.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0002.png,101,tomato septoria leaf spot,Tomato,6257
+data/raw/images/train/tomato_septoria_leaf_spot_google_0004.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0004.png,101,tomato septoria leaf spot,Tomato,6258
+data/raw/images/train/tomato_septoria_leaf_spot_google_0005.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0005.png,101,tomato septoria leaf spot,Tomato,6259
+data/raw/images/train/tomato_septoria_leaf_spot_google_0007.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0007.png,101,tomato septoria leaf spot,Tomato,6260
+data/raw/images/train/tomato_septoria_leaf_spot_google_0010.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0010.png,101,tomato septoria leaf spot,Tomato,6261
+data/raw/images/train/tomato_septoria_leaf_spot_google_0012.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0012.png,101,tomato septoria leaf spot,Tomato,6262
+data/raw/images/train/tomato_septoria_leaf_spot_google_0013.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0013.png,101,tomato septoria leaf spot,Tomato,6263
+data/raw/images/train/tomato_septoria_leaf_spot_google_0014.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0014.png,101,tomato septoria leaf spot,Tomato,6264
+data/raw/images/train/tomato_septoria_leaf_spot_google_0015.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0015.png,101,tomato septoria leaf spot,Tomato,6265
+data/raw/images/train/tomato_septoria_leaf_spot_google_0016.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0016.png,101,tomato septoria leaf spot,Tomato,6266
+data/raw/images/train/tomato_septoria_leaf_spot_google_0018.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0018.png,101,tomato septoria leaf spot,Tomato,6267
+data/raw/images/train/tomato_septoria_leaf_spot_google_0020.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0020.png,101,tomato septoria leaf spot,Tomato,6268
+data/raw/images/train/tomato_septoria_leaf_spot_google_0030.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0030.png,101,tomato septoria leaf spot,Tomato,6269
+data/raw/images/train/tomato_septoria_leaf_spot_google_0035.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0035.png,101,tomato septoria leaf spot,Tomato,6270
+data/raw/images/train/tomato_septoria_leaf_spot_google_0036.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0036.png,101,tomato septoria leaf spot,Tomato,6271
+data/raw/images/train/tomato_septoria_leaf_spot_google_0037.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0037.png,101,tomato septoria leaf spot,Tomato,6272
+data/raw/images/train/tomato_septoria_leaf_spot_google_0038.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0038.png,101,tomato septoria leaf spot,Tomato,6273
+data/raw/images/train/tomato_septoria_leaf_spot_google_0039.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0039.png,101,tomato septoria leaf spot,Tomato,6274
+data/raw/images/train/tomato_septoria_leaf_spot_google_0042.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0042.png,101,tomato septoria leaf spot,Tomato,6275
+data/raw/images/train/tomato_septoria_leaf_spot_google_0043.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0043.png,101,tomato septoria leaf spot,Tomato,6276
+data/raw/images/train/tomato_septoria_leaf_spot_google_0044.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0044.png,101,tomato septoria leaf spot,Tomato,6277
+data/raw/images/train/tomato_septoria_leaf_spot_google_0050.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0050.png,101,tomato septoria leaf spot,Tomato,6278
+data/raw/images/train/tomato_septoria_leaf_spot_google_0052.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0052.png,101,tomato septoria leaf spot,Tomato,6279
+data/raw/images/train/tomato_septoria_leaf_spot_google_0058.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0058.png,101,tomato septoria leaf spot,Tomato,6280
+data/raw/images/train/tomato_septoria_leaf_spot_google_0059.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0059.png,101,tomato septoria leaf spot,Tomato,6281
+data/raw/images/train/tomato_septoria_leaf_spot_google_0065.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0065.png,101,tomato septoria leaf spot,Tomato,6282
+data/raw/images/train/tomato_septoria_leaf_spot_google_0068.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0068.png,101,tomato septoria leaf spot,Tomato,6283
+data/raw/images/train/tomato_septoria_leaf_spot_google_0069.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0069.png,101,tomato septoria leaf spot,Tomato,6284
+data/raw/images/train/tomato_septoria_leaf_spot_google_0072.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0072.png,101,tomato septoria leaf spot,Tomato,6285
+data/raw/images/train/tomato_septoria_leaf_spot_google_0074.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0074.png,101,tomato septoria leaf spot,Tomato,6286
+data/raw/images/train/tomato_septoria_leaf_spot_google_0077.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0077.png,101,tomato septoria leaf spot,Tomato,6287
+data/raw/images/train/tomato_septoria_leaf_spot_google_0078.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0078.png,101,tomato septoria leaf spot,Tomato,6288
+data/raw/images/train/tomato_septoria_leaf_spot_google_0084.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0084.png,101,tomato septoria leaf spot,Tomato,6289
+data/raw/images/train/tomato_septoria_leaf_spot_google_0086.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0086.png,101,tomato septoria leaf spot,Tomato,6290
+data/raw/images/train/tomato_septoria_leaf_spot_google_0089.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0089.png,101,tomato septoria leaf spot,Tomato,6291
+data/raw/images/train/tomato_septoria_leaf_spot_google_0091.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0091.png,101,tomato septoria leaf spot,Tomato,6292
+data/raw/images/train/tomato_septoria_leaf_spot_google_0093.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0093.png,101,tomato septoria leaf spot,Tomato,6293
+data/raw/images/train/tomato_septoria_leaf_spot_google_0097.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0097.png,101,tomato septoria leaf spot,Tomato,6294
+data/raw/images/train/tomato_septoria_leaf_spot_google_0098.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0098.png,101,tomato septoria leaf spot,Tomato,6295
+data/raw/images/train/tomato_septoria_leaf_spot_google_0113.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0113.png,101,tomato septoria leaf spot,Tomato,6296
+data/raw/images/train/tomato_septoria_leaf_spot_google_0119.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0119.png,101,tomato septoria leaf spot,Tomato,6297
+data/raw/images/train/tomato_septoria_leaf_spot_google_0132.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0132.png,101,tomato septoria leaf spot,Tomato,6298
+data/raw/images/train/tomato_septoria_leaf_spot_google_0133.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0133.png,101,tomato septoria leaf spot,Tomato,6299
+data/raw/images/train/tomato_septoria_leaf_spot_google_0137.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0137.png,101,tomato septoria leaf spot,Tomato,6300
+data/raw/images/train/tomato_septoria_leaf_spot_google_0140.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0140.png,101,tomato septoria leaf spot,Tomato,6301
+data/raw/images/train/tomato_septoria_leaf_spot_google_0141.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0141.png,101,tomato septoria leaf spot,Tomato,6302
+data/raw/images/train/tomato_septoria_leaf_spot_google_0148.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0148.png,101,tomato septoria leaf spot,Tomato,6303
+data/raw/images/train/tomato_septoria_leaf_spot_google_0149.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0149.png,101,tomato septoria leaf spot,Tomato,6304
+data/raw/images/train/tomato_septoria_leaf_spot_google_0153.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0153.png,101,tomato septoria leaf spot,Tomato,6305
+data/raw/images/train/tomato_septoria_leaf_spot_google_0155.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0155.png,101,tomato septoria leaf spot,Tomato,6306
+data/raw/images/train/tomato_septoria_leaf_spot_google_0156.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0156.png,101,tomato septoria leaf spot,Tomato,6307
+data/raw/images/train/tomato_septoria_leaf_spot_google_0157.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0157.png,101,tomato septoria leaf spot,Tomato,6308
+data/raw/images/train/tomato_septoria_leaf_spot_google_0158.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0158.png,101,tomato septoria leaf spot,Tomato,6309
+data/raw/images/train/tomato_septoria_leaf_spot_google_0191.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0191.png,101,tomato septoria leaf spot,Tomato,6310
+data/raw/images/train/tomato_septoria_leaf_spot_google_0194.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0194.png,101,tomato septoria leaf spot,Tomato,6311
+data/raw/images/train/tomato_septoria_leaf_spot_google_0195.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0195.png,101,tomato septoria leaf spot,Tomato,6312
+data/raw/images/train/tomato_septoria_leaf_spot_google_0201.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0201.png,101,tomato septoria leaf spot,Tomato,6313
+data/raw/images/train/tomato_septoria_leaf_spot_google_0204.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0204.png,101,tomato septoria leaf spot,Tomato,6314
+data/raw/images/train/tomato_septoria_leaf_spot_google_0217.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0217.png,101,tomato septoria leaf spot,Tomato,6315
+data/raw/images/train/tomato_septoria_leaf_spot_google_0223.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0223.png,101,tomato septoria leaf spot,Tomato,6316
+data/raw/images/train/tomato_septoria_leaf_spot_google_0224.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0224.png,101,tomato septoria leaf spot,Tomato,6317
+data/raw/images/train/tomato_septoria_leaf_spot_google_0257.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0257.png,101,tomato septoria leaf spot,Tomato,6318
+data/raw/images/train/tomato_septoria_leaf_spot_google_0261.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0261.png,101,tomato septoria leaf spot,Tomato,6319
+data/raw/images/train/tomato_septoria_leaf_spot_google_0272.jpg,data/raw/annotations/train/tomato_septoria_leaf_spot_google_0272.png,101,tomato septoria leaf spot,Tomato,6320
+data/raw/images/train/tomato_yellow_leaf_curl_virus_1.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_1.png,102,tomato yellow leaf curl virus,Tomato,6321
+data/raw/images/train/tomato_yellow_leaf_curl_virus_10.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_10.png,102,tomato yellow leaf curl virus,Tomato,6322
+data/raw/images/train/tomato_yellow_leaf_curl_virus_11.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_11.png,102,tomato yellow leaf curl virus,Tomato,6323
+data/raw/images/train/tomato_yellow_leaf_curl_virus_12.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_12.png,102,tomato yellow leaf curl virus,Tomato,6324
+data/raw/images/train/tomato_yellow_leaf_curl_virus_13.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_13.png,102,tomato yellow leaf curl virus,Tomato,6325
+data/raw/images/train/tomato_yellow_leaf_curl_virus_149.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_149.png,102,tomato yellow leaf curl virus,Tomato,6326
+data/raw/images/train/tomato_yellow_leaf_curl_virus_152.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_152.png,102,tomato yellow leaf curl virus,Tomato,6327
+data/raw/images/train/tomato_yellow_leaf_curl_virus_162.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_162.png,102,tomato yellow leaf curl virus,Tomato,6328
+data/raw/images/train/tomato_yellow_leaf_curl_virus_19.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_19.png,102,tomato yellow leaf curl virus,Tomato,6329
+data/raw/images/train/tomato_yellow_leaf_curl_virus_2.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_2.png,102,tomato yellow leaf curl virus,Tomato,6330
+data/raw/images/train/tomato_yellow_leaf_curl_virus_21.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_21.png,102,tomato yellow leaf curl virus,Tomato,6331
+data/raw/images/train/tomato_yellow_leaf_curl_virus_23.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_23.png,102,tomato yellow leaf curl virus,Tomato,6332
+data/raw/images/train/tomato_yellow_leaf_curl_virus_24.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_24.png,102,tomato yellow leaf curl virus,Tomato,6333
+data/raw/images/train/tomato_yellow_leaf_curl_virus_25.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_25.png,102,tomato yellow leaf curl virus,Tomato,6334
+data/raw/images/train/tomato_yellow_leaf_curl_virus_27.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_27.png,102,tomato yellow leaf curl virus,Tomato,6335
+data/raw/images/train/tomato_yellow_leaf_curl_virus_28.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_28.png,102,tomato yellow leaf curl virus,Tomato,6336
+data/raw/images/train/tomato_yellow_leaf_curl_virus_3.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_3.png,102,tomato yellow leaf curl virus,Tomato,6337
+data/raw/images/train/tomato_yellow_leaf_curl_virus_31.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_31.png,102,tomato yellow leaf curl virus,Tomato,6338
+data/raw/images/train/tomato_yellow_leaf_curl_virus_35.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_35.png,102,tomato yellow leaf curl virus,Tomato,6339
+data/raw/images/train/tomato_yellow_leaf_curl_virus_37.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_37.png,102,tomato yellow leaf curl virus,Tomato,6340
+data/raw/images/train/tomato_yellow_leaf_curl_virus_45.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_45.png,102,tomato yellow leaf curl virus,Tomato,6341
+data/raw/images/train/tomato_yellow_leaf_curl_virus_47.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_47.png,102,tomato yellow leaf curl virus,Tomato,6342
+data/raw/images/train/tomato_yellow_leaf_curl_virus_5.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_5.png,102,tomato yellow leaf curl virus,Tomato,6343
+data/raw/images/train/tomato_yellow_leaf_curl_virus_51.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_51.png,102,tomato yellow leaf curl virus,Tomato,6344
+data/raw/images/train/tomato_yellow_leaf_curl_virus_68.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_68.png,102,tomato yellow leaf curl virus,Tomato,6345
+data/raw/images/train/tomato_yellow_leaf_curl_virus_69.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_69.png,102,tomato yellow leaf curl virus,Tomato,6346
+data/raw/images/train/tomato_yellow_leaf_curl_virus_7.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_7.png,102,tomato yellow leaf curl virus,Tomato,6347
+data/raw/images/train/tomato_yellow_leaf_curl_virus_78.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_78.png,102,tomato yellow leaf curl virus,Tomato,6348
+data/raw/images/train/tomato_yellow_leaf_curl_virus_8.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_8.png,102,tomato yellow leaf curl virus,Tomato,6349
+data/raw/images/train/tomato_yellow_leaf_curl_virus_9.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_9.png,102,tomato yellow leaf curl virus,Tomato,6350
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0000.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0000.png,102,tomato yellow leaf curl virus,Tomato,6351
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0001.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0001.png,102,tomato yellow leaf curl virus,Tomato,6352
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0004.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0004.png,102,tomato yellow leaf curl virus,Tomato,6353
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0005.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0005.png,102,tomato yellow leaf curl virus,Tomato,6354
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0012.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0012.png,102,tomato yellow leaf curl virus,Tomato,6355
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0013.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0013.png,102,tomato yellow leaf curl virus,Tomato,6356
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0027.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0027.png,102,tomato yellow leaf curl virus,Tomato,6357
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0031.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0031.png,102,tomato yellow leaf curl virus,Tomato,6358
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0048.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0048.png,102,tomato yellow leaf curl virus,Tomato,6359
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0049.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0049.png,102,tomato yellow leaf curl virus,Tomato,6360
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0053.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0053.png,102,tomato yellow leaf curl virus,Tomato,6361
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0056.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0056.png,102,tomato yellow leaf curl virus,Tomato,6362
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0065.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0065.png,102,tomato yellow leaf curl virus,Tomato,6363
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0066.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0066.png,102,tomato yellow leaf curl virus,Tomato,6364
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0068.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0068.png,102,tomato yellow leaf curl virus,Tomato,6365
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0074.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0074.png,102,tomato yellow leaf curl virus,Tomato,6366
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0075.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0075.png,102,tomato yellow leaf curl virus,Tomato,6367
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0077.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0077.png,102,tomato yellow leaf curl virus,Tomato,6368
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0089.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0089.png,102,tomato yellow leaf curl virus,Tomato,6369
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0094.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0094.png,102,tomato yellow leaf curl virus,Tomato,6370
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0095.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0095.png,102,tomato yellow leaf curl virus,Tomato,6371
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0096.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0096.png,102,tomato yellow leaf curl virus,Tomato,6372
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0111.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0111.png,102,tomato yellow leaf curl virus,Tomato,6373
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0120.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0120.png,102,tomato yellow leaf curl virus,Tomato,6374
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0121.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0121.png,102,tomato yellow leaf curl virus,Tomato,6375
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0122.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0122.png,102,tomato yellow leaf curl virus,Tomato,6376
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0124.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0124.png,102,tomato yellow leaf curl virus,Tomato,6377
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0138.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0138.png,102,tomato yellow leaf curl virus,Tomato,6378
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0139.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0139.png,102,tomato yellow leaf curl virus,Tomato,6379
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0147.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0147.png,102,tomato yellow leaf curl virus,Tomato,6380
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0150.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0150.png,102,tomato yellow leaf curl virus,Tomato,6381
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0151.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0151.png,102,tomato yellow leaf curl virus,Tomato,6382
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0172.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0172.png,102,tomato yellow leaf curl virus,Tomato,6383
+data/raw/images/train/tomato_yellow_leaf_curl_virus_google_0173.jpg,data/raw/annotations/train/tomato_yellow_leaf_curl_virus_google_0173.png,102,tomato yellow leaf curl virus,Tomato,6384
